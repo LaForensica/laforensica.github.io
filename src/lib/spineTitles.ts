@@ -203,7 +203,6 @@ export const SPINE_TITLE_OVERRIDES: Record<string, string> = {
   '1Pq7QMMIgsTIGzEtrGWzLO_ArFDc7WnhM': 'Methylation',
   '1p5QtzjC_B6e2KBxAqN5rM9nZv2Up2DaP': 'Nucleic Acids',
   '1krGFW3l-064OTUeV3JjkhLtX-eifcjVL': 'Mutagenesis',
-  '1t_OklNUhxsNegyEx1mj1nMfn46y0-55H': 'Terimouj',
   '1MVIzg8kJ48OQgl40Omv81zd1KbTQIaof': 'Thumbs Cache',
   '1D7h0fhynlF8BZ2_zdltkFBLrpJBn_D7H': 'Transcription',
   '1aE5r7J4ahUwY83W4_cCAjwLm_0GQQDRv': 'Transcription 2',
