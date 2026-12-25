@@ -26,6 +26,7 @@ import { BookCard } from './components/BookCard';
 import { BookDrawer } from './components/BookDrawer';
 import { BookshelfView } from './components/BookshelfView';
 import { CatalogTable } from './components/CatalogTable';
+import { CollectionBackdrop } from './components/CollectionBackdrop';
 import { ForensicBackdrop } from './components/ForensicBackdrop';
 import { InfoModal, type InfoTab } from './components/InfoModal';
 import { OverviewGrid } from './components/OverviewGrid';
@@ -525,9 +526,16 @@ export default function App() {
     (!hideSystem ? 1 : 0) +
     (!hideDuplicates ? 1 : 0);
 
+  const activeSceneCollection =
+    !bookmarksOnly && selectedCollection !== 'all' ? selectedCollection : null;
+
   return (
-    <div className="app-shell" data-weather={weather.kind}>
+    <div
+      className={`app-shell ${activeSceneCollection ? 'has-collection-scene' : ''}`}
+      data-weather={weather.kind}
+    >
       <ForensicBackdrop themeStyle={themeStyle} />
+      <CollectionBackdrop collectionId={activeSceneCollection} />
       <WeatherEffects kind={weather.kind} colorMode={colorMode} />
 
       <header className="hero-header">
