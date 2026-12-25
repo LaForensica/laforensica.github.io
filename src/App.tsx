@@ -279,10 +279,16 @@ export default function App() {
     setBookmarksOnly(false);
     setSelectedCollection('all');
     setSelectedSubfolder('all');
+    setSelectedFormat('all');
     setQueryText('');
+    setSortBy('relevance');
+    setGroupByCollection(false);
+    setFiltersOpen(false);
+    setPage(1);
     setViewMode('overview');
     setActiveItem(null);
     setModalOpen(false);
+    setHighlightedId(null);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
@@ -525,24 +531,25 @@ export default function App() {
         </nav>
 
         <div className="masthead-center">
-          <div className="title-frame">
+          <a
+            href="./"
+            className="title-frame brand-home-btn"
+            onClick={(e) => {
+              e.preventDefault();
+              goHome();
+            }}
+            aria-label="La Forensica — Go to homepage"
+            title="Go to homepage"
+          >
             <span className="frame-corner fc-tl" aria-hidden="true" />
             <span className="frame-corner fc-tr" aria-hidden="true" />
             <span className="frame-corner fc-bl" aria-hidden="true" />
             <span className="frame-corner fc-br" aria-hidden="true" />
             <h1 className="brand-title">
-              <button
-                type="button"
-                className="brand-home-btn"
-                onClick={goHome}
-                aria-label="La Forensica — Go to homepage"
-                title="Go to homepage"
-              >
-                <span className="title-prefix">La</span>
-                <span className="title-main">Forensica</span>
-              </button>
+              <span className="title-prefix">La</span>
+              <span className="title-main">Forensica</span>
             </h1>
-          </div>
+          </a>
         </div>
       </header>
 
