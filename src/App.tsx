@@ -31,6 +31,14 @@ import { InfoModal, type InfoTab } from './components/InfoModal';
 import { OverviewGrid } from './components/OverviewGrid';
 import { RightRail } from './components/RightRail';
 import {
+  loadWeatherPref,
+  saveWeatherPref,
+  useLiveWeather,
+  WeatherEffects,
+  WeatherIcon,
+  type WeatherPref,
+} from './components/WeatherEffects';
+import {
   buildCollections,
   buildLibraryItems,
   FORMAT_LABELS,
@@ -70,6 +78,8 @@ export default function App() {
   const [stored, setStored] = useState<StoredState>(() => loadStoredState());
   const [colorMode, setColorMode] = useState<ColorMode>(() => loadColorMode());
   const [themeStyle, setThemeStyle] = useState<ThemeStyle>(() => loadThemeStyle());
+  const [weatherPref, setWeatherPref] = useState<WeatherPref>(() => loadWeatherPref());
+  const weather = useLiveWeather(weatherPref);
 
   const [queryText, setQueryText] = useState('');
   const [selectedCollection, setSelectedCollection] = useState<string>('all');
@@ -107,6 +117,15 @@ export default function App() {
   useEffect(() => {
     saveStoredState(stored);
   }, [stored]);
+
+  useEffect(() => {
+    saveWeatherPref(weatherPref);
+  }, [weatherPref]);
+
+  function cycleWeather() {
+    const order: WeatherPref[] = ['auto', 'snow', 'rain', 'sunshine', 'stars', 'off'];
+    setWeatherPref((prev) => order[(order.indexOf(prev) + 1) % order.length]);
+  }
 
   useEffect(() => {
     void initSearchEngine();
@@ -429,6 +448,7 @@ export default function App() {
   return (
     <div className="app-shell">
       <ForensicBackdrop themeStyle={themeStyle} />
+      <WeatherEffects kind={weather.kind} colorMode={colorMode} />
 
       <header className="hero-header">
         <nav className="masthead-topbar" aria-label="Primary navigation">
@@ -541,14 +561,11 @@ export default function App() {
             aria-label="La Forensica — Go to homepage"
             title="Go to homepage"
           >
-            <span className="frame-corner fc-tl" aria-hidden="true" />
-            <span className="frame-corner fc-tr" aria-hidden="true" />
-            <span className="frame-corner fc-bl" aria-hidden="true" />
-            <span className="frame-corner fc-br" aria-hidden="true" />
             <h1 className="brand-title">
               <span className="title-prefix">La</span>
               <span className="title-main">Forensica</span>
             </h1>
+            <span className="title-curve" aria-hidden="true" />
           </a>
         </div>
       </header>
@@ -1036,7 +1053,25 @@ export default function App() {
 
       <footer className="app-footer">
         <div className="footer-inner">
-          <span>La Forensica</span>
+          <div className="footer-left">
+            <span>La Forensica</span>
+            <button
+              type="button"
+              className="weather-pill"
+              onClick={cycleWeather}
+              title={`Ambient weather: ${weatherPref === 'auto' ? `Auto (${weather.label})` : weather.label} — click to cycle`}
+              aria-label={`Ambient weather effect ${weather.label}. Click to cycle mode.`}
+            >
+              <WeatherIcon kind={weather.kind} size={12} />
+              <span>
+                {weather.kind === 'off'
+                  ? 'Weather off'
+                  : weatherPref === 'auto' && weather.tempC !== null
+                    ? `${weather.tempC}° · ${weather.label}`
+                    : weather.label}
+              </span>
+            </button>
+          </div>
           <button
             type="button"
             className="footer-link-btn"

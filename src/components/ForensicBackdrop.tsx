@@ -43,7 +43,7 @@ function buildFingerprintRidges(cx: number, cy: number, rings: number, seedOffse
     ridges.push({
       d: points.join(' '),
       dash,
-      opacity: Math.max(0.18, 0.7 - r * 0.017),
+      opacity: Math.max(0.18, 0.68 - r * 0.017),
       width: r < 6 ? 1.5 : r < 14 ? 1.25 : 1.0,
     });
   }
@@ -83,7 +83,7 @@ function buildSplatterDrops(
       rx: stretched ? r * (1.2 + rand() * 0.7) : undefined,
       ry: stretched ? r * (0.65 + rand() * 0.25) : undefined,
       rot: stretched ? (angle * 180) / Math.PI : undefined,
-      opacity: i < 4 ? 0.24 + rand() * 0.14 : 0.15 + rand() * 0.28,
+      opacity: i < 4 ? 0.22 + rand() * 0.14 : 0.14 + rand() * 0.26,
     });
   }
   return drops;
@@ -98,13 +98,18 @@ export function ForensicBackdrop({ themeStyle }: ForensicBackdropProps) {
   const cornerRidges = useMemo(() => buildFingerprintRidges(1280, 760, 22, 2.3), []);
   const leftRidges = useMemo(() => buildFingerprintRidges(110, 610, 18, 1.1), []);
 
-  const splatLeft = useMemo(() => buildSplatterDrops(128, 118, 42, 165, 4291), []);
-  const splatRight = useMemo(() => buildSplatterDrops(1310, 185, 36, 150, 9183), []);
-  const splatBottom = useMemo(() => buildSplatterDrops(185, 810, 30, 130, 7741), []);
+  const splatLeft = useMemo(() => buildSplatterDrops(128, 118, 40, 165, 4291), []);
+  const splatRight = useMemo(() => buildSplatterDrops(1310, 185, 34, 150, 9183), []);
+  const splatBottom = useMemo(() => buildSplatterDrops(185, 810, 28, 130, 7741), []);
 
   return (
     <div className={`forensic-backdrop backdrop-${themeStyle}`} aria-hidden="true">
-      {themeStyle === 'modern' && <div className="modern-dot-grid" />}
+      {themeStyle === 'modern' && (
+        <>
+          <div className="modern-orb orb-a" />
+          <div className="modern-orb orb-b" />
+        </>
+      )}
 
       <svg
         viewBox="0 0 1440 960"
@@ -148,7 +153,7 @@ export function ForensicBackdrop({ themeStyle }: ForensicBackdropProps) {
                   strokeWidth={ridge.width * 0.9}
                   strokeDasharray={ridge.dash}
                   strokeLinecap="round"
-                  opacity={ridge.opacity * 0.68}
+                  opacity={ridge.opacity * 0.65}
                 />
               ))}
             </g>
@@ -162,7 +167,7 @@ export function ForensicBackdrop({ themeStyle }: ForensicBackdropProps) {
                   strokeWidth={ridge.width * 0.85}
                   strokeDasharray={ridge.dash}
                   strokeLinecap="round"
-                  opacity={ridge.opacity * 0.6}
+                  opacity={ridge.opacity * 0.58}
                 />
               ))}
             </g>
@@ -191,68 +196,41 @@ export function ForensicBackdrop({ themeStyle }: ForensicBackdropProps) {
                   />
                 )
               )}
-              <path
-                d="M42 36 C 95 72, 145 104, 198 132"
-                stroke="currentColor"
-                strokeWidth="1.4"
-                strokeDasharray="10 8 4 12"
-                strokeLinecap="round"
-                opacity="0.2"
-              />
-              <path
-                d="M1395 112 C 1345 148, 1295 178, 1255 215"
-                stroke="currentColor"
-                strokeWidth="1.2"
-                strokeDasharray="8 10 3 9"
-                strokeLinecap="round"
-                opacity="0.18"
-              />
             </g>
           </>
         ) : (
-          <g className="modern-lab-layer">
-            {/* Precision forensic calibration reticle & ruler lines */}
-            <circle cx="720" cy="176" r="142" stroke="currentColor" strokeWidth="1" opacity="0.22" />
-            <circle
-              cx="720"
-              cy="176"
-              r="214"
+          <g className="modern-wave-layer">
+            {/* Soft, fluid organic contour waves echoing latent print ridges */}
+            <path
+              d="M-60 220 C 210 90, 480 340, 760 210 S 1260 60, 1500 190"
+              stroke="currentColor"
+              strokeWidth="1.25"
+              opacity="0.34"
+            />
+            <path
+              d="M-60 258 C 225 128, 495 376, 775 248 S 1270 100, 1500 228"
+              stroke="currentColor"
+              strokeWidth="1.05"
+              opacity="0.24"
+            />
+            <path
+              d="M-60 296 C 240 166, 510 412, 790 286 S 1280 140, 1500 266"
               stroke="currentColor"
               strokeWidth="0.9"
-              strokeDasharray="4 8"
-              opacity="0.18"
+              opacity="0.16"
             />
-            <circle cx="720" cy="176" r="306" stroke="currentColor" strokeWidth="0.7" opacity="0.1" />
-            <line x1="0" y1="176" x2="1440" y2="176" stroke="currentColor" strokeWidth="0.7" opacity="0.12" />
-            <line x1="720" y1="0" x2="720" y2="960" stroke="currentColor" strokeWidth="0.7" opacity="0.08" />
-
-            {/* Subtle technical print crosshairs on left/right margins */}
-            <g className="modern-accent-ticks">
-              <path d="M52 176h18M61 167v18" stroke="currentColor" strokeWidth="1.3" />
-              <path d="M1370 176h18M1379 167v18" stroke="currentColor" strokeWidth="1.3" />
-              <path d="M52 740h14M59 733v14" stroke="currentColor" strokeWidth="1.1" opacity="0.55" />
-              <path d="M1374 740h14M1381 733v14" stroke="currentColor" strokeWidth="1.1" opacity="0.55" />
-              <line x1="720" y1="68" x2="720" y2="80" stroke="currentColor" strokeWidth="1.3" opacity="0.6" />
-              <line x1="720" y1="274" x2="720" y2="286" stroke="currentColor" strokeWidth="1.3" opacity="0.6" />
-            </g>
-
-            {/* Horizontal measurement ticks along the header axis */}
-            {Array.from({ length: 29 }, (_, idx) => {
-              const x = 160 + idx * 40;
-              const tall = idx % 4 === 0;
-              return (
-                <line
-                  key={`tk-${idx}`}
-                  x1={x}
-                  y1={tall ? 170 : 173}
-                  x2={x}
-                  y2={tall ? 182 : 179}
-                  stroke="currentColor"
-                  strokeWidth="0.8"
-                  opacity={tall ? 0.24 : 0.12}
-                />
-              );
-            })}
+            <path
+              d="M-80 790 C 240 660, 560 900, 920 755 S 1320 640, 1520 740"
+              stroke="currentColor"
+              strokeWidth="1.2"
+              opacity="0.26"
+            />
+            <path
+              d="M-80 828 C 260 698, 580 936, 940 792 S 1335 678, 1520 778"
+              stroke="currentColor"
+              strokeWidth="0.95"
+              opacity="0.16"
+            />
           </g>
         )}
       </svg>

@@ -65,7 +65,7 @@ export function loadThemeStyle(): ThemeStyle {
   } catch {
     // ignore
   }
-  return 'vintage';
+  return 'modern';
 }
 
 export function saveThemeStyle(style: ThemeStyle): void {
