@@ -653,7 +653,7 @@ a {
   justify-content: center;
 }
 
-.mode-toggle-mobile {
+.day-night-btn.mode-toggle-mobile {
   display: none;
   width: 34px;
   height: 34px;
@@ -662,7 +662,7 @@ a {
   flex-shrink: 0;
 }
 
-.mode-toggle-desktop {
+.day-night-btn.mode-toggle-desktop {
   display: inline-flex;
 }
 
@@ -3459,12 +3459,12 @@ a {
     gap: 0.1rem;
   }
 
-  .mode-toggle-mobile {
+  .day-night-btn.mode-toggle-mobile {
     display: inline-flex;
     margin-left: auto;
   }
 
-  .mode-toggle-desktop {
+  .day-night-btn.mode-toggle-desktop {
     display: none;
   }
 
