@@ -85,7 +85,6 @@ export function useLiveWeather(pref: WeatherPref): WeatherState {
   useEffect(() => {
     if (pref !== 'auto') return;
 
-    // Skip fetching if fresh cache already exists.
     try {
       const raw = window.localStorage.getItem(CACHE_KEY);
       if (raw) {
@@ -100,7 +99,6 @@ export function useLiveWeather(pref: WeatherPref): WeatherState {
     const controller = new AbortController();
     const timer = window.setTimeout(() => controller.abort(), 3500);
 
-    // Fetch lazily after initial paint so first load stays instant.
     const starter = window.setTimeout(async () => {
       try {
         const geoRes = await fetch('https://get.geojs.io/v1/ip/geo.json', {
@@ -122,7 +120,8 @@ export function useLiveWeather(pref: WeatherPref): WeatherState {
         };
         const code = wx.current?.weather_code;
         const isDay = wx.current?.is_day ?? 1;
-        const tempC = typeof wx.current?.temperature_2m === 'number' ? Math.round(wx.current.temperature_2m) : null;
+        const tempC =
+          typeof wx.current?.temperature_2m === 'number' ? Math.round(wx.current.temperature_2m) : null;
         if (typeof code !== 'number' || cancelled) return;
 
         const mapped = mapWmoToWeather(code, isDay, tempC ?? 20);
@@ -178,6 +177,13 @@ export function WeatherIcon({ kind, size = 12 }: { kind: WeatherKind; size?: num
   }
 }
 
+interface Ledge {
+  left: number;
+  right: number;
+  top: number;
+  el: Element;
+}
+
 interface Particle {
   x: number;
   y: number;
@@ -186,12 +192,53 @@ interface Particle {
   vy: number;
   phase: number;
   alpha: number;
+  depth: number; // 0 = background, 1 = interactive foreground
+  tint: number;
+}
+
+interface SnowPuff {
+  xOffset: number; // relative to ledge left so it tracks smooth scrolls
+  ledgeIdx: number;
+  r: number;
+  life: number;
+  maxLife: number;
+  alpha: number;
+}
+
+interface SplashDrop {
+  x: number;
+  y: number;
+  vx: number;
+  vy: number;
+  life: number;
+  maxLife: number;
+  r: number;
+}
+
+interface Ripple {
+  x: number;
+  y: number;
+  life: number;
+  maxLife: number;
+}
+
+interface ShootingStar {
+  x: number;
+  y: number;
+  vx: number;
+  vy: number;
+  len: number;
+  life: number;
+  maxLife: number;
 }
 
 interface WeatherEffectsProps {
   kind: WeatherKind;
   colorMode: ColorMode;
 }
+
+const LEDGE_SELECTOR =
+  '.overview-tile, .spotlight-card, .activity-panel, .toolbar, .sidebar, .shelf-plank, .book-card, .table-wrap, .recent-strip';
 
 export function WeatherEffects({ kind, colorMode }: WeatherEffectsProps) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
@@ -208,9 +255,35 @@ export function WeatherEffects({ kind, colorMode }: WeatherEffectsProps) {
     let width = 0;
     let height = 0;
     let particles: Particle[] = [];
+    let ledges: Ledge[] = [];
+    let ledgesDirty = true;
+    let lastLedgeMeasure = 0;
+    let puffs: SnowPuff[] = [];
+    let splashes: SplashDrop[] = [];
+    let ripples: Ripple[] = [];
+    let shooter: ShootingStar | null = null;
+    let nextShooterAt = 4.5 + Math.random() * 4;
+
+    const pointer = { x: -9999, y: -9999, vx: 0, vy: 0, active: false };
+
+    const measureLedges = () => {
+      const nodes = document.querySelectorAll(LEDGE_SELECTOR);
+      const next: Ledge[] = [];
+      for (const el of nodes) {
+        const rect = el.getBoundingClientRect();
+        if (rect.width < 90 || rect.top < 12 || rect.top > height - 8) continue;
+        const inset = el.classList.contains('shelf-plank') ? 10 : 22;
+        next.push({ left: rect.left + inset, right: rect.right - inset, top: rect.top, el });
+      }
+      ledges = next;
+      // Drop puffs whose ledge index shifted or disappeared on layout change.
+      puffs = puffs.filter((p) => p.ledgeIdx < ledges.length);
+      ledgesDirty = false;
+      lastLedgeMeasure = performance.now();
+    };
 
     const resize = () => {
-      const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+      const dpr = Math.min(window.devicePixelRatio || 1, 1.75);
       width = window.innerWidth;
       height = window.innerHeight;
       canvas.width = Math.floor(width * dpr);
@@ -222,45 +295,80 @@ export function WeatherEffects({ kind, colorMode }: WeatherEffectsProps) {
       const isNarrow = width < 640;
       const count =
         kind === 'snow'
-          ? isNarrow ? 22 : 38
+          ? isNarrow ? 34 : 62
           : kind === 'rain'
-            ? isNarrow ? 20 : 34
+            ? isNarrow ? 32 : 58
             : kind === 'stars'
-              ? isNarrow ? 24 : 42
-              : isNarrow ? 12 : 18;
+              ? isNarrow ? 40 : 76
+              : isNarrow ? 18 : 30;
 
-      particles = Array.from({ length: count }, () => ({
-        x: Math.random() * width,
-        y: Math.random() * (kind === 'stars' ? height * 0.72 : height),
-        r:
-          kind === 'snow'
-            ? 1.4 + Math.random() * 2.4
-            : kind === 'rain'
-              ? 10 + Math.random() * 14
-              : kind === 'stars'
-                ? 0.7 + Math.random() * 1.45
-                : 1.5 + Math.random() * 2.6,
-        vx:
-          kind === 'snow'
-            ? (Math.random() - 0.5) * 0.25
-            : kind === 'rain'
-              ? -1.4
-              : (Math.random() - 0.5) * 0.14,
-        vy:
-          kind === 'snow'
-            ? 0.35 + Math.random() * 0.7
-            : kind === 'rain'
-              ? 5.2 + Math.random() * 3.8
-              : kind === 'stars'
-                ? 0
-                : -0.08 - Math.random() * 0.12,
-        phase: Math.random() * Math.PI * 2,
-        alpha: 0.25 + Math.random() * 0.55,
-      }));
+      particles = Array.from({ length: count }, (_, i) => {
+        const depth = i % 3 === 0 ? 0 : 1; // ~2/3 interact with cards
+        return {
+          x: Math.random() * width,
+          y: Math.random() * (kind === 'stars' ? height * 0.8 : height),
+          r:
+            kind === 'snow'
+              ? depth ? 2.1 + Math.random() * 2.4 : 1.1 + Math.random() * 1.1
+              : kind === 'rain'
+                ? depth ? 15 + Math.random() * 16 : 9 + Math.random() * 8
+                : kind === 'stars'
+                  ? 0.8 + Math.random() * (i < 10 ? 1.85 : 1.35)
+                  : 1.8 + Math.random() * 3.4,
+          vx:
+            kind === 'snow'
+              ? (Math.random() - 0.5) * 0.35
+              : kind === 'rain'
+                ? depth ? -2.1 : -1.2
+                : (Math.random() - 0.5) * 0.18,
+          vy:
+            kind === 'snow'
+              ? depth ? 0.65 + Math.random() * 0.95 : 0.32 + Math.random() * 0.45
+              : kind === 'rain'
+                ? depth ? 8.2 + Math.random() * 4.5 : 5.2 + Math.random() * 2.6
+                : kind === 'stars'
+                  ? 0
+                  : -0.14 - Math.random() * 0.22,
+          phase: Math.random() * Math.PI * 2,
+          alpha: depth ? 0.46 + Math.random() * 0.46 : 0.22 + Math.random() * 0.28,
+          depth,
+          tint: Math.random(),
+        };
+      });
+
+      puffs = [];
+      splashes = [];
+      ripples = [];
+      ledgesDirty = true;
+    };
+
+    const markDirty = () => {
+      ledgesDirty = true;
+    };
+
+    const onPointerMove = (e: PointerEvent) => {
+      if (pointer.active) {
+        pointer.vx = Math.max(-18, Math.min(18, e.clientX - pointer.x));
+        pointer.vy = Math.max(-18, Math.min(18, e.clientY - pointer.y));
+      }
+      pointer.x = e.clientX;
+      pointer.y = e.clientY;
+      pointer.active = true;
+    };
+
+    const onPointerLeave = () => {
+      pointer.active = false;
+      pointer.vx = 0;
+      pointer.vy = 0;
     };
 
     resize();
+    measureLedges();
+
     window.addEventListener('resize', resize, { passive: true });
+    window.addEventListener('scroll', markDirty, { passive: true });
+    window.addEventListener('pointermove', onPointerMove, { passive: true });
+    document.addEventListener('mouseleave', onPointerLeave);
 
     let t = 0;
     const isLight = colorMode === 'day';
@@ -270,64 +378,297 @@ export function WeatherEffects({ kind, colorMode }: WeatherEffectsProps) {
         rafId = window.requestAnimationFrame(draw);
         return;
       }
+
+      const now = performance.now();
+      if (ledgesDirty || now - lastLedgeMeasure > 1400) {
+        measureLedges();
+      }
+
       t += 0.016;
+      pointer.vx *= 0.86;
+      pointer.vy *= 0.86;
       ctx.clearRect(0, 0, width, height);
 
       if (kind === 'snow') {
-        const rgb = isLight ? '100, 116, 139' : '240, 244, 252';
+        const rgb = isLight ? '94, 114, 142' : '240, 245, 255';
+        const rimHighlight = isLight ? 'rgba(120, 146, 180, 0.55)' : 'rgba(235, 243, 255, 0.72)';
+
         for (const p of particles) {
-          p.x += p.vx + Math.sin(t + p.phase) * 0.28;
+          const prevY = p.y;
+          let gust = 0;
+          if (pointer.active && p.depth) {
+            const dx = p.x - pointer.x;
+            const dy = p.y - pointer.y;
+            const d2 = dx * dx + dy * dy;
+            if (d2 < 11000 && d2 > 4) {
+              const force = (1 - Math.sqrt(d2) / 105) * 0.85;
+              gust = (dx / Math.sqrt(d2)) * force + pointer.vx * force * 0.16;
+              p.vy = Math.max(0.25, p.vy - (dy < 0 ? force * 0.04 : 0));
+            }
+          }
+
+          p.x += p.vx + Math.sin(t * 0.95 + p.phase) * 0.42 + gust;
           p.y += p.vy;
-          if (p.y > height + 6) {
-            p.y = -6;
+
+          // Check soft landing along visible card/shelf top edges.
+          if (p.depth && p.y > 40 && puffs.length < 130) {
+            let landed = false;
+            for (let i = 0; i < ledges.length; i += 1) {
+              const l = ledges[i];
+              if (prevY <= l.top + 1 && p.y >= l.top && p.x >= l.left && p.x <= l.right) {
+                if (Math.random() < 0.36) {
+                  puffs.push({
+                    xOffset: p.x - l.left,
+                    ledgeIdx: i,
+                    r: p.r * (1.25 + Math.random() * 0.65),
+                    life: 0,
+                    maxLife: 10 + Math.random() * 8,
+                    alpha: Math.min(0.82, p.alpha + 0.18),
+                  });
+                  p.y = -8;
+                  p.x = Math.random() * width;
+                  landed = true;
+                  break;
+                }
+              }
+            }
+            if (landed) continue;
+          }
+
+          if (p.y > height + 8) {
+            p.y = -8;
             p.x = Math.random() * width;
           }
-          if (p.x > width + 6) p.x = -6;
-          if (p.x < -6) p.x = width + 6;
+          if (p.x > width + 8) p.x = -8;
+          if (p.x < -8) p.x = width + 8;
+
+          const glow = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.r * 2);
+          const a = isLight ? p.alpha * 0.62 : p.alpha * 0.8;
+          glow.addColorStop(0, `rgba(${rgb}, ${a.toFixed(3)})`);
+          glow.addColorStop(0.55, `rgba(${rgb}, ${(a * 0.45).toFixed(3)})`);
+          glow.addColorStop(1, `rgba(${rgb}, 0)`);
+          ctx.fillStyle = glow;
           ctx.beginPath();
-          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-          ctx.fillStyle = `rgba(${rgb}, ${(isLight ? p.alpha * 0.5 : p.alpha * 0.62).toFixed(3)})`;
+          ctx.arc(p.x, p.y, p.r * 2, 0, Math.PI * 2);
           ctx.fill();
         }
-      } else if (kind === 'rain') {
-        const rgb = isLight ? '71, 85, 105' : '186, 206, 232';
-        ctx.lineWidth = 1;
-        ctx.lineCap = 'round';
-        for (const p of particles) {
-          p.x += p.vx;
-          p.y += p.vy;
-          if (p.y > height + p.r) {
-            p.y = -p.r - Math.random() * 40;
-            p.x = Math.random() * (width + 80);
+
+        // Render settled snow puffs hugging card/shelf top rims.
+        for (let i = puffs.length - 1; i >= 0; i -= 1) {
+          const puff = puffs[i];
+          const l = ledges[puff.ledgeIdx];
+          if (!l) {
+            puffs.splice(i, 1);
+            continue;
           }
+          puff.life += 0.016;
+          const px = l.left + puff.xOffset;
+          const py = l.top + 0.5;
+          if (pointer.active && Math.hypot(px - pointer.x, py - pointer.y) < 42) {
+            puff.life += 0.35; // brushing cursor melts/sweeps flakes gently
+          }
+          if (puff.life >= puff.maxLife) {
+            puffs.splice(i, 1);
+            continue;
+          }
+          const fade =
+            puff.life < 0.6
+              ? puff.life / 0.6
+              : puff.life > puff.maxLife - 2.2
+                ? (puff.maxLife - puff.life) / 2.2
+                : 1;
+          ctx.fillStyle = rimHighlight;
+          ctx.globalAlpha = Math.max(0, Math.min(1, fade * puff.alpha));
+          ctx.beginPath();
+          ctx.ellipse(px, py, puff.r * 1.9, puff.r * 0.62, 0, Math.PI, Math.PI * 2);
+          ctx.fill();
+        }
+        ctx.globalAlpha = 1;
+      } else if (kind === 'rain') {
+        const rgb = isLight ? '68, 86, 114' : '190, 214, 242';
+        ctx.lineCap = 'round';
+
+        for (const p of particles) {
+          const prevY = p.y + p.r;
+          const windX = pointer.active && p.depth ? pointer.vx * 0.12 : 0;
+          p.x += p.vx + windX;
+          p.y += p.vy;
+          const tipY = p.y + p.r;
+
+          if (p.depth && tipY > 30) {
+            let hit = false;
+            for (let i = 0; i < ledges.length; i += 1) {
+              const l = ledges[i];
+              if (prevY <= l.top + 2 && tipY >= l.top && p.x >= l.left && p.x <= l.right) {
+                if (splashes.length < 90 && Math.random() < 0.62) {
+                  const n = Math.random() < 0.5 ? 2 : 3;
+                  for (let k = 0; k < n; k += 1) {
+                    splashes.push({
+                      x: p.x,
+                      y: l.top,
+                      vx: (Math.random() - 0.5) * 2.2,
+                      vy: -(1.1 + Math.random() * 1.6),
+                      life: 0,
+                      maxLife: 0.34 + Math.random() * 0.16,
+                      r: 0.9 + Math.random() * 0.7,
+                    });
+                  }
+                  ripples.push({ x: p.x, y: l.top, life: 0, maxLife: 0.32 });
+                }
+                p.y = -p.r - Math.random() * 35;
+                p.x = Math.random() * (width + 110);
+                hit = true;
+                break;
+              }
+            }
+            if (hit) continue;
+          }
+
+          if (p.y > height + p.r || p.x < -30) {
+            p.y = -p.r - Math.random() * 45;
+            p.x = Math.random() * (width + 110);
+          }
+
+          ctx.lineWidth = p.depth ? 1.25 : 0.85;
           ctx.beginPath();
           ctx.moveTo(p.x, p.y);
           ctx.lineTo(p.x - p.r * 0.24, p.y + p.r);
-          ctx.strokeStyle = `rgba(${rgb}, ${(isLight ? p.alpha * 0.28 : p.alpha * 0.34).toFixed(3)})`;
+          const a = isLight ? p.alpha * 0.44 : p.alpha * 0.52;
+          ctx.strokeStyle = `rgba(${rgb}, ${a.toFixed(3)})`;
+          ctx.stroke();
+        }
+
+        // Tiny bouncing splash droplets on card top edges
+        for (let i = splashes.length - 1; i >= 0; i -= 1) {
+          const s = splashes[i];
+          s.life += 0.016;
+          if (s.life >= s.maxLife) {
+            splashes.splice(i, 1);
+            continue;
+          }
+          s.x += s.vx;
+          s.y += s.vy;
+          s.vy += 0.13;
+          const a = (1 - s.life / s.maxLife) * (isLight ? 0.55 : 0.72);
+          ctx.fillStyle = `rgba(${rgb}, ${a.toFixed(3)})`;
+          ctx.beginPath();
+          ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        // Delicate horizontal impact ripple along card top edge
+        ctx.lineWidth = 1;
+        for (let i = ripples.length - 1; i >= 0; i -= 1) {
+          const rp = ripples[i];
+          rp.life += 0.016;
+          if (rp.life >= rp.maxLife) {
+            ripples.splice(i, 1);
+            continue;
+          }
+          const prog = rp.life / rp.maxLife;
+          const halfW = 3 + prog * 12;
+          ctx.strokeStyle = `rgba(${rgb}, ${((1 - prog) * (isLight ? 0.42 : 0.55)).toFixed(3)})`;
+          ctx.beginPath();
+          ctx.moveTo(rp.x - halfW, rp.y);
+          ctx.lineTo(rp.x + halfW, rp.y);
           ctx.stroke();
         }
       } else if (kind === 'stars') {
-        const rgb = isLight ? '139, 100, 56' : '255, 245, 224';
-        for (const p of particles) {
-          const twinkle = 0.4 + 0.6 * (0.5 + 0.5 * Math.sin(t * 1.4 + p.phase));
+        const pxShift = pointer.active ? (pointer.x / width - 0.5) * -14 : 0;
+        const pyShift = pointer.active ? (pointer.y / height - 0.5) * -8 : 0;
+
+        for (let i = 0; i < particles.length; i += 1) {
+          const p = particles[i];
+          const twinkle = 0.35 + 0.65 * (0.5 + 0.5 * Math.sin(t * (1.2 + p.tint * 1.4) + p.phase));
+          const sx = p.x + pxShift * (p.depth ? 1 : 0.4);
+          const sy = p.y + pyShift * (p.depth ? 1 : 0.4);
+          const color = isLight
+            ? '142, 102, 56'
+            : p.tint > 0.72
+              ? '255, 226, 178'
+              : p.tint < 0.25
+                ? '196, 218, 255'
+                : '255, 248, 232';
+          const a = isLight ? p.alpha * twinkle * 0.35 : p.alpha * twinkle * 0.92;
+
+          ctx.fillStyle = `rgba(${color}, ${a.toFixed(3)})`;
           ctx.beginPath();
-          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-          ctx.fillStyle = `rgba(${rgb}, ${(isLight ? p.alpha * twinkle * 0.22 : p.alpha * twinkle * 0.72).toFixed(3)})`;
+          ctx.arc(sx, sy, p.r, 0, Math.PI * 2);
           ctx.fill();
+
+          // Soft 4-point cross sparkle on the brightest hero stars
+          if (!isLight && i < 10 && twinkle > 0.72) {
+            const sp = p.r * 3.1 * twinkle;
+            ctx.strokeStyle = `rgba(${color}, ${(a * 0.55).toFixed(3)})`;
+            ctx.lineWidth = 0.9;
+            ctx.beginPath();
+            ctx.moveTo(sx - sp, sy);
+            ctx.lineTo(sx + sp, sy);
+            ctx.moveTo(sx, sy - sp);
+            ctx.lineTo(sx, sy + sp);
+            ctx.stroke();
+          }
+        }
+
+        // Occasional graceful shooting star across the upper sky
+        if (!shooter && t >= nextShooterAt && !isLight) {
+          shooter = {
+            x: width * (0.18 + Math.random() * 0.55),
+            y: height * (0.04 + Math.random() * 0.16),
+            vx: 6.5 + Math.random() * 3.5,
+            vy: 2.2 + Math.random() * 1.4,
+            len: 95 + Math.random() * 55,
+            life: 0,
+            maxLife: 0.78,
+          };
+          nextShooterAt = t + 6.5 + Math.random() * 5;
+        }
+
+        if (shooter) {
+          shooter.life += 0.016;
+          shooter.x += shooter.vx;
+          shooter.y += shooter.vy;
+          const prog = shooter.life / shooter.maxLife;
+          const alpha = Math.sin(prog * Math.PI) * 0.85;
+          const tailX = shooter.x - shooter.vx * (shooter.len / 8);
+          const tailY = shooter.y - shooter.vy * (shooter.len / 8);
+          const grad = ctx.createLinearGradient(shooter.x, shooter.y, tailX, tailY);
+          grad.addColorStop(0, `rgba(255, 250, 236, ${alpha.toFixed(3)})`);
+          grad.addColorStop(1, 'rgba(255, 250, 236, 0)');
+          ctx.strokeStyle = grad;
+          ctx.lineWidth = 1.6;
+          ctx.beginPath();
+          ctx.moveTo(shooter.x, shooter.y);
+          ctx.lineTo(tailX, tailY);
+          ctx.stroke();
+          if (shooter.life >= shooter.maxLife) shooter = null;
         }
       } else if (kind === 'sunshine') {
-        const rgb = isLight ? '217, 155, 62' : '245, 198, 120';
+        const rgb = isLight ? '218, 152, 48' : '248, 202, 118';
         for (const p of particles) {
-          p.x += p.vx + Math.sin(t * 0.7 + p.phase) * 0.16;
+          let driftX = 0;
+          if (pointer.active) {
+            const dx = p.x - pointer.x;
+            const dy = p.y - pointer.y;
+            const d2 = dx * dx + dy * dy;
+            if (d2 < 9000 && d2 > 4) {
+              driftX = (dx / Math.sqrt(d2)) * 0.6;
+            }
+          }
+          p.x += p.vx + Math.sin(t * 0.8 + p.phase) * 0.24 + driftX;
           p.y += p.vy;
-          if (p.y < -10) {
-            p.y = height + 10;
+          if (p.y < -12) {
+            p.y = height + 12;
             p.x = Math.random() * width;
           }
-          const pulse = 0.55 + 0.45 * Math.sin(t * 0.9 + p.phase);
+          const pulse = 0.55 + 0.45 * Math.sin(t * 1.1 + p.phase);
+          const a = isLight ? p.alpha * pulse * 0.52 : p.alpha * pulse * 0.42;
+          const glow = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.r * 2.4);
+          glow.addColorStop(0, `rgba(${rgb}, ${a.toFixed(3)})`);
+          glow.addColorStop(1, `rgba(${rgb}, 0)`);
+          ctx.fillStyle = glow;
           ctx.beginPath();
-          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-          ctx.fillStyle = `rgba(${rgb}, ${(isLight ? p.alpha * pulse * 0.3 : p.alpha * pulse * 0.24).toFixed(3)})`;
+          ctx.arc(p.x, p.y, p.r * 2.4, 0, Math.PI * 2);
           ctx.fill();
         }
       }
@@ -340,6 +681,9 @@ export function WeatherEffects({ kind, colorMode }: WeatherEffectsProps) {
     return () => {
       window.cancelAnimationFrame(rafId);
       window.removeEventListener('resize', resize);
+      window.removeEventListener('scroll', markDirty);
+      window.removeEventListener('pointermove', onPointerMove);
+      document.removeEventListener('mouseleave', onPointerLeave);
     };
   }, [kind, colorMode]);
 
@@ -347,9 +691,24 @@ export function WeatherEffects({ kind, colorMode }: WeatherEffectsProps) {
 
   return (
     <div className={`weather-layer weather-${kind}`} aria-hidden="true">
-      {kind === 'sunshine' && <div className="weather-sun-bloom" />}
-      {kind === 'stars' && <div className="weather-moon-bloom" />}
-      {kind === 'clouds' && <div className="weather-mist-band" />}
+      {kind === 'sunshine' && (
+        <>
+          <div className="weather-sun-bloom" />
+          <div className="weather-sun-rays" />
+        </>
+      )}
+      {kind === 'stars' && (
+        <>
+          <div className="weather-moon-bloom" />
+          <div className="weather-moon-crescent" />
+        </>
+      )}
+      {kind === 'clouds' && (
+        <>
+          <div className="weather-mist-band mist-1" />
+          <div className="weather-mist-band mist-2" />
+        </>
+      )}
       {kind !== 'clouds' && <canvas ref={canvasRef} className="weather-canvas" />}
     </div>
   );

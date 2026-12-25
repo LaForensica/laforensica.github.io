@@ -446,7 +446,7 @@ export default function App() {
     (selectedFormat !== 'all' ? 1 : 0) + (!hideSystem ? 1 : 0) + (!hideDuplicates ? 1 : 0);
 
   return (
-    <div className="app-shell">
+    <div className="app-shell" data-weather={weather.kind}>
       <ForensicBackdrop themeStyle={themeStyle} />
       <WeatherEffects kind={weather.kind} colorMode={colorMode} />
 
