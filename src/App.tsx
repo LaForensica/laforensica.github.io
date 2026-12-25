@@ -566,7 +566,17 @@ export default function App() {
             aria-label={`Switch to ${colorMode === 'day' ? 'night' : 'day'} mode`}
             title={`Switch to ${colorMode === 'day' ? 'Night' : 'Day'} mode`}
           >
-            {colorMode === 'day' ? <Sun size={14} aria-hidden="true" /> : <Moon size={14} aria-hidden="true" />}
+            {colorMode === 'day' ? (
+              <>
+                <Sun size={13} aria-hidden="true" />
+                <span className="mode-toggle-label">Day</span>
+              </>
+            ) : (
+              <>
+                <Moon size={13} aria-hidden="true" />
+                <span className="mode-toggle-label">Night</span>
+              </>
+            )}
           </button>
 
           <div className="topbar-right">

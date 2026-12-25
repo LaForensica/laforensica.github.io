@@ -611,6 +611,8 @@ a {
   display: inline-flex;
   flex-wrap: wrap;
   align-items: center;
+  justify-content: flex-end;
+  margin-left: auto;
   gap: 0.55rem;
 }
 
@@ -655,11 +657,10 @@ a {
 
 .day-night-btn.mode-toggle-mobile {
   display: none;
-  width: 34px;
-  height: 34px;
-  padding: 0;
+  padding: 0.3rem 0.72rem;
   justify-content: center;
   flex-shrink: 0;
+  margin-left: auto;
 }
 
 .day-night-btn.mode-toggle-desktop {
@@ -3416,6 +3417,37 @@ a {
 }
 
 @media (max-width: 960px) {
+  .masthead-topbar {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.52rem;
+    padding: 0.58rem 0;
+  }
+
+  .nav-links {
+    width: auto;
+    justify-content: flex-start;
+    gap: 0.12rem;
+  }
+
+  .day-night-btn.mode-toggle-mobile {
+    display: inline-flex;
+    margin-left: auto;
+  }
+
+  .day-night-btn.mode-toggle-desktop {
+    display: none;
+  }
+
+  .topbar-right {
+    width: 100%;
+    margin-left: 0;
+    justify-content: space-between;
+    gap: 0.45rem;
+  }
+
   .workspace {
     grid-template-columns: minmax(0, 1fr);
     padding: 0.5rem 1rem 2rem;
@@ -3466,6 +3498,12 @@ a {
 
   .day-night-btn.mode-toggle-desktop {
     display: none;
+  }
+
+  .topbar-right {
+    width: 100%;
+    justify-content: center;
+    gap: 0.42rem;
   }
 
   .nav-link-btn {
@@ -3780,6 +3818,18 @@ a {
   .back-to-top {
     right: 0.9rem;
     bottom: 0.9rem;
+  }
+}
+
+@media (max-width: 440px) {
+  .day-night-btn.mode-toggle-mobile {
+    width: 34px;
+    height: 34px;
+    padding: 0;
+  }
+
+  .day-night-btn.mode-toggle-mobile .mode-toggle-label {
+    display: none;
   }
 }
 
