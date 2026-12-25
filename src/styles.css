@@ -1,7 +1,7 @@
 /* ============================================================================
    La Forensica — Fluid Forensic Digital Library
    Themes:     modern | vintage   ×   day | night
-   Fonts:      Outfit / Urbanist, Plus Jakarta Sans, JetBrains Mono
+   Fonts:      Courier Prime (Vintage) / Outfit (Modern), Plus Jakarta Sans, JetBrains Mono
    ============================================================================ */
 
 :root,
@@ -67,8 +67,8 @@
   --book-text: #faf2e6;
   --bookend-bg: linear-gradient(135deg, #8b1e2a 0%, #4e1018 100%);
 
-  --font-masthead: 'Urbanist', 'Plus Jakarta Sans', system-ui, sans-serif;
-  --font-display: 'Urbanist', 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-masthead: 'Courier Prime', 'JetBrains Mono', ui-monospace, monospace;
+  --font-display: 'Courier Prime', 'JetBrains Mono', ui-monospace, monospace;
   --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
   --title-stroke: rgba(150, 33, 48, 0.72);
@@ -843,6 +843,12 @@ a {
   letter-spacing: -0.03em;
 }
 
+[data-style='vintage'] .brand-title {
+  font-size: clamp(2.15rem, 4.6vw, 3.7rem);
+  letter-spacing: -0.025em;
+  gap: 0.18em;
+}
+
 .title-prefix {
   font-weight: 400;
   color: var(--accent);
@@ -852,8 +858,18 @@ a {
 
 [data-style='vintage'] .title-prefix {
   font-style: italic;
-  font-weight: 300;
+  font-weight: 400;
   color: var(--gold);
+  letter-spacing: -0.01em;
+}
+
+[data-style='vintage'] .overview-tile-title,
+[data-style='vintage'] .results-heading,
+[data-style='vintage'] .spotlight-title,
+[data-style='vintage'] .activity-title,
+[data-style='vintage'] .activity-card-title,
+[data-style='vintage'] .book-title {
+  letter-spacing: -0.02em;
 }
 
 .title-main {
@@ -3567,6 +3583,10 @@ a {
 
   .brand-title {
     font-size: clamp(1.65rem, 8.2vw, 2.55rem);
+  }
+
+  [data-style='vintage'] .brand-title {
+    font-size: clamp(1.38rem, 6.6vw, 2.15rem);
   }
 
   [data-style='modern'] .title-frame {
