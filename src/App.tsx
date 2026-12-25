@@ -428,7 +428,7 @@ export default function App() {
 
   return (
     <div className="app-shell">
-      <ForensicBackdrop />
+      <ForensicBackdrop themeStyle={themeStyle} />
 
       <header className="hero-header">
         <nav className="masthead-topbar" aria-label="Primary navigation">

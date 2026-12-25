@@ -90,7 +90,7 @@ export function RightRail({
         <div className="activity-head">
           <div>
             <h2 className="activity-title">Reading log</h2>
-            <p className="activity-sub">Your latest chapters &amp; bookmarks</p>
+            <p className="activity-sub">Recent &amp; saved volumes</p>
           </div>
           {feedTab === 'saved' && savedItems.length > 0 && (
             <button type="button" className="activity-view-all" onClick={onViewAllSaved}>
