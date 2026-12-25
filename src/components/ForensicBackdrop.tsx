@@ -232,8 +232,8 @@ export function ForensicBackdrop({ themeStyle }: ForensicBackdropProps) {
               <path d="M1370 176h18M1379 167v18" stroke="currentColor" strokeWidth="1.3" />
               <path d="M52 740h14M59 733v14" stroke="currentColor" strokeWidth="1.1" opacity="0.55" />
               <path d="M1374 740h14M1381 733v14" stroke="currentColor" strokeWidth="1.1" opacity="0.55" />
-              <line x1="720" y1="18" x2="720" y2="30" stroke="currentColor" strokeWidth="1.3" opacity="0.6" />
-              <line x1="720" y1="322" x2="720" y2="334" stroke="currentColor" strokeWidth="1.3" opacity="0.6" />
+              <line x1="720" y1="68" x2="720" y2="80" stroke="currentColor" strokeWidth="1.3" opacity="0.6" />
+              <line x1="720" y1="274" x2="720" y2="286" stroke="currentColor" strokeWidth="1.3" opacity="0.6" />
             </g>
 
             {/* Horizontal measurement ticks along the header axis */}

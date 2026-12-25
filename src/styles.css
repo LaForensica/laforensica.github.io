@@ -3249,10 +3249,20 @@ a {
 
   .title-frame {
     padding: 0.42rem 1.25rem;
+    max-width: 100%;
   }
 
   .brand-title {
     font-size: clamp(2.15rem, 11vw, 3.2rem);
+  }
+
+  [data-style='modern'] .title-frame {
+    padding: 0.44rem 1.05rem;
+    max-width: 100%;
+  }
+
+  [data-style='modern'] .brand-title {
+    font-size: clamp(1.42rem, 7.2vw, 2.35rem);
   }
 
   .workspace {
