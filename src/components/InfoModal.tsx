@@ -1,5 +1,5 @@
-import { useEffect, useState } from 'react';
-import { BarChart3, Download, Lock, Plus, ShieldCheck, X } from 'lucide-react';
+import { useEffect, useRef, useState } from 'react';
+import { BarChart3, Download, Lock, Plus, ShieldCheck, Upload, X } from 'lucide-react';
 import type { CollectionMeta, FormatCategory, LocalCustomEntry } from '../types';
 
 export type InfoTab = 'collections' | 'add' | 'privacy';
@@ -17,6 +17,7 @@ interface InfoModalProps {
   onAddEntry: (entry: LocalCustomEntry) => void;
   onExportData: () => void;
   onExportCsv: () => void;
+  onImportFile: (file: File) => void;
 }
 
 export function InfoModal({
@@ -32,8 +33,10 @@ export function InfoModal({
   onAddEntry,
   onExportData,
   onExportCsv,
+  onImportFile,
 }: InfoModalProps) {
   const [tab, setTab] = useState<InfoTab>(initialTab);
+  const fileInputRef = useRef<HTMLInputElement>(null);
   const [name, setName] = useState('');
   const [url, setUrl] = useState('');
   const [collection, setCollection] = useState(collectionsMeta[0]?.id || 'Custom Entries');
@@ -282,6 +285,25 @@ export function InfoModal({
                   </p>
                 </div>
                 <div className="export-actions">
+                  <input
+                    ref={fileInputRef}
+                    type="file"
+                    accept="application/json,.json"
+                    style={{ display: 'none' }}
+                    onChange={(e) => {
+                      const file = e.target.files?.[0];
+                      if (file) onImportFile(file);
+                      e.target.value = '';
+                    }}
+                  />
+                  <button
+                    type="button"
+                    className="btn-secondary"
+                    onClick={() => fileInputRef.current?.click()}
+                  >
+                    <Upload size={14} />
+                    <span>Import</span>
+                  </button>
                   <button type="button" className="btn-secondary" onClick={onExportCsv}>
                     <Download size={14} />
                     <span>CSV</span>

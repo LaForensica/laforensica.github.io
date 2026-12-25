@@ -38,10 +38,17 @@ export function getActiveEngine(): 'wasm' | 'js' {
   return wasmInstance ? 'wasm' : 'js';
 }
 
+function searchableName(item: LibraryItem): string {
+  if (!item.spineTitle) return item.name;
+  return item.name.toLowerCase().includes(item.spineTitle.toLowerCase())
+    ? item.name
+    : `${item.name} ${item.spineTitle}`;
+}
+
 function toEngineInput(items: LibraryItem[]): EngineItemInput[] {
   return items.map((item) => ({
     id: item.id,
-    name: item.name,
+    name: searchableName(item),
     collection: item.collection,
     subfolder: item.subfolder,
     format: item.format,
@@ -84,7 +91,7 @@ function levenshteinBounded(a: string, b: string, maxDist: number): number {
 function scoreItem(item: LibraryItem, queryLower: string, queryTokens: string[]): number | null {
   if (queryTokens.length === 0) return 0;
 
-  const nameLower = item.name.toLowerCase();
+  const nameLower = searchableName(item).toLowerCase();
   const collectionLower = item.collection.toLowerCase();
   const subfolderLower = item.subfolder.toLowerCase();
   const extLower = item.extension.toLowerCase();

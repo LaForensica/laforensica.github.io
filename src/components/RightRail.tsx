@@ -7,6 +7,9 @@ interface RightRailProps {
   recentItems: LibraryItem[];
   savedItems: LibraryItem[];
   readingStatuses: Record<string, ReadingStatus>;
+  totalVisible: number;
+  finishedCount: number;
+  readingCount: number;
   onSelectItem: (item: LibraryItem) => void;
   onShuffleSpotlight: () => void;
   onViewAllSaved: () => void;
@@ -17,12 +20,16 @@ export function RightRail({
   recentItems,
   savedItems,
   readingStatuses,
+  totalVisible,
+  finishedCount,
+  readingCount,
   onSelectItem,
   onShuffleSpotlight,
   onViewAllSaved,
 }: RightRailProps) {
   const [feedTab, setFeedTab] = useState<'recent' | 'saved'>('recent');
   const feedItems = feedTab === 'recent' ? recentItems : savedItems.slice(0, 6);
+  const pct = totalVisible > 0 ? Math.round((finishedCount / totalVisible) * 100) : 0;
 
   return (
     <aside className="right-rail" aria-label="Spotlight and reading activity">
@@ -97,6 +104,23 @@ export function RightRail({
               View all
             </button>
           )}
+        </div>
+
+        <div className="reading-progress-box">
+          <div className="reading-progress-top">
+            <span>
+              <strong>{finishedCount}</strong> / {totalVisible} finished
+            </span>
+            {readingCount > 0 && (
+              <span className="reading-progress-active">{readingCount} reading</span>
+            )}
+          </div>
+          <div className="reading-progress-track" aria-hidden="true">
+            <div
+              className="reading-progress-fill"
+              style={{ width: `${finishedCount > 0 ? Math.max(3, pct) : 0}%` }}
+            />
+          </div>
         </div>
 
         <div className="activity-tabs" role="tablist" aria-label="Activity feed">

@@ -97,6 +97,61 @@ export function exportPersonalData(
   URL.revokeObjectURL(url);
 }
 
+export interface ImportedPersonalData {
+  bookmarkIds: string[];
+  readingStatuses: Record<string, ReadingStatus>;
+  notes: Record<string, string>;
+  customEntries: LocalCustomEntry[];
+}
+
+export function parseImportedPersonalData(rawJson: string): ImportedPersonalData {
+  const parsed = JSON.parse(rawJson) as Record<string, unknown>;
+  if (!parsed || typeof parsed !== 'object') {
+    throw new Error('Invalid JSON file.');
+  }
+  const bookmarkIds: string[] = [];
+  if (Array.isArray(parsed.bookmarks)) {
+    for (const entry of parsed.bookmarks) {
+      if (typeof entry === 'string') {
+        bookmarkIds.push(entry);
+      } else if (entry && typeof entry === 'object' && typeof (entry as { id?: unknown }).id === 'string') {
+        bookmarkIds.push((entry as { id: string }).id);
+      }
+    }
+  }
+  const readingStatuses: Record<string, ReadingStatus> = {};
+  if (parsed.readingStatuses && typeof parsed.readingStatuses === 'object') {
+    for (const [k, v] of Object.entries(parsed.readingStatuses as Record<string, unknown>)) {
+      if (v === 'reading' || v === 'finished' || v === 'unread') {
+        readingStatuses[k] = v;
+      }
+    }
+  }
+  const notes: Record<string, string> = {};
+  if (parsed.notes && typeof parsed.notes === 'object') {
+    for (const [k, v] of Object.entries(parsed.notes as Record<string, unknown>)) {
+      if (typeof v === 'string' && v.trim()) {
+        notes[k] = v;
+      }
+    }
+  }
+  const customEntries: LocalCustomEntry[] = [];
+  if (Array.isArray(parsed.customEntries)) {
+    for (const item of parsed.customEntries) {
+      if (
+        item &&
+        typeof item === 'object' &&
+        typeof (item as LocalCustomEntry).id === 'string' &&
+        typeof (item as LocalCustomEntry).name === 'string' &&
+        typeof (item as LocalCustomEntry).url === 'string'
+      ) {
+        customEntries.push(item as LocalCustomEntry);
+      }
+    }
+  }
+  return { bookmarkIds, readingStatuses, notes, customEntries };
+}
+
 function escapeCsvCell(value: string): string {
   const safe = value.replace(/"/g, '""');
   return `"${safe}"`;

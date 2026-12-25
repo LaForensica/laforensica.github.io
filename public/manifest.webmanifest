@@ -1,0 +1,18 @@
+{
+  "name": "La Forensica",
+  "short_name": "La Forensica",
+  "description": "Digital library bookshelf linked to Google Drive.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0d13",
+  "theme_color": "#0b0d13",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

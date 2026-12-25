@@ -182,14 +182,7 @@ export function formatDate(iso: string | null): string {
 }
 
 export function detectExtension(name: string, mimeType: string): string {
-  const cleaned = name.replace(/\s*\(\d+\)\s*$/, '').trim();
-  const dot = cleaned.lastIndexOf('.');
-  if (dot > 0 && dot < cleaned.length - 1) {
-    const ext = cleaned.slice(dot + 1).toLowerCase();
-    if (ext.length <= 10 && /^[a-z0-9~]+$/.test(ext)) {
-      return ext;
-    }
-  }
+  // Trust authoritative Drive MIME types first so misnamed PDFs (e.g. .genetics) get clean badges.
   if (mimeType === 'application/pdf') return 'pdf';
   if (mimeType.includes('presentationml')) return 'pptx';
   if (mimeType.includes('ms-powerpoint')) return 'ppt';
@@ -199,6 +192,14 @@ export function detectExtension(name: string, mimeType: string): string {
   if (mimeType === 'image/jpeg') return 'jpg';
   if (mimeType === 'image/png') return 'png';
   if (mimeType === 'text/plain') return 'txt';
+  const cleaned = name.replace(/\s*\(\d+\)\s*$/, '').trim();
+  const dot = cleaned.lastIndexOf('.');
+  if (dot > 0 && dot < cleaned.length - 1) {
+    const ext = cleaned.slice(dot + 1).toLowerCase();
+    if (ext.length <= 10 && /^[a-z0-9~]+$/.test(ext)) {
+      return ext;
+    }
+  }
   return 'file';
 }
 

@@ -51,6 +51,7 @@ import {
   loadColorMode,
   loadStoredState,
   loadThemeStyle,
+  parseImportedPersonalData,
   saveColorMode,
   saveStoredState,
   saveThemeStyle,
@@ -68,11 +69,28 @@ import type {
 } from './types';
 
 const PAGE_SIZE = 48;
+const INSTAGRAM_URL = 'https://www.instagram.com/laforensica/';
 const FORMAT_ORDER: FormatCategory[] = ['all', 'pdf', 'slides', 'docs', 'video', 'image', 'other'];
-const THEME_OPTIONS: { id: ThemeStyle; label: string; title: string }[] = [
-  { id: 'vintage', label: 'Vintage', title: 'Vintage dark-library aesthetic' },
-  { id: 'modern', label: 'Modern', title: 'Modern forensic-glass aesthetic' },
+const STATUS_FILTER_OPTIONS: { id: 'all' | ReadingStatus; label: string }[] = [
+  { id: 'all', label: 'Any status' },
+  { id: 'unread', label: 'Unread' },
+  { id: 'reading', label: 'Reading' },
+  { id: 'finished', label: 'Finished' },
 ];
+const THEME_OPTIONS: { id: ThemeStyle; label: string; title: string }[] = [
+  { id: 'vintage', label: 'Vintage', title: 'Vintage library aesthetic' },
+  { id: 'modern', label: 'Modern', title: 'Modern fluid aesthetic' },
+];
+
+function InstagramIcon({ size = 14 }: { size?: number }) {
+  return (
+    <svg viewBox="0 0 24 24" width={size} height={size} fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <rect x="3" y="3" width="18" height="18" rx="5.5" />
+      <circle cx="12" cy="12" r="4.1" />
+      <circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none" />
+    </svg>
+  );
+}
 
 export default function App() {
   const [stored, setStored] = useState<StoredState>(() => loadStoredState());
@@ -86,6 +104,7 @@ export default function App() {
   const [selectedSubfolder, setSelectedSubfolder] = useState<string>('all');
   const [bookmarksOnly, setBookmarksOnly] = useState(false);
   const [selectedFormat, setSelectedFormat] = useState<FormatCategory>('all');
+  const [statusFilter, setStatusFilter] = useState<'all' | ReadingStatus>('all');
   const [hideSystem, setHideSystem] = useState(true);
   const [hideDuplicates, setHideDuplicates] = useState(true);
   const [sortBy, setSortBy] = useState<SortMode>('relevance');
@@ -227,9 +246,29 @@ export default function App() {
     () =>
       searchResult.items
         .map(({ id }) => itemById.get(id))
-        .filter((item): item is LibraryItem => Boolean(item) && (!hideDuplicates || !item!.isDuplicate)),
-    [searchResult.items, itemById, hideDuplicates]
+        .filter((item): item is LibraryItem => {
+          if (!item) return false;
+          if (hideDuplicates && item.isDuplicate) return false;
+          if (statusFilter !== 'all') {
+            const st = stored.readingStatuses[item.id] ?? 'unread';
+            if (st !== statusFilter) return false;
+          }
+          return true;
+        }),
+    [searchResult.items, itemById, hideDuplicates, statusFilter, stored.readingStatuses]
   );
+
+  const visibleProgressCounts = useMemo(() => {
+    let finished = 0;
+    let reading = 0;
+    for (const item of allItems) {
+      if ((hideSystem && item.isSystem) || (hideDuplicates && item.isDuplicate)) continue;
+      const st = stored.readingStatuses[item.id];
+      if (st === 'finished') finished += 1;
+      else if (st === 'reading') reading += 1;
+    }
+    return { finished, reading };
+  }, [allItems, hideSystem, hideDuplicates, stored.readingStatuses]);
 
   const recentItems = useMemo(
     () =>
@@ -261,7 +300,7 @@ export default function App() {
 
   useEffect(() => {
     setPage(1);
-  }, [queryText, selectedCollection, selectedSubfolder, selectedFormat, hideSystem, hideDuplicates, sortBy, bookmarksOnly, groupByCollection]);
+  }, [queryText, selectedCollection, selectedSubfolder, selectedFormat, statusFilter, hideSystem, hideDuplicates, sortBy, bookmarksOnly, groupByCollection]);
 
   const activeCollectionMeta = collections.find((c) => c.id === selectedCollection);
 
@@ -299,6 +338,7 @@ export default function App() {
     setSelectedCollection('all');
     setSelectedSubfolder('all');
     setSelectedFormat('all');
+    setStatusFilter('all');
     setQueryText('');
     setSortBy('relevance');
     setGroupByCollection(false);
@@ -417,6 +457,35 @@ export default function App() {
     notify('Catalog exported as CSV');
   }
 
+  async function handleImportFile(file: File) {
+    try {
+      const text = await file.text();
+      const imported = parseImportedPersonalData(text);
+      setStored((prev) => {
+        const mergedBookmarks = [...new Set([...prev.bookmarks, ...imported.bookmarkIds])];
+        const mergedStatuses = { ...prev.readingStatuses, ...imported.readingStatuses };
+        const mergedNotes = { ...prev.notes, ...imported.notes };
+        const existingCustomIds = new Set(prev.customEntries.map((e) => e.id));
+        const mergedCustom = [
+          ...imported.customEntries.filter((e) => !existingCustomIds.has(e.id)),
+          ...prev.customEntries,
+        ];
+        return {
+          ...prev,
+          bookmarks: mergedBookmarks,
+          readingStatuses: mergedStatuses,
+          notes: mergedNotes,
+          customEntries: mergedCustom,
+        };
+      });
+      notify(
+        `Imported ${imported.bookmarkIds.length} saved · ${Object.keys(imported.notes).length} notes`
+      );
+    } catch {
+      notify('Could not read backup file — please select a valid JSON export');
+    }
+  }
+
   function openInfo(tab: InfoTab) {
     setModalTab(tab);
     setModalOpen(true);
@@ -425,9 +494,17 @@ export default function App() {
   function clearFilters() {
     setQueryText('');
     setSelectedFormat('all');
+    setStatusFilter('all');
     setBookmarksOnly(false);
     setSelectedCollection('all');
     setSelectedSubfolder('all');
+  }
+
+  function searchAllShelves() {
+    setBookmarksOnly(false);
+    setSelectedCollection('all');
+    setSelectedSubfolder('all');
+    setViewMode('grid');
   }
 
   const currentHeading = bookmarksOnly
@@ -443,7 +520,10 @@ export default function App() {
   const noteCount = Object.keys(stored.notes).length;
   const totalFormatPool = Object.values(searchResult.format_counts).reduce((a, b) => a + b, 0);
   const activeFilterCount =
-    (selectedFormat !== 'all' ? 1 : 0) + (!hideSystem ? 1 : 0) + (!hideDuplicates ? 1 : 0);
+    (selectedFormat !== 'all' ? 1 : 0) +
+    (statusFilter !== 'all' ? 1 : 0) +
+    (!hideSystem ? 1 : 0) +
+    (!hideDuplicates ? 1 : 0);
 
   return (
     <div className="app-shell" data-weather={weather.kind}>
@@ -479,6 +559,16 @@ export default function App() {
             </button>
           </div>
 
+          <button
+            type="button"
+            className="day-night-btn mode-toggle-mobile"
+            onClick={() => setColorMode((prev) => (prev === 'day' ? 'night' : 'day'))}
+            aria-label={`Switch to ${colorMode === 'day' ? 'night' : 'day'} mode`}
+            title={`Switch to ${colorMode === 'day' ? 'Night' : 'Day'} mode`}
+          >
+            {colorMode === 'day' ? <Sun size={14} aria-hidden="true" /> : <Moon size={14} aria-hidden="true" />}
+          </button>
+
           <div className="topbar-right">
             <div className="topbar-actions">
               <button
@@ -501,6 +591,16 @@ export default function App() {
                 <span>Add</span>
               </button>
               <a
+                href={INSTAGRAM_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="header-action-btn header-icon-btn"
+                aria-label="La Forensica on Instagram (@laforensica)"
+                title="@laforensica on Instagram"
+              >
+                <InstagramIcon size={14} />
+              </a>
+              <a
                 href={rawCatalog.rootFolderUrl}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -512,7 +612,7 @@ export default function App() {
               </a>
             </div>
 
-            <div className="theme-strip" role="group" aria-label="Theme and lighting">
+            <div className="theme-strip" role="group" aria-label="Theme style">
               {THEME_OPTIONS.map((opt) => (
                 <button
                   key={opt.id}
@@ -526,27 +626,27 @@ export default function App() {
                   <span>{opt.label}</span>
                 </button>
               ))}
-              <span className="theme-divider" aria-hidden="true" />
-              <button
-                type="button"
-                className="day-night-btn"
-                onClick={() => setColorMode((prev) => (prev === 'day' ? 'night' : 'day'))}
-                aria-label={`Switch to ${colorMode === 'day' ? 'night' : 'day'} mode`}
-                title={`Switch to ${colorMode === 'day' ? 'Night' : 'Day'} mode`}
-              >
-                {colorMode === 'day' ? (
-                  <>
-                    <Sun size={13} aria-hidden="true" />
-                    <span>Day</span>
-                  </>
-                ) : (
-                  <>
-                    <Moon size={13} aria-hidden="true" />
-                    <span>Night</span>
-                  </>
-                )}
-              </button>
             </div>
+
+            <button
+              type="button"
+              className="day-night-btn mode-toggle-desktop"
+              onClick={() => setColorMode((prev) => (prev === 'day' ? 'night' : 'day'))}
+              aria-label={`Switch to ${colorMode === 'day' ? 'night' : 'day'} mode`}
+              title={`Switch to ${colorMode === 'day' ? 'Night' : 'Day'} mode`}
+            >
+              {colorMode === 'day' ? (
+                <>
+                  <Sun size={13} aria-hidden="true" />
+                  <span>Day</span>
+                </>
+              ) : (
+                <>
+                  <Moon size={13} aria-hidden="true" />
+                  <span>Night</span>
+                </>
+              )}
+            </button>
           </div>
         </nav>
 
@@ -561,10 +661,20 @@ export default function App() {
             aria-label="La Forensica — Go to homepage"
             title="Go to homepage"
           >
-            <h1 className="brand-title">
-              <span className="title-prefix">La</span>
-              <span className="title-main">Forensica</span>
-            </h1>
+            <div className="brand-lockup">
+              <span className="brand-crest" aria-hidden="true">
+                <svg viewBox="0 0 36 36" width="26" height="26" fill="none">
+                  <path d="M9 27c0-7.5 4.2-16 10-18.5" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" opacity="0.55" />
+                  <path d="M14.5 29c.6-6.8 4-13.5 9.5-16.2" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" opacity="0.82" />
+                  <path d="M20.5 29.5c.8-4.5 3-8.6 6.2-10.6" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" />
+                  <circle cx="24" cy="11" r="2" fill="currentColor" opacity="0.9" />
+                </svg>
+              </span>
+              <h1 className="brand-title">
+                <span className="title-prefix">La</span>
+                <span className="title-main">Forensica</span>
+              </h1>
+            </div>
             <span className="title-curve" aria-hidden="true" />
           </a>
         </div>
@@ -707,7 +817,7 @@ export default function App() {
                       }
                     }
                   }}
-                  placeholder="Search titles, folders, or format..."
+                  placeholder="Search library..."
                   aria-label="Search library"
                 />
                 {queryText ? (
@@ -836,6 +946,19 @@ export default function App() {
                   })}
                 </div>
 
+                <div className="status-pills" role="group" aria-label="Filter by reading status">
+                  {STATUS_FILTER_OPTIONS.map((opt) => (
+                    <button
+                      key={opt.id}
+                      type="button"
+                      className={`filter-pill status-filter-pill ${statusFilter === opt.id ? 'active' : ''}`}
+                      onClick={() => setStatusFilter(opt.id)}
+                    >
+                      {opt.label}
+                    </button>
+                  ))}
+                </div>
+
                 <div className="filter-toggles">
                   {duplicateCount > 0 && (
                     <label className="toggle-label">
@@ -951,9 +1074,18 @@ export default function App() {
                   ? 'Save any book to keep it here.'
                   : 'Try another search term or reset your filters.'}
               </p>
-              <button type="button" className="btn-secondary" onClick={clearFilters}>
-                Reset filters
-              </button>
+              <div className="empty-actions">
+                {(selectedCollection !== 'all' || selectedSubfolder !== 'all' || bookmarksOnly) &&
+                  queryText.trim() && (
+                    <button type="button" className="btn-primary" onClick={searchAllShelves}>
+                      <Search size={14} aria-hidden="true" />
+                      <span>Search all shelves</span>
+                    </button>
+                  )}
+                <button type="button" className="btn-secondary" onClick={clearFilters}>
+                  Reset filters
+                </button>
+              </div>
             </div>
           ) : (
             <div
@@ -1044,6 +1176,9 @@ export default function App() {
             recentItems={recentItems}
             savedItems={savedItems}
             readingStatuses={stored.readingStatuses}
+            totalVisible={visibleTotalCount}
+            finishedCount={visibleProgressCounts.finished}
+            readingCount={visibleProgressCounts.reading}
             onSelectItem={handleSelectItem}
             onShuffleSpotlight={() => setSpotlightSeed((s) => s + 1 + Math.floor(Math.random() * 17))}
             onViewAllSaved={selectBookmarks}
@@ -1072,13 +1207,25 @@ export default function App() {
               </span>
             </button>
           </div>
-          <button
-            type="button"
-            className="footer-link-btn"
-            onClick={() => openInfo('privacy')}
-          >
-            Privacy &amp; Export
-          </button>
+          <div className="footer-right">
+            <a
+              href={INSTAGRAM_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="footer-ig-link"
+              aria-label="Follow @laforensica on Instagram"
+            >
+              <InstagramIcon size={13} />
+              <span>@laforensica</span>
+            </a>
+            <button
+              type="button"
+              className="footer-link-btn"
+              onClick={() => openInfo('privacy')}
+            >
+              Privacy &amp; Export
+            </button>
+          </div>
         </div>
       </footer>
 
@@ -1120,6 +1267,7 @@ export default function App() {
         onAddEntry={addCustomEntry}
         onExportData={handleExport}
         onExportCsv={handleExportCsv}
+        onImportFile={handleImportFile}
       />
 
       {toast && (

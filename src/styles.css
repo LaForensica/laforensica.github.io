@@ -537,12 +537,17 @@ a {
 .hero-header {
   max-width: 1440px;
   width: 100%;
-  margin: 0 auto 0.9rem;
-  padding: 0 1.75rem 1.35rem;
+  margin: 0 auto 1rem;
+  padding: 0 1.75rem 1.45rem;
   display: flex;
   flex-direction: column;
   align-items: center;
   border-bottom: 1px var(--header-rule) var(--border);
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--surface-solid) 66%, transparent) 0%,
+    transparent 100%
+  );
 }
 
 .masthead-topbar {
@@ -641,6 +646,26 @@ a {
   cursor: not-allowed;
 }
 
+.header-icon-btn {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  justify-content: center;
+}
+
+.mode-toggle-mobile {
+  display: none;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.mode-toggle-desktop {
+  display: inline-flex;
+}
+
 .header-action-accent {
   background: var(--accent);
   border-color: var(--accent);
@@ -736,16 +761,19 @@ a {
   align-items: center;
 }
 
-/* Airy borderless fluid wordmark (click anywhere to return home) */
+/* Distinguishable fluid masthead lockup (click anywhere to return home) */
 .title-frame {
   position: relative;
   display: inline-flex;
   flex-direction: column;
   align-items: center;
   gap: 0.45rem;
-  padding: 0.65rem 2.2rem 0.72rem;
+  padding: 0.85rem 2.6rem 0.78rem;
   border-radius: 999px;
-  transition: background-color 0.25s cubic-bezier(0.22, 1, 0.36, 1), transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+  border: 1px solid var(--border);
+  background: color-mix(in srgb, var(--surface-solid) 76%, transparent);
+  box-shadow: var(--shadow-sm);
+  transition: background-color 0.25s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
 .brand-home-btn {
@@ -759,7 +787,9 @@ a {
 }
 
 .brand-home-btn:hover {
-  background: var(--accent-soft);
+  background: var(--surface-solid);
+  border-color: color-mix(in srgb, var(--accent) 42%, var(--border));
+  box-shadow: var(--shadow-md);
 }
 
 .brand-home-btn:focus-visible {
@@ -767,6 +797,8 @@ a {
   outline-offset: 4px;
 }
 
+.brand-home-btn .brand-lockup,
+.brand-home-btn .brand-crest,
 .brand-home-btn .brand-title,
 .brand-home-btn .title-prefix,
 .brand-home-btn .title-main,
@@ -774,14 +806,38 @@ a {
   pointer-events: none;
 }
 
+.brand-lockup {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.58rem;
+}
+
+.brand-crest {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 15px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+[data-style='vintage'] .brand-crest {
+  color: var(--gold);
+  background: color-mix(in srgb, var(--gold) 14%, transparent);
+}
+
 .brand-title {
   margin: 0;
   display: inline-flex;
   align-items: baseline;
   justify-content: center;
-  gap: 0.26em;
+  gap: 0.24em;
   font-family: var(--font-masthead);
-  font-size: clamp(2.65rem, 5.5vw, 4.35rem);
+  font-size: clamp(2.45rem, 5.4vw, 4.35rem);
   line-height: 1;
   letter-spacing: -0.03em;
 }
@@ -1198,6 +1254,50 @@ a {
   font-weight: 600;
   cursor: pointer;
   padding: 0.15rem 0.3rem;
+}
+
+.reading-progress-box {
+  display: flex;
+  flex-direction: column;
+  gap: 0.38rem;
+  padding: 0.62rem 0.75rem;
+  border-radius: var(--radius-ctrl);
+  border: 1px solid var(--border);
+  background: var(--bg-elevated);
+}
+
+.reading-progress-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.73rem;
+  color: var(--ink-muted);
+}
+
+.reading-progress-top strong {
+  font-family: var(--font-mono);
+  color: var(--ink);
+}
+
+.reading-progress-active {
+  font-family: var(--font-mono);
+  font-size: 0.67rem;
+  color: var(--accent);
+}
+
+.reading-progress-track {
+  height: 5px;
+  border-radius: 999px;
+  background: var(--border);
+  overflow: hidden;
+}
+
+.reading-progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent), var(--gold));
+  transition: width 0.28s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .activity-tabs {
@@ -3190,6 +3290,49 @@ a {
   gap: 0.65rem;
 }
 
+.status-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.status-filter-pill.active {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--bg);
+}
+
+.empty-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  margin-top: 0.25rem;
+}
+
+.footer-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.85rem;
+  flex-wrap: wrap;
+}
+
+.footer-ig-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.34rem;
+  color: var(--ink-muted);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.76rem;
+  transition: color 0.15s ease;
+}
+
+.footer-ig-link:hover {
+  color: var(--accent);
+}
+
 .footer-left {
   display: inline-flex;
   align-items: center;
@@ -3302,16 +3445,27 @@ a {
   }
 
   .masthead-topbar {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 0.5rem;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.48rem;
     padding: 0.52rem 0;
   }
 
   .nav-links {
-    width: 100%;
-    justify-content: space-between;
+    width: auto;
+    justify-content: flex-start;
     gap: 0.1rem;
+  }
+
+  .mode-toggle-mobile {
+    display: inline-flex;
+    margin-left: auto;
+  }
+
+  .mode-toggle-desktop {
+    display: none;
   }
 
   .nav-link-btn {
@@ -3354,21 +3508,36 @@ a {
   }
 
   .title-frame {
-    padding: 0.45rem 1.35rem 0.55rem;
+    padding: 0.58rem 1.25rem 0.58rem;
     max-width: 100%;
   }
 
+  .brand-lockup {
+    gap: 0.42rem;
+  }
+
+  .brand-crest {
+    width: 34px;
+    height: 34px;
+    border-radius: 11px;
+  }
+
+  .brand-crest svg {
+    width: 20px;
+    height: 20px;
+  }
+
   .brand-title {
-    font-size: clamp(2.1rem, 10.2vw, 3.1rem);
+    font-size: clamp(1.65rem, 8.2vw, 2.55rem);
   }
 
   [data-style='modern'] .title-frame {
-    padding: 0.45rem 1.35rem 0.55rem;
+    padding: 0.58rem 1.25rem 0.58rem;
     max-width: 100%;
   }
 
   [data-style='modern'] .brand-title {
-    font-size: clamp(2.1rem, 10.2vw, 3.1rem);
+    font-size: clamp(1.65rem, 8.2vw, 2.55rem);
   }
 
   .workspace {
