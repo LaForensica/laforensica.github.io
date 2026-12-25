@@ -1,4 +1,5 @@
 import rawCatalogData from '../data/driveCatalog.json';
+import { SPINE_TITLE_OVERRIDES } from './spineTitles';
 import type {
   CollectionMeta,
   FormatCategory,
@@ -274,7 +275,7 @@ export function buildLibraryItems(customEntries: LocalCustomEntry[]): LibraryIte
       id: file.id,
       catalogCode: `LF-${String(idx + 1).padStart(3, '0')}`,
       name: file.name,
-      spineTitle: extractKeySpineTitle(file.name),
+      spineTitle: SPINE_TITLE_OVERRIDES[file.id] ?? extractKeySpineTitle(file.name),
       collection: file.topCollection,
       collectionLabel: cleanCollectionLabel(file.topCollection),
       subfolder,
