@@ -10,53 +10,57 @@ function AnthropologyScene() {
       className="coll-bg-svg scene-anthro"
       fill="none"
     >
-      {/* Subtle archaeological excavation grid trench along lower-right & left margins */}
-      <g stroke="currentColor" strokeWidth="1" opacity="0.22">
-        <path d="M980 650 L1390 650 L1420 880 L940 880 Z" strokeDasharray="6 6" />
-        <line x1="1080" y1="650" x2="1062" y2="880" strokeDasharray="4 6" />
-        <line x1="1185" y1="650" x2="1185" y2="880" strokeDasharray="4 6" />
-        <line x1="1290" y1="650" x2="1308" y2="880" strokeDasharray="4 6" />
-        <line x1="965" y1="730" x2="1405" y2="730" strokeDasharray="4 6" />
-        <line x1="952" y1="808" x2="1414" y2="808" strokeDasharray="4 6" />
+      {/* Archaeological excavation grid trench clearly framed along open right/lower area */}
+      <g stroke="currentColor" strokeWidth="1.4" opacity="0.46">
+        <path d="M900 450 L1385 450 L1415 780 L860 780 Z" strokeDasharray="8 7" />
+        <line x1="1028" y1="450" x2="1008" y2="780" strokeDasharray="5 7" />
+        <line x1="1152" y1="450" x2="1152" y2="780" strokeDasharray="5 7" />
+        <line x1="1276" y1="450" x2="1296" y2="780" strokeDasharray="5 7" />
+        <line x1="886" y1="560" x2="1398" y2="560" strokeDasharray="5 7" />
+        <line x1="872" y1="670" x2="1408" y2="670" strokeDasharray="5 7" />
       </g>
 
-      {/* Stratigraphic soil layers flowing gently across the bottom */}
+      {/* Bold stratigraphic soil layers across the lower half */}
       <g stroke="currentColor" strokeLinecap="round">
-        <path d="M-20 790 C 260 760, 560 825, 880 785 S 1260 755, 1460 790" strokeWidth="1.2" opacity="0.24" />
-        <path d="M-20 835 C 280 805, 580 865, 900 830 S 1280 800, 1460 835" strokeWidth="1.1" opacity="0.2" />
-        <path d="M-20 880 C 300 855, 620 905, 920 875 S 1300 850, 1460 880" strokeWidth="1" opacity="0.16" />
+        <path d="M-20 690 C 260 652, 560 735, 880 688 S 1260 650, 1460 692" strokeWidth="2" opacity="0.42" />
+        <path d="M-20 752 C 280 715, 580 792, 900 750 S 1280 710, 1460 752" strokeWidth="1.7" opacity="0.34" />
+        <path d="M-20 816 C 300 784, 620 854, 920 814 S 1300 780, 1460 816" strokeWidth="1.4" opacity="0.26" />
       </g>
 
-      {/* Minimal buried artifact & bone outline gradually revealed during digging cycle */}
-      <g className="anthro-reveal" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
-        {/* Stylized skull-less osteological femur / field bone line */}
-        <path d="M1115 796 C 1106 790, 1104 778, 1114 774 C 1122 771, 1127 779, 1129 784 L1232 768 C 1236 761, 1244 756, 1252 762 C 1260 768, 1256 779, 1248 782 C 1254 788, 1251 798, 1242 798 C 1234 798, 1231 790, 1230 784 L1128 800 C 1126 807, 1119 812, 1112 807 C 1106 802, 1109 796, 1115 796 Z" />
-        {/* Delicate ceramic shard & caliper arc */}
-        <path d="M1045 818 L1068 802 L1082 820 L1056 832 Z" opacity="0.65" />
+      {/* Buried osteological bone & artifact outline revealed by the sweeping trowel */}
+      <g className="anthro-reveal" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
+        <path
+          d="M1045 636 C 1030 626, 1028 606, 1044 600 C 1058 594, 1068 608, 1072 616 L1245 588 C 1252 576, 1266 568, 1279 578 C 1292 588, 1286 608, 1272 614 C 1282 624, 1277 642, 1262 642 C 1248 642, 1243 628, 1241 618 L1068 644 C 1064 656, 1052 664, 1040 656 C 1030 648, 1035 636, 1045 636 Z"
+          fill="currentColor"
+          fillOpacity="0.14"
+        />
+        <path d="M945 676 L986 648 L1010 680 L964 700 Z" fill="currentColor" fillOpacity="0.12" />
+        <path d="M1275 688 L1312 666 L1328 696 L1292 710 Z" fill="currentColor" fillOpacity="0.1" opacity="0.8" />
       </g>
 
-      {/* Minimalist excavation trowel sweeping gently over the grid layer */}
-      <g className="anthro-trowel" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M1160 732 L1204 718 L1176 756 Z" fill="currentColor" fillOpacity="0.1" />
-        <path d="M1191 728 L1220 700" />
-        <rect x="1220" y="688" width="12" height="22" rx="6" transform="rotate(45 1226 699)" fill="currentColor" fillOpacity="0.14" />
+      {/* Prominent sweeping archaeological trowel */}
+      <g className="anthro-trowel" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M1115 546 L1192 522 L1144 588 Z" fill="currentColor" fillOpacity="0.24" />
+        <path d="M1170 538 L1218 490" />
+        <rect x="1218" y="468" width="18" height="36" rx="9" transform="rotate(45 1227 486)" fill="currentColor" fillOpacity="0.32" />
       </g>
 
-      {/* Soft rising dust puffs dislodged by the trowel */}
+      {/* Visible rising excavation dust puffs */}
       <g fill="currentColor">
-        <circle className="anthro-dust d1" cx="1152" cy="756" r="4" />
-        <circle className="anthro-dust d2" cx="1174" cy="762" r="3" />
-        <circle className="anthro-dust d3" cx="1196" cy="754" r="4.5" />
-        <circle className="anthro-dust d4" cx="1215" cy="764" r="3.2" />
+        <circle className="anthro-dust d1" cx="1096" cy="586" r="7" />
+        <circle className="anthro-dust d2" cx="1132" cy="596" r="5.5" />
+        <circle className="anthro-dust d3" cx="1172" cy="582" r="8" />
+        <circle className="anthro-dust d4" cx="1208" cy="598" r="6" />
+        <circle className="anthro-dust d5" cx="1062" cy="598" r="5" />
       </g>
 
-      {/* Left-margin compass/survey crosshair */}
-      <g transform="translate(115 290)" stroke="currentColor" strokeWidth="1.2" opacity="0.28">
-        <circle cx="0" cy="0" r="56" strokeDasharray="3 6" />
-        <circle cx="0" cy="0" r="34" />
-        <line x1="-70" y1="0" x2="70" y2="0" />
-        <line x1="0" y1="-70" x2="0" y2="70" />
-        <polygon points="0,-42 6,0 0,42 -6,0" fill="currentColor" fillOpacity="0.18" />
+      {/* Survey compass rose on open left margin */}
+      <g transform="translate(132 290)" stroke="currentColor" strokeWidth="1.7" opacity="0.54">
+        <circle cx="0" cy="0" r="72" strokeDasharray="5 7" />
+        <circle cx="0" cy="0" r="44" />
+        <line x1="-90" y1="0" x2="90" y2="0" />
+        <line x1="0" y1="-90" x2="0" y2="90" />
+        <polygon points="0,-54 9,0 0,54 -9,0" fill="currentColor" fillOpacity="0.26" />
       </g>
     </svg>
   );
@@ -70,54 +74,61 @@ function BallisticsScene() {
       className="coll-bg-svg scene-ballistics"
       fill="none"
     >
-      {/* Subtle barrel muzzle outline on far left margin */}
-      <g stroke="currentColor" strokeWidth="1.4" opacity="0.26">
-        <path d="M-10 434 H122 V458 H-10" />
-        <line x1="122" y1="434" x2="122" y2="458" strokeWidth="2.2" />
-        <line x1="12" y1="446" x2="112" y2="446" strokeDasharray="8 6" opacity="0.6" />
-        {/* Faint measurement tick scale */}
-        <line x1="122" y1="474" x2="122" y2="486" />
-        <line x1="360" y1="474" x2="360" y2="482" />
-        <line x1="600" y1="474" x2="600" y2="482" />
-        <line x1="840" y1="474" x2="840" y2="482" />
-        <line x1="1080" y1="474" x2="1080" y2="482" />
-        <line x1="122" y1="446" x2="1290" y2="446" strokeDasharray="3 10" opacity="0.32" />
+      {/* Barrel muzzle clearly framed in open upper-middle band (above shelf bay) */}
+      <g stroke="currentColor" strokeWidth="2.2" opacity="0.62">
+        <path d="M-10 218 H138 V254 H-10" fill="currentColor" fillOpacity="0.1" />
+        <line x1="138" y1="214" x2="138" y2="258" strokeWidth="3.2" />
+        <line x1="16" y1="236" x2="128" y2="236" strokeDasharray="10 7" opacity="0.7" />
+        {/* Range scale along flight line */}
+        <line x1="138" y1="236" x2="1265" y2="236" strokeDasharray="5 12" strokeWidth="1.5" opacity="0.48" />
+        <line x1="138" y1="268" x2="138" y2="286" strokeWidth="1.6" />
+        <line x1="390" y1="268" x2="390" y2="280" strokeWidth="1.3" />
+        <line x1="640" y1="268" x2="640" y2="280" strokeWidth="1.3" />
+        <line x1="890" y1="268" x2="890" y2="280" strokeWidth="1.3" />
+        <line x1="1140" y1="268" x2="1140" y2="280" strokeWidth="1.3" />
       </g>
 
-      {/* Concentric forensic target reticle on right margin */}
-      <g transform="translate(1290 446)" stroke="currentColor" strokeWidth="1.3">
-        <circle cx="0" cy="0" r="108" opacity="0.16" />
-        <circle cx="0" cy="0" r="76" opacity="0.24" strokeDasharray="6 6" />
-        <circle cx="0" cy="0" r="46" opacity="0.32" />
-        <circle cx="0" cy="0" r="18" opacity="0.4" />
-        <circle cx="0" cy="0" r="3" fill="currentColor" opacity="0.55" />
-        <line x1="-126" y1="0" x2="-16" y2="0" opacity="0.25" />
-        <line x1="16" y1="0" x2="126" y2="0" opacity="0.25" />
-        <line x1="0" y1="-126" x2="0" y2="-16" opacity="0.25" />
-        <line x1="0" y1="16" x2="0" y2="126" opacity="0.25" />
+      {/* Bold concentric forensic target reticle in clear right-upper space */}
+      <g transform="translate(1265 236)" stroke="currentColor" strokeWidth="1.9">
+        <circle cx="0" cy="0" r="126" opacity="0.34" />
+        <circle cx="0" cy="0" r="90" opacity="0.46" strokeDasharray="8 6" />
+        <circle cx="0" cy="0" r="56" opacity="0.58" />
+        <circle cx="0" cy="0" r="24" opacity="0.72" />
+        <circle cx="0" cy="0" r="5" fill="currentColor" opacity="0.88" />
+        <line x1="-148" y1="0" x2="-18" y2="0" opacity="0.44" />
+        <line x1="18" y1="0" x2="148" y2="0" opacity="0.44" />
+        <line x1="0" y1="-148" x2="0" y2="-18" opacity="0.44" />
+        <line x1="0" y1="18" x2="0" y2="148" opacity="0.44" />
 
-        {/* Repeating impact shock rings when bullet hits bullseye */}
-        <circle className="ballistics-ring r1" cx="0" cy="0" r="8" strokeWidth="1.6" />
-        <circle className="ballistics-ring r2" cx="0" cy="0" r="8" strokeWidth="1.2" />
-        <circle className="ballistics-flash" cx="0" cy="0" r="14" fill="currentColor" stroke="none" />
+        {/* Vivid expanding impact shock rings */}
+        <circle className="ballistics-ring r1" cx="0" cy="0" r="10" strokeWidth="2.8" />
+        <circle className="ballistics-ring r2" cx="0" cy="0" r="10" strokeWidth="2.2" />
+        <circle className="ballistics-flash" cx="0" cy="0" r="20" fill="currentColor" stroke="none" />
       </g>
 
-      {/* Subtle muzzle pulse at barrel exit */}
-      <g transform="translate(122 446)">
-        <ellipse className="ballistics-muzzle" cx="14" cy="0" rx="22" ry="11" fill="currentColor" />
+      {/* Secondary lower-right subtle target silhouette framing the shelf */}
+      <g transform="translate(1265 690)" stroke="currentColor" strokeWidth="1.4" opacity="0.3">
+        <circle cx="0" cy="0" r="84" strokeDasharray="6 8" />
+        <circle cx="0" cy="0" r="46" />
+        <circle cx="0" cy="0" r="10" fill="currentColor" />
       </g>
 
-      {/* Traveling streamlined projectile & delicate vapor trail */}
+      {/* Vivid muzzle flash at barrel exit */}
+      <g transform="translate(138 236)">
+        <ellipse className="ballistics-muzzle" cx="24" cy="0" rx="38" ry="18" fill="currentColor" />
+      </g>
+
+      {/* Streamlined high-contrast projectile with sleek velocity trail */}
       <g className="ballistics-bullet">
-        <line x1="-90" y1="446" x2="-8" y2="446" stroke="currentColor" strokeWidth="1.4" opacity="0.55" strokeDasharray="16 6 4 6" />
-        <path d="M-8 442 H6 C 14 442, 20 444.5, 22 446 C 20 447.5, 14 450, 6 450 H-8 Z" fill="currentColor" />
+        <line x1="-160" y1="236" x2="-12" y2="236" stroke="currentColor" strokeWidth="2.4" opacity="0.72" strokeDasharray="28 10 8 10" />
+        <path d="M-12 229 H10 C 24 229, 34 233.5, 38 236 C 34 238.5, 24 243, 10 243 H-12 Z" fill="currentColor" />
       </g>
     </svg>
   );
 }
 
 function CytogeneticsScene() {
-  const rungs = Array.from({ length: 14 }, (_, i) => i);
+  const rungs = Array.from({ length: 15 }, (_, i) => i);
 
   return (
     <svg
@@ -126,32 +137,30 @@ function CytogeneticsScene() {
       className="coll-bg-svg scene-cyto"
       fill="none"
     >
-      {/* Gently breathing DNA double helix along right margin */}
-      <g transform="translate(1295 80)" className="cyto-helix">
+      {/* Prominent glowing DNA double helix down the right side */}
+      <g transform="translate(1285 60)" className="cyto-helix">
         <path
-          className="cyto-strand-a"
-          d="M-38 0 C 56 85, -56 170, 38 255 S -56 425, 38 510 S -56 680, 38 765"
+          d="M-48 0 C 70 84, -70 168, 48 252 S -70 420, 48 504 S -70 672, 48 756"
           stroke="currentColor"
-          strokeWidth="2"
-          opacity="0.34"
+          strokeWidth="3.2"
+          opacity="0.62"
           strokeLinecap="round"
         />
         <path
-          className="cyto-strand-b"
-          d="M38 0 C -56 85, 56 170, -38 255 S 56 425, -38 510 S 56 680, -38 765"
+          d="M48 0 C -70 84, 70 168, -48 252 S 70 420, -48 504 S 70 672, -48 756"
           stroke="currentColor"
-          strokeWidth="2"
-          opacity="0.26"
+          strokeWidth="3.2"
+          opacity="0.48"
           strokeLinecap="round"
         />
         {rungs.map((i) => {
-          const y = 26 + i * 52;
-          const wave = Math.sin(i * 0.85) * 34;
+          const y = 26 + i * 50;
+          const wave = Math.sin(i * 0.85) * 44;
           return (
             <g
               key={i}
               className="cyto-rung"
-              style={{ animationDelay: `${(i * 0.28).toFixed(2)}s` }}
+              style={{ animationDelay: `${(i * 0.24).toFixed(2)}s` }}
             >
               <line
                 x1={-wave}
@@ -159,23 +168,23 @@ function CytogeneticsScene() {
                 x2={wave}
                 y2={y}
                 stroke="currentColor"
-                strokeWidth="1.35"
+                strokeWidth="2.1"
                 strokeLinecap="round"
               />
-              <circle cx={-wave} cy={y} r="2.6" fill="currentColor" />
-              <circle cx={wave} cy={y} r="2.6" fill="currentColor" />
+              <circle cx={-wave} cy={y} r="4" fill="currentColor" />
+              <circle cx={wave} cy={y} r="4" fill="currentColor" />
             </g>
           );
         })}
       </g>
 
-      {/* Faint secondary X-chromosome silhouette on left margin */}
-      <g transform="translate(112 690)" className="cyto-chromo" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round">
-        <path d="M-24 -54 C -10 -12, -10 12, -26 54" opacity="0.24" />
-        <path d="M24 -54 C 10 -12, 10 12, 26 54" opacity="0.24" />
-        <line x1="-10" y1="0" x2="10" y2="0" opacity="0.3" />
-        <line x1="-16" y1="-26" x2="-12" y2="-26" strokeWidth="2.4" opacity="0.22" />
-        <line x1="12" y1="28" x2="17" y2="28" strokeWidth="2.4" opacity="0.22" />
+      {/* Secondary floating X-chromosome on open left margin */}
+      <g transform="translate(128 620)" className="cyto-chromo" stroke="currentColor" strokeWidth="3.2" strokeLinecap="round">
+        <path d="M-34 -76 C -14 -18, -14 18, -36 76" opacity="0.5" />
+        <path d="M34 -76 C 14 -18, 14 18, 36 76" opacity="0.5" />
+        <line x1="-14" y1="0" x2="14" y2="0" opacity="0.62" />
+        <line x1="-24" y1="-38" x2="-16" y2="-38" strokeWidth="4" opacity="0.42" />
+        <line x1="16" y1="40" x2="25" y2="40" strokeWidth="4" opacity="0.42" />
       </g>
     </svg>
   );
@@ -189,22 +198,22 @@ function ToxicologyScene() {
       className="coll-bg-svg scene-tox"
       fill="none"
     >
-      <g transform="translate(1250 560)" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
-        {/* Minimalist Erlenmeyer assay flask */}
-        <path d="M-22 -140 H22 M-16 -140 V-65 L-84 68 A 18 18 0 0 0 -68 94 H68 A 18 18 0 0 0 84 68 L16 -65 V-140" opacity="0.28" />
-        <path d="M-54 14 Q -24 2, 0 14 T 54 14 L74 56 A 14 14 0 0 1 62 76 H-62 A 14 14 0 0 1 -74 56 Z" fill="currentColor" fillOpacity="0.1" strokeOpacity="0.28" />
+      <g transform="translate(1250 560) scale(1.18)" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M-24 -146 H24 M-18 -146 V-66 L-88 70 A 20 20 0 0 0 -70 98 H70 A 20 20 0 0 0 88 70 L18 -66 V-146" opacity="0.58" />
+        <path d="M-56 16 Q -24 2, 0 16 T 56 16 L76 58 A 14 14 0 0 1 64 78 H-64 A 14 14 0 0 1 -76 58 Z" fill="currentColor" fillOpacity="0.2" strokeOpacity="0.58" />
 
-        {/* Rising vapor/assay bubbles */}
-        <circle className="tox-bubble b1" cx="-18" cy="40" r="5" />
-        <circle className="tox-bubble b2" cx="14" cy="52" r="3.6" />
-        <circle className="tox-bubble b3" cx="0" cy="-20" r="4.2" />
-        <circle className="tox-bubble b4" cx="-4" cy="-95" r="5.5" />
-        <circle className="tox-bubble b5" cx="8" cy="-160" r="6.2" />
+        <circle className="tox-bubble b1" cx="-22" cy="40" r="7" />
+        <circle className="tox-bubble b2" cx="18" cy="54" r="5" />
+        <circle className="tox-bubble b3" cx="-2" cy="-22" r="6" />
+        <circle className="tox-bubble b4" cx="-8" cy="-98" r="8" />
+        <circle className="tox-bubble b5" cx="12" cy="-162" r="9" />
+        <circle className="tox-bubble b6" cx="-26" cy="-190" r="6" />
       </g>
-      {/* Subtle falling titration drop on upper-left */}
-      <g transform="translate(120 260)" stroke="currentColor" strokeWidth="1.3" opacity="0.26">
-        <path d="M-12 -50 H12 L6 -18 H-6 Z" />
-        <circle className="tox-drop" cx="0" cy="-4" r="3.8" fill="currentColor" stroke="none" />
+
+      {/* Titration pipette & falling droplet on left margin */}
+      <g transform="translate(128 240)" stroke="currentColor" strokeWidth="2.2" opacity="0.58">
+        <path d="M-18 -68 H18 L8 -22 H-8 Z" fill="currentColor" fillOpacity="0.14" />
+        <circle className="tox-drop" cx="0" cy="-6" r="6" fill="currentColor" stroke="none" />
       </g>
     </svg>
   );
@@ -218,14 +227,14 @@ function Sem2Scene() {
       className="coll-bg-svg scene-sem2"
       fill="none"
     >
-      {/* Minimal isotropic mineral prism + refracted light ray */}
-      <g transform="translate(1265 560)" stroke="currentColor" strokeWidth="1.4">
-        <polygon points="0,-105 94,-24 58,92 -58,92 -94,-24" opacity="0.24" fill="currentColor" fillOpacity="0.05" />
-        <path d="M0 -105 L-24 2 L0 92 L24 2 Z" opacity="0.18" />
-        <line x1="-94" y1="-24" x2="94" y2="-24" opacity="0.16" />
-        <line className="sem2-ray" x1="-220" y1="-55" x2="-40" y2="-10" opacity="0.34" strokeWidth="1.6" />
-        <line className="sem2-ray r2" x1="40" y1="-10" x2="210" y2="52" opacity="0.28" strokeWidth="1.4" />
-        <line className="sem2-ray r3" x1="40" y1="-10" x2="215" y2="-38" opacity="0.2" strokeWidth="1.1" />
+      <g transform="translate(1245 500) scale(1.22)" stroke="currentColor" strokeWidth="2.2">
+        <polygon points="0,-108 98,-26 60,96 -60,96 -98,-26" opacity="0.56" fill="currentColor" fillOpacity="0.12" />
+        <path d="M0 -108 L-26 2 L0 96 L26 2 Z" opacity="0.42" />
+        <line x1="-98" y1="-26" x2="98" y2="-26" opacity="0.34" />
+        <line className="sem2-ray" x1="-300" y1="-72" x2="-40" y2="-10" strokeWidth="2.8" />
+        <line className="sem2-ray r2" x1="40" y1="-10" x2="260" y2="68" strokeWidth="2.4" />
+        <line className="sem2-ray r3" x1="40" y1="-10" x2="260" y2="-48" strokeWidth="2" />
+        <line className="sem2-ray r4" x1="40" y1="-10" x2="250" y2="14" strokeWidth="1.8" />
       </g>
     </svg>
   );
@@ -239,11 +248,11 @@ function BooksScene() {
       className="coll-bg-svg scene-books"
       fill="none"
     >
-      {/* Minimal open reference volume with gently arcing page turn */}
-      <g transform="translate(1260 610)" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round">
-        <path d="M-110 42 C -65 20, -25 22, 0 42 C 25 22, 65 20, 110 42 V-55 C 65 -74, 25 -72, 0 -52 C -25 -72, -65 -74, -110 -55 Z" opacity="0.24" fill="currentColor" fillOpacity="0.05" />
-        <line x1="0" y1="-52" x2="0" y2="42" opacity="0.28" />
-        <path className="books-page" d="M0 -52 C 25 -74, 65 -74, 96 -52 V40 C 65 20, 25 20, 0 42 Z" opacity="0.34" fill="currentColor" fillOpacity="0.06" />
+      <g transform="translate(1240 540) scale(1.2)" stroke="currentColor" strokeWidth="2.2" strokeLinejoin="round">
+        <path d="M-112 46 C -65 22, -25 24, 0 46 C 25 24, 65 22, 112 46 V-56 C 65 -76, 25 -74, 0 -52 C -25 -74, -65 -76, -112 -56 Z" opacity="0.54" fill="currentColor" fillOpacity="0.12" />
+        <line x1="0" y1="-52" x2="0" y2="46" opacity="0.6" />
+        <path d="M-84 -24 H-22 M-84 -4 H-28 M-84 16 H-34" strokeWidth="1.6" opacity="0.34" />
+        <path className="books-page" d="M0 -52 C 25 -76, 65 -76, 100 -54 V44 C 65 22, 25 22, 0 46 Z" fill="currentColor" fillOpacity="0.18" />
       </g>
     </svg>
   );
@@ -257,10 +266,11 @@ function GeneralScene() {
       className="coll-bg-svg scene-general"
       fill="none"
     >
-      <g stroke="currentColor" strokeWidth="1.2">
-        <line className="general-scan" x1="80" y1="220" x2="1360" y2="220" opacity="0.24" />
-        <circle cx="1270" cy="560" r="88" opacity="0.16" strokeDasharray="4 8" />
-        <circle cx="1270" cy="560" r="56" opacity="0.2" />
+      <g stroke="currentColor" strokeWidth="2">
+        <line className="general-scan" x1="40" y1="200" x2="1400" y2="200" strokeWidth="2.4" />
+        <circle cx="1265" cy="520" r="108" opacity="0.38" strokeDasharray="6 9" />
+        <circle cx="1265" cy="520" r="68" opacity="0.46" />
+        <circle cx="1265" cy="520" r="28" opacity="0.54" />
       </g>
     </svg>
   );

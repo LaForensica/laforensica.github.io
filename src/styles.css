@@ -334,7 +334,7 @@ a {
 }
 
 .has-collection-scene .forensic-backdrop {
-  opacity: 0.22;
+  opacity: 0.08;
 }
 
 /* Discipline-specific minimal repeating SVG animations (zero JS overhead) */
@@ -362,16 +362,44 @@ a {
   display: block;
 }
 
-.scene-anthro { color: var(--tile-c-anthro); opacity: 0.78; }
-.scene-ballistics { color: var(--tile-c-ballistics); opacity: 0.85; }
-.scene-cyto { color: var(--tile-c-cytogenetics); opacity: 0.8; }
-.scene-tox { color: var(--tile-c-toxicology); opacity: 0.8; }
-.scene-sem2 { color: var(--tile-c-sem2); opacity: 0.78; }
-.scene-books { color: var(--tile-c-books); opacity: 0.78; }
-.scene-general { color: var(--tile-c-general); opacity: 0.65; }
+.scene-anthro {
+  color: var(--tile-c-anthro);
+  opacity: 0.96;
+  filter: drop-shadow(0 0 10px color-mix(in srgb, var(--tile-c-anthro) 32%, transparent));
+}
+.scene-ballistics {
+  color: var(--tile-c-ballistics);
+  opacity: 0.98;
+  filter: drop-shadow(0 0 10px color-mix(in srgb, var(--tile-c-ballistics) 36%, transparent));
+}
+.scene-cyto {
+  color: var(--tile-c-cytogenetics);
+  opacity: 0.96;
+  filter: drop-shadow(0 0 12px color-mix(in srgb, var(--tile-c-cytogenetics) 36%, transparent));
+}
+.scene-tox {
+  color: var(--tile-c-toxicology);
+  opacity: 0.96;
+  filter: drop-shadow(0 0 12px color-mix(in srgb, var(--tile-c-toxicology) 36%, transparent));
+}
+.scene-sem2 {
+  color: var(--tile-c-sem2);
+  opacity: 0.95;
+  filter: drop-shadow(0 0 10px color-mix(in srgb, var(--tile-c-sem2) 32%, transparent));
+}
+.scene-books {
+  color: var(--tile-c-books);
+  opacity: 0.95;
+  filter: drop-shadow(0 0 10px color-mix(in srgb, var(--tile-c-books) 32%, transparent));
+}
+.scene-general {
+  color: var(--tile-c-general);
+  opacity: 0.9;
+}
 
 [data-mode='day'] .collection-backdrop .coll-bg-svg {
-  opacity: 0.52;
+  opacity: 0.72;
+  filter: none;
 }
 
 /* Anthropology: gentle trowel sweep, dust puffs & emerging artifact */
@@ -401,56 +429,57 @@ a {
 }
 
 .anthro-dust {
-  animation: dustFloat 3.8s ease-out infinite;
+  animation: dustFloat 3.6s ease-out infinite;
 }
-.anthro-dust.d2 { animation-delay: 0.9s; }
-.anthro-dust.d3 { animation-delay: 1.7s; }
-.anthro-dust.d4 { animation-delay: 2.5s; }
+.anthro-dust.d2 { animation-delay: 0.75s; }
+.anthro-dust.d3 { animation-delay: 1.45s; }
+.anthro-dust.d4 { animation-delay: 2.15s; }
+.anthro-dust.d5 { animation-delay: 2.85s; }
 
 .anthro-reveal {
-  animation: artifactReveal 7.5s ease-in-out infinite;
+  animation: artifactReveal 6.5s ease-in-out infinite;
 }
 
 /* Ballistics: streamlined projectile trajectory + muzzle pulse + target shock rings */
 @keyframes bulletFly {
-  0%, 10% { transform: translateX(120px); opacity: 0; }
-  14% { transform: translateX(120px); opacity: 0.9; }
-  38% { transform: translateX(1272px); opacity: 0.9; }
-  42%, 100% { transform: translateX(1290px); opacity: 0; }
+  0%, 8% { transform: translateX(136px); opacity: 0; }
+  12% { transform: translateX(136px); opacity: 1; }
+  38% { transform: translateX(1235px); opacity: 1; }
+  42%, 100% { transform: translateX(1265px); opacity: 0; }
 }
 
 @keyframes muzzleFlash {
-  0%, 10% { opacity: 0; transform: scale(0.5); }
-  14% { opacity: 0.55; transform: scale(1.15); }
+  0%, 8% { opacity: 0; transform: scale(0.5); }
+  12% { opacity: 0.85; transform: scale(1.25); }
   22%, 100% { opacity: 0; transform: scale(0.4); }
 }
 
 @keyframes impactRing {
   0%, 36% { transform: scale(0.6); opacity: 0; }
-  42% { opacity: 0.6; }
-  82%, 100% { transform: scale(9.5); opacity: 0; }
+  42% { opacity: 0.92; }
+  84%, 100% { transform: scale(11.5); opacity: 0; }
 }
 
 @keyframes impactFlash {
   0%, 36% { transform: scale(0.2); opacity: 0; }
-  40% { transform: scale(1.2); opacity: 0.48; }
+  40% { transform: scale(1.35); opacity: 0.78; }
   52%, 100% { transform: scale(0.4); opacity: 0; }
 }
 
 .ballistics-bullet {
-  animation: bulletFly 5.2s cubic-bezier(0.22, 0.9, 0.35, 1) infinite;
+  animation: bulletFly 4.6s cubic-bezier(0.22, 0.88, 0.35, 1) infinite;
 }
 
 .ballistics-muzzle {
   transform-box: fill-box;
   transform-origin: left center;
-  animation: muzzleFlash 5.2s ease-out infinite;
+  animation: muzzleFlash 4.6s ease-out infinite;
 }
 
 .ballistics-ring {
   transform-box: fill-box;
   transform-origin: center;
-  animation: impactRing 5.2s ease-out infinite;
+  animation: impactRing 4.6s ease-out infinite;
 }
 .ballistics-ring.r2 {
   animation-delay: 0.22s;
@@ -459,90 +488,92 @@ a {
 .ballistics-flash {
   transform-box: fill-box;
   transform-origin: center;
-  animation: impactFlash 5.2s ease-out infinite;
+  animation: impactFlash 4.6s ease-out infinite;
 }
 
 /* Cytogenetics: breathing DNA base-pair rungs & floating X-chromosome */
 @keyframes rungPulse {
-  0%, 100% { opacity: 0.16; transform: scaleX(0.65); }
-  50% { opacity: 0.52; transform: scaleX(1.06); }
+  0%, 100% { opacity: 0.28; transform: scaleX(0.68); }
+  50% { opacity: 0.88; transform: scaleX(1.06); }
 }
 
 @keyframes helixDrift {
-  0%, 100% { transform: translate(1295px, 80px); }
-  50% { transform: translate(1295px, 56px); }
+  0%, 100% { transform: translate(1285px, 60px); }
+  50% { transform: translate(1285px, 34px); }
 }
 
 @keyframes chromoFloat {
-  0%, 100% { transform: translate(112px, 690px) rotate(-8deg); }
-  50% { transform: translate(112px, 668px) rotate(6deg); }
+  0%, 100% { transform: translate(128px, 620px) rotate(-8deg); }
+  50% { transform: translate(128px, 594px) rotate(6deg); }
 }
 
 .cyto-helix {
-  animation: helixDrift 11s ease-in-out infinite;
+  animation: helixDrift 9.5s ease-in-out infinite;
 }
 
 .cyto-rung {
   transform-box: fill-box;
   transform-origin: center;
-  animation: rungPulse 3.6s ease-in-out infinite;
+  animation: rungPulse 3.2s ease-in-out infinite;
 }
 
 .cyto-chromo {
-  animation: chromoFloat 9s ease-in-out infinite;
+  animation: chromoFloat 8s ease-in-out infinite;
 }
 
 /* Toxicology: rising vapor bubbles & titration drop */
 @keyframes bubbleRise {
-  0% { transform: translateY(12px) scale(0.5); opacity: 0; }
-  25% { opacity: 0.42; }
-  100% { transform: translateY(-90px) scale(1.25); opacity: 0; }
+  0% { transform: translateY(14px) scale(0.5); opacity: 0; }
+  22% { opacity: 0.72; }
+  100% { transform: translateY(-108px) scale(1.28); opacity: 0; }
 }
 
 @keyframes dropFall {
-  0%, 20% { transform: translateY(0); opacity: 0; }
-  30% { opacity: 0.55; }
-  85% { transform: translateY(165px); opacity: 0.4; }
-  100% { transform: translateY(175px); opacity: 0; }
+  0%, 18% { transform: translateY(0); opacity: 0; }
+  28% { opacity: 0.85; }
+  85% { transform: translateY(180px); opacity: 0.6; }
+  100% { transform: translateY(192px); opacity: 0; }
 }
 
-.tox-bubble { animation: bubbleRise 5.2s ease-out infinite; }
-.tox-bubble.b2 { animation-delay: 1.1s; }
-.tox-bubble.b3 { animation-delay: 2.2s; }
-.tox-bubble.b4 { animation-delay: 3.3s; }
-.tox-bubble.b5 { animation-delay: 4.1s; }
-.tox-drop { animation: dropFall 4.8s ease-in infinite; }
+.tox-bubble { animation: bubbleRise 4.8s ease-out infinite; }
+.tox-bubble.b2 { animation-delay: 0.9s; }
+.tox-bubble.b3 { animation-delay: 1.8s; }
+.tox-bubble.b4 { animation-delay: 2.7s; }
+.tox-bubble.b5 { animation-delay: 3.5s; }
+.tox-bubble.b6 { animation-delay: 4.1s; }
+.tox-drop { animation: dropFall 4.2s ease-in infinite; }
 
 /* Sem-2: crystal prism light ray shimmer */
 @keyframes rayPulse {
-  0%, 100% { opacity: 0.14; }
-  50% { opacity: 0.44; }
+  0%, 100% { opacity: 0.28; }
+  50% { opacity: 0.82; }
 }
 
-.sem2-ray { animation: rayPulse 5.5s ease-in-out infinite; }
-.sem2-ray.r2 { animation-delay: 0.6s; }
-.sem2-ray.r3 { animation-delay: 1.2s; }
+.sem2-ray { animation: rayPulse 4.8s ease-in-out infinite; }
+.sem2-ray.r2 { animation-delay: 0.55s; }
+.sem2-ray.r3 { animation-delay: 1.1s; }
+.sem2-ray.r4 { animation-delay: 1.65s; }
 
 /* Books: gentle page turn arc */
 @keyframes pageTurn {
-  0%, 100% { transform: scaleX(1); opacity: 0.18; }
-  50% { transform: scaleX(-0.92); opacity: 0.4; }
+  0%, 100% { transform: scaleX(1); opacity: 0.34; }
+  50% { transform: scaleX(-0.92); opacity: 0.74; }
 }
 
 .books-page {
   transform-box: fill-box;
   transform-origin: left center;
-  animation: pageTurn 7s ease-in-out infinite;
+  animation: pageTurn 6.2s ease-in-out infinite;
 }
 
 /* General: subtle forensic scan bar */
 @keyframes scanSweep {
-  0%, 100% { transform: translateY(0); opacity: 0.08; }
-  50% { transform: translateY(520px); opacity: 0.28; }
+  0%, 100% { transform: translateY(0); opacity: 0.22; }
+  50% { transform: translateY(520px); opacity: 0.62; }
 }
 
 .general-scan {
-  animation: scanSweep 9s ease-in-out infinite;
+  animation: scanSweep 7.5s ease-in-out infinite;
 }
 
 .forensic-svg {
