@@ -517,6 +517,34 @@ a {
   filter: drop-shadow(0 8px 26px rgba(0, 0, 0, 0.28));
 }
 
+.brand-home-btn {
+  display: inline-flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.3em;
+  padding: 0;
+  margin: 0;
+  border: none;
+  background: transparent;
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  color: inherit;
+  cursor: pointer;
+  transition: opacity 0.16s ease, transform 0.16s ease;
+}
+
+.brand-home-btn:hover {
+  opacity: 0.92;
+  transform: scale(1.015);
+}
+
+.brand-home-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 8px;
+  border-radius: 10px;
+}
+
 .title-prefix {
   font-weight: 700;
   color: transparent;

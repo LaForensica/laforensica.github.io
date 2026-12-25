@@ -70,7 +70,6 @@ export default function App() {
   const [stored, setStored] = useState<StoredState>(() => loadStoredState());
   const [colorMode, setColorMode] = useState<ColorMode>(() => loadColorMode());
   const [themeStyle, setThemeStyle] = useState<ThemeStyle>(() => loadThemeStyle());
-  const [engineMode, setEngineMode] = useState<'wasm' | 'js'>('js');
 
   const [queryText, setQueryText] = useState('');
   const [selectedCollection, setSelectedCollection] = useState<string>('all');
@@ -110,13 +109,7 @@ export default function App() {
   }, [stored]);
 
   useEffect(() => {
-    let active = true;
-    initSearchEngine().then((mode) => {
-      if (active) setEngineMode(mode);
-    });
-    return () => {
-      active = false;
-    };
+    void initSearchEngine();
   }, []);
 
   useEffect(() => {
@@ -280,6 +273,17 @@ export default function App() {
     setSelectedCollection('all');
     setSelectedSubfolder('all');
     setViewMode('overview');
+  }
+
+  function goHome() {
+    setBookmarksOnly(false);
+    setSelectedCollection('all');
+    setSelectedSubfolder('all');
+    setQueryText('');
+    setViewMode('overview');
+    setActiveItem(null);
+    setModalOpen(false);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
   function selectBookmarks() {
@@ -447,13 +451,6 @@ export default function App() {
             >
               Collections
             </button>
-            <button
-              type="button"
-              className="nav-link-btn"
-              onClick={() => openInfo('architecture')}
-            >
-              Guide
-            </button>
           </div>
 
           <div className="topbar-right">
@@ -534,8 +531,16 @@ export default function App() {
             <span className="frame-corner fc-bl" aria-hidden="true" />
             <span className="frame-corner fc-br" aria-hidden="true" />
             <h1 className="brand-title">
-              <span className="title-prefix">La</span>
-              <span className="title-main">Forensica</span>
+              <button
+                type="button"
+                className="brand-home-btn"
+                onClick={goHome}
+                aria-label="La Forensica — Go to homepage"
+                title="Go to homepage"
+              >
+                <span className="title-prefix">La</span>
+                <span className="title-main">Forensica</span>
+              </button>
             </h1>
           </div>
         </div>
@@ -1030,7 +1035,7 @@ export default function App() {
             className="footer-link-btn"
             onClick={() => openInfo('privacy')}
           >
-            Privacy &amp; Archive Guide
+            Privacy &amp; Export
           </button>
         </div>
       </footer>
@@ -1063,7 +1068,6 @@ export default function App() {
       <InfoModal
         open={modalOpen}
         initialTab={modalTab}
-        engineMode={engineMode}
         collectionsMeta={collections}
         totalVisible={visibleTotalCount}
         bookmarkCount={stored.bookmarks.length}

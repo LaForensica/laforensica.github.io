@@ -1,13 +1,12 @@
 import { useEffect, useState } from 'react';
-import { BarChart3, Cpu, Download, Lock, Plus, ShieldCheck, X } from 'lucide-react';
+import { BarChart3, Download, Lock, Plus, ShieldCheck, X } from 'lucide-react';
 import type { CollectionMeta, FormatCategory, LocalCustomEntry } from '../types';
 
-export type InfoTab = 'collections' | 'architecture' | 'add' | 'privacy';
+export type InfoTab = 'collections' | 'add' | 'privacy';
 
 interface InfoModalProps {
   open: boolean;
   initialTab: InfoTab;
-  engineMode: 'wasm' | 'js';
   collectionsMeta: CollectionMeta[];
   totalVisible: number;
   bookmarkCount: number;
@@ -23,7 +22,6 @@ interface InfoModalProps {
 export function InfoModal({
   open,
   initialTab,
-  engineMode,
   collectionsMeta,
   totalVisible,
   bookmarkCount,
@@ -101,7 +99,7 @@ export function InfoModal({
         onClick={(e) => e.stopPropagation()}
       >
         <div className="modal-header">
-          <h2 id="info-modal-title">La Forensica · Archive Guide</h2>
+          <h2 id="info-modal-title">La Forensica · Library</h2>
           <button type="button" className="icon-btn" onClick={onClose} aria-label="Close modal">
             <X size={18} />
           </button>
@@ -117,16 +115,6 @@ export function InfoModal({
           >
             <BarChart3 size={14} aria-hidden="true" />
             <span>Collections</span>
-          </button>
-          <button
-            type="button"
-            role="tab"
-            aria-selected={tab === 'architecture'}
-            className={`modal-tab ${tab === 'architecture' ? 'active' : ''}`}
-            onClick={() => setTab('architecture')}
-          >
-            <Cpu size={14} aria-hidden="true" />
-            <span>React + Rust</span>
           </button>
           <button
             type="button"
@@ -192,50 +180,6 @@ export function InfoModal({
                   );
                 })}
               </div>
-            </div>
-          )}
-
-          {tab === 'architecture' && (
-            <div className="prose-stack">
-              <div className={`engine-banner ${engineMode}`}>
-                <strong>
-                  Active search engine:{' '}
-                  {engineMode === 'wasm'
-                    ? 'Rust → WebAssembly (compiled)'
-                    : 'TypeScript Fallback (Rust source ready)'}
-                </strong>
-                <p>
-                  {engineMode === 'wasm'
-                    ? 'Queries are executed in the browser by the compiled Rust/WASM crate.'
-                    : 'The Rust/WASM crate in rust-search/ is ready to compile. Right now the app runs the exact-parity TypeScript engine so it works immediately with zero server or toolchain setup.'}
-                </p>
-              </div>
-              <p>
-                <strong>La Forensica</strong> runs <strong>100% client-side</strong> with zero
-                backend server and zero hosting cost:
-              </p>
-              <ul className="clean-list">
-                <li>
-                  <strong>React + TypeScript + Vite</strong> powers the interactive bookshelf,
-                  Day/Night toggle, 2 pure-CSS themes (Vintage &amp; Modern), reading list
-                  bookmarks, and local notes.
-                </li>
-                <li>
-                  <strong>Rust + WebAssembly (rust-search/)</strong> implements tokenized relevance
-                  ranking, bounded Levenshtein fuzzy search, facet counting, and sorting.
-                </li>
-                <li>
-                  <strong>Google Drive links</strong> act as external storage, keeping the site
-                  lightweight and deployable straight to <strong>GitHub Pages</strong>.
-                </li>
-              </ul>
-              <pre className="code-block">
-{`# Compile Rust/WASM locally once Rust is installed:
-rustup target add wasm32-unknown-unknown
-cargo install wasm-pack
-npm run build:wasm
-npm run build`}
-              </pre>
             </div>
           )}
 
