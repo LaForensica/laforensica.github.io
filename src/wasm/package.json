@@ -1,0 +1,16 @@
+{
+  "name": "rust-search",
+  "type": "module",
+  "description": "Client-side WebAssembly search, filtering, and facet engine for Fieldnotes Library",
+  "version": "0.1.0",
+  "files": [
+    "rust_search_bg.wasm",
+    "rust_search.js",
+    "rust_search.d.ts"
+  ],
+  "main": "rust_search.js",
+  "types": "rust_search.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}

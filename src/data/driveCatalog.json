@@ -1,0 +1,3726 @@
+{
+  "rootFolderName": "My Diary",
+  "rootFolderId": "1gp7kr3cLSK-Lju8_VxSwtgI7zlkFYND1",
+  "rootFolderUrl": "https://drive.google.com/drive/folders/1gp7kr3cLSK-Lju8_VxSwtgI7zlkFYND1",
+  "collectedAt": "2026-12-25T10:41:12.406Z",
+  "folderCount": 18,
+  "fileCount": 264,
+  "folders": [
+    {
+      "id": "1MuLe6s7CiblNYQYoTuGfkY6BszTQPkip",
+      "name": "Anthropology (1)",
+      "path": [
+        "Anthropology (1)"
+      ],
+      "topCollection": "Anthropology (1)",
+      "url": "https://drive.google.com/drive/folders/1MuLe6s7CiblNYQYoTuGfkY6BszTQPkip"
+    },
+    {
+      "id": "1ivl_ScpAfmpNFaqc8LBFJo6NYuFvshsY",
+      "name": "Ballistics (1)",
+      "path": [
+        "Ballistics (1)"
+      ],
+      "topCollection": "Ballistics (1)",
+      "url": "https://drive.google.com/drive/folders/1ivl_ScpAfmpNFaqc8LBFJo6NYuFvshsY"
+    },
+    {
+      "id": "1w9jAvM_geK2Mqam3SJHqMBQpkLq31yA1",
+      "name": "Books",
+      "path": [
+        "Books"
+      ],
+      "topCollection": "Books",
+      "url": "https://drive.google.com/drive/folders/1w9jAvM_geK2Mqam3SJHqMBQpkLq31yA1"
+    },
+    {
+      "id": "1ac6rcl0tTn99RJRkXjnXTMkbENZuCv_Z",
+      "name": "New",
+      "path": [
+        "Books",
+        "New"
+      ],
+      "topCollection": "Books",
+      "url": "https://drive.google.com/drive/folders/1ac6rcl0tTn99RJRkXjnXTMkbENZuCv_Z"
+    },
+    {
+      "id": "1XDw-fg-5L8L7OSqmZyBPMTSt_6u1h4Y-",
+      "name": "Cytogenetics Semester 3 (1)",
+      "path": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/drive/folders/1XDw-fg-5L8L7OSqmZyBPMTSt_6u1h4Y-"
+    },
+    {
+      "id": "1tmylaRXroFYrj03sMy5bNwtQz-76d2X8",
+      "name": "Aneiploidy (1)",
+      "path": [
+        "Cytogenetics Semester 3 (1)",
+        "Aneiploidy (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/drive/folders/1tmylaRXroFYrj03sMy5bNwtQz-76d2X8"
+    },
+    {
+      "id": "14qXZbWmxaYST_569yhHwF-k-2sMj21SX",
+      "name": "drift (1).refrences",
+      "path": [
+        "Cytogenetics Semester 3 (1)",
+        "drift (1).refrences"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/drive/folders/14qXZbWmxaYST_569yhHwF-k-2sMj21SX"
+    },
+    {
+      "id": "1YmnMEPPPzNJUF-VM-BXMSGBE0Dmt8feN",
+      "name": "endangered (1)",
+      "path": [
+        "Cytogenetics Semester 3 (1)",
+        "endangered (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/drive/folders/1YmnMEPPPzNJUF-VM-BXMSGBE0Dmt8feN"
+    },
+    {
+      "id": "1zB6VTW6IM8T9uT5C_oywFTZszBBuFFry",
+      "name": "endangered (1)",
+      "path": [
+        "Cytogenetics Semester 3 (1)",
+        "endangered (1)",
+        "endangered (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/drive/folders/1zB6VTW6IM8T9uT5C_oywFTZszBBuFFry"
+    },
+    {
+      "id": "1UO59S7hHE6uJ37M2vBjv_ZxeWWXtCoq4",
+      "name": "Ifsc3 (1)",
+      "path": [
+        "Cytogenetics Semester 3 (1)",
+        "Ifsc3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/drive/folders/1UO59S7hHE6uJ37M2vBjv_ZxeWWXtCoq4"
+    },
+    {
+      "id": "1tbVstfAC8cKwC7WDNzmoEVkPoUwD-4dj",
+      "name": "Inborn errors (1)",
+      "path": [
+        "Cytogenetics Semester 3 (1)",
+        "Inborn errors (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/drive/folders/1tbVstfAC8cKwC7WDNzmoEVkPoUwD-4dj"
+    },
+    {
+      "id": "1j1sqCzujWgZHANsxmoLNljeErDlRziOw",
+      "name": "Mendelian Inheritance (1)",
+      "path": [
+        "Cytogenetics Semester 3 (1)",
+        "Mendelian Inheritance (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/drive/folders/1j1sqCzujWgZHANsxmoLNljeErDlRziOw"
+    },
+    {
+      "id": "1AD8t0oHI70Tol8qqE9mgbdSJWhuVNZdv",
+      "name": "Meosis (1)",
+      "path": [
+        "Cytogenetics Semester 3 (1)",
+        "Meosis (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/drive/folders/1AD8t0oHI70Tol8qqE9mgbdSJWhuVNZdv"
+    },
+    {
+      "id": "1gmE-tuMcqALoAx00V7JPeTsA5XAqAtyj",
+      "name": "practicals (1)",
+      "path": [
+        "Cytogenetics Semester 3 (1)",
+        "practicals (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/drive/folders/1gmE-tuMcqALoAx00V7JPeTsA5XAqAtyj"
+    },
+    {
+      "id": "1Cswg2F8fJ71dRFVOWjb5uvKZUaOrVBYs",
+      "name": "refernces (1)",
+      "path": [
+        "Cytogenetics Semester 3 (1)",
+        "refernces (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/drive/folders/1Cswg2F8fJ71dRFVOWjb5uvKZUaOrVBYs"
+    },
+    {
+      "id": "12g2dzArPNgVganN99kBo6N3xGgpRsKda",
+      "name": "X (1).chromosme",
+      "path": [
+        "Cytogenetics Semester 3 (1)",
+        "X (1).chromosme"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/drive/folders/12g2dzArPNgVganN99kBo6N3xGgpRsKda"
+    },
+    {
+      "id": "1LdBIp04FtaMuuxamakzfDAmTG6xGmovo",
+      "name": "Sem-2 (1)",
+      "path": [
+        "Sem-2 (1)"
+      ],
+      "topCollection": "Sem-2 (1)",
+      "url": "https://drive.google.com/drive/folders/1LdBIp04FtaMuuxamakzfDAmTG6xGmovo"
+    },
+    {
+      "id": "184w7kLTaMeMVl1hhbne-w4JjmaL5kK33",
+      "name": "Toxicology (1)",
+      "path": [
+        "Toxicology (1)"
+      ],
+      "topCollection": "Toxicology (1)",
+      "url": "https://drive.google.com/drive/folders/184w7kLTaMeMVl1hhbne-w4JjmaL5kK33"
+    }
+  ],
+  "files": [
+    {
+      "id": "1-uJajrQfNgrBYQt7mjzv4vdkl8zUg_fO",
+      "name": "23_8_17 Serial numbers restoration of vehicles, Types  significance - Copy (2).pptx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 100233,
+      "modifiedTime": "2022-05-10T11:18:38.205Z",
+      "folderPath": [],
+      "topCollection": "General",
+      "url": "https://drive.google.com/file/d/1-uJajrQfNgrBYQt7mjzv4vdkl8zUg_fO/view",
+      "previewUrl": "https://drive.google.com/file/d/1-uJajrQfNgrBYQt7mjzv4vdkl8zUg_fO/preview"
+    },
+    {
+      "id": "1BpTUwN84uZ4WgPKb4FhCP2SRmMN8cYZP",
+      "name": "Analysis of arson exhibits by instrumental methods (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 682402,
+      "modifiedTime": "2022-05-28T10:10:02.557Z",
+      "folderPath": [],
+      "topCollection": "General",
+      "url": "https://drive.google.com/file/d/1BpTUwN84uZ4WgPKb4FhCP2SRmMN8cYZP/view",
+      "previewUrl": "https://drive.google.com/file/d/1BpTUwN84uZ4WgPKb4FhCP2SRmMN8cYZP/preview"
+    },
+    {
+      "id": "1HjyUfw9hGAd0n6DfONli2aTLGucSWrBm",
+      "name": "Arson and fire (General intro) (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 745335,
+      "modifiedTime": "2022-05-28T09:12:47.343Z",
+      "folderPath": [],
+      "topCollection": "General",
+      "url": "https://drive.google.com/file/d/1HjyUfw9hGAd0n6DfONli2aTLGucSWrBm/view",
+      "previewUrl": "https://drive.google.com/file/d/1HjyUfw9hGAd0n6DfONli2aTLGucSWrBm/preview"
+    },
+    {
+      "id": "1Tv7u97tnJRYJ-XWKeLUcy9DDfq8Ujk1f",
+      "name": "Ballistics_01.pdf",
+      "mimeType": "application/pdf",
+      "size": 70639401,
+      "modifiedTime": "2022-12-25T12:57:18.885Z",
+      "folderPath": [],
+      "topCollection": "General",
+      "url": "https://drive.google.com/file/d/1Tv7u97tnJRYJ-XWKeLUcy9DDfq8Ujk1f/view",
+      "previewUrl": "https://drive.google.com/file/d/1Tv7u97tnJRYJ-XWKeLUcy9DDfq8Ujk1f/preview"
+    },
+    {
+      "id": "1OjPWpr_7JKp7imqgZb2q9YsG5CKQ5_UR",
+      "name": "Chapter-5 (Forensic Analysis of Glass) (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 1757758,
+      "modifiedTime": "2022-05-24T17:37:12.132Z",
+      "folderPath": [],
+      "topCollection": "General",
+      "url": "https://drive.google.com/file/d/1OjPWpr_7JKp7imqgZb2q9YsG5CKQ5_UR/view",
+      "previewUrl": "https://drive.google.com/file/d/1OjPWpr_7JKp7imqgZb2q9YsG5CKQ5_UR/preview"
+    },
+    {
+      "id": "1kHSy14-2AvWZokZLCT8Lfn_bQnJ9AYdA",
+      "name": "corrosive poisons (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 427315,
+      "modifiedTime": "2022-05-10T05:04:14.130Z",
+      "folderPath": [],
+      "topCollection": "General",
+      "url": "https://drive.google.com/file/d/1kHSy14-2AvWZokZLCT8Lfn_bQnJ9AYdA/view",
+      "previewUrl": "https://drive.google.com/file/d/1kHSy14-2AvWZokZLCT8Lfn_bQnJ9AYdA/preview"
+    },
+    {
+      "id": "1yQeWstVpdwiPa_xHOwIVvfHydjeIEzfe",
+      "name": "COT curves overview1 (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 2412843,
+      "modifiedTime": "2022-05-29T07:03:37.005Z",
+      "folderPath": [],
+      "topCollection": "General",
+      "url": "https://drive.google.com/file/d/1yQeWstVpdwiPa_xHOwIVvfHydjeIEzfe/view",
+      "previewUrl": "https://drive.google.com/file/d/1yQeWstVpdwiPa_xHOwIVvfHydjeIEzfe/preview"
+    },
+    {
+      "id": "1Wfae2cYE6hhX40D6xEpkOcivy4rLX2_2",
+      "name": "Country made & illicit liquors (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 404077,
+      "modifiedTime": "2022-05-31T08:46:13.570Z",
+      "folderPath": [],
+      "topCollection": "General",
+      "url": "https://drive.google.com/file/d/1Wfae2cYE6hhX40D6xEpkOcivy4rLX2_2/view",
+      "previewUrl": "https://drive.google.com/file/d/1Wfae2cYE6hhX40D6xEpkOcivy4rLX2_2/preview"
+    },
+    {
+      "id": "1OlKGBPjDk9BkRccTSQpWNQgsr0EJLpmw",
+      "name": "DNA REPAIR MECHANISMS (MAANVENDRA) (1).pptx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 674857,
+      "modifiedTime": "2022-04-17T11:27:59.110Z",
+      "folderPath": [],
+      "topCollection": "General",
+      "url": "https://drive.google.com/file/d/1OlKGBPjDk9BkRccTSQpWNQgsr0EJLpmw/view",
+      "previewUrl": "https://drive.google.com/file/d/1OlKGBPjDk9BkRccTSQpWNQgsr0EJLpmw/preview"
+    },
+    {
+      "id": "1qBomJai6pvaI1ct_2KHI_dX9mPcJYQDk",
+      "name": "Drugs of abuse (1).pptx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 19950934,
+      "modifiedTime": "2021-01-25T08:01:32.000Z",
+      "folderPath": [],
+      "topCollection": "General",
+      "url": "https://drive.google.com/file/d/1qBomJai6pvaI1ct_2KHI_dX9mPcJYQDk/view",
+      "previewUrl": "https://drive.google.com/file/d/1qBomJai6pvaI1ct_2KHI_dX9mPcJYQDk/preview"
+    },
+    {
+      "id": "1Tjrx8mOiUltHr5fbURwJMPavEHGc73uU",
+      "name": "Examination of tool marks (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 118155,
+      "modifiedTime": "2022-06-03T07:47:58.891Z",
+      "folderPath": [],
+      "topCollection": "General",
+      "url": "https://drive.google.com/file/d/1Tjrx8mOiUltHr5fbURwJMPavEHGc73uU/view",
+      "previewUrl": "https://drive.google.com/file/d/1Tjrx8mOiUltHr5fbURwJMPavEHGc73uU/preview"
+    },
+    {
+      "id": "1y7eMP7wLw-Dop3HFnM7JwGc7H0Uu1HYU",
+      "name": "Forensic Medicine Toxicology 04.pdf",
+      "mimeType": "application/pdf",
+      "size": 47689692,
+      "modifiedTime": "2026-12-25T10:24:33.488Z",
+      "folderPath": [],
+      "topCollection": "General",
+      "url": "https://drive.google.com/file/d/1y7eMP7wLw-Dop3HFnM7JwGc7H0Uu1HYU/view",
+      "previewUrl": "https://drive.google.com/file/d/1y7eMP7wLw-Dop3HFnM7JwGc7H0Uu1HYU/preview"
+    },
+    {
+      "id": "1M45jGQfOL7sMIgJyblU3xl-kGZtqTQLZ",
+      "name": "Forensic_Medicine_Toxicology_01.pdf",
+      "mimeType": "application/pdf",
+      "size": 7867872,
+      "modifiedTime": "2025-03-03T07:02:08.325Z",
+      "folderPath": [],
+      "topCollection": "General",
+      "url": "https://drive.google.com/file/d/1M45jGQfOL7sMIgJyblU3xl-kGZtqTQLZ/view",
+      "previewUrl": "https://drive.google.com/file/d/1M45jGQfOL7sMIgJyblU3xl-kGZtqTQLZ/preview"
+    },
+    {
+      "id": "1R1WobLjow7J-aRM_fp3aY20YuFRxkl7m",
+      "name": "Forensic_Medicine_Toxicology_02.pdf",
+      "mimeType": "application/pdf",
+      "size": 47689692,
+      "modifiedTime": "2025-03-03T05:28:24.673Z",
+      "folderPath": [],
+      "topCollection": "General",
+      "url": "https://drive.google.com/file/d/1R1WobLjow7J-aRM_fp3aY20YuFRxkl7m/view",
+      "previewUrl": "https://drive.google.com/file/d/1R1WobLjow7J-aRM_fp3aY20YuFRxkl7m/preview"
+    },
+    {
+      "id": "1Jv-ENkvJdWhvTNEzX4HaB84FrlxmT3KZ",
+      "name": "Forensic_Science_01.pdf",
+      "mimeType": "application/pdf",
+      "size": 46594377,
+      "modifiedTime": "2022-05-22T17:59:28.773Z",
+      "folderPath": [],
+      "topCollection": "General",
+      "url": "https://drive.google.com/file/d/1Jv-ENkvJdWhvTNEzX4HaB84FrlxmT3KZ/view",
+      "previewUrl": "https://drive.google.com/file/d/1Jv-ENkvJdWhvTNEzX4HaB84FrlxmT3KZ/preview"
+    },
+    {
+      "id": "1gGqN8fD9zH_HZQf6-26AmkVy-qmHFM_4",
+      "name": "Forensic_Science_02.pdf",
+      "mimeType": "application/pdf",
+      "size": 111420984,
+      "modifiedTime": "2026-04-30T11:43:46.855Z",
+      "folderPath": [],
+      "topCollection": "General",
+      "url": "https://drive.google.com/file/d/1gGqN8fD9zH_HZQf6-26AmkVy-qmHFM_4/view",
+      "previewUrl": "https://drive.google.com/file/d/1gGqN8fD9zH_HZQf6-26AmkVy-qmHFM_4/preview"
+    },
+    {
+      "id": "1REopUerbg9XP2DpDysm_Fnm4XX8BMm8m",
+      "name": "Forensics syllabus (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 944386,
+      "modifiedTime": "2022-06-20T14:56:19.134Z",
+      "folderPath": [],
+      "topCollection": "General",
+      "url": "https://drive.google.com/file/d/1REopUerbg9XP2DpDysm_Fnm4XX8BMm8m/view",
+      "previewUrl": "https://drive.google.com/file/d/1REopUerbg9XP2DpDysm_Fnm4XX8BMm8m/preview"
+    },
+    {
+      "id": "1QujlLNfn0pF8zhLkiP70OjZDU1_-AYPK",
+      "name": "Mass[999] (1).docx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 179753,
+      "modifiedTime": "2025-11-24T06:57:26.055Z",
+      "folderPath": [],
+      "topCollection": "General",
+      "url": "https://drive.google.com/file/d/1QujlLNfn0pF8zhLkiP70OjZDU1_-AYPK/view",
+      "previewUrl": "https://drive.google.com/file/d/1QujlLNfn0pF8zhLkiP70OjZDU1_-AYPK/preview"
+    },
+    {
+      "id": "1E4KuznQ8f5qitdoICzHNRs7A9xAbA6N5",
+      "name": "Metabolism of Amino Acids • Functions of Cells and Human Body (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 138818,
+      "modifiedTime": "2022-06-11T11:25:21.277Z",
+      "folderPath": [],
+      "topCollection": "General",
+      "url": "https://drive.google.com/file/d/1E4KuznQ8f5qitdoICzHNRs7A9xAbA6N5/view",
+      "previewUrl": "https://drive.google.com/file/d/1E4KuznQ8f5qitdoICzHNRs7A9xAbA6N5/preview"
+    },
+    {
+      "id": "1-PejOiVDFyvSlu09kK4rgBh6KMqdUWF1",
+      "name": "Nature, need, and alternatives of forensic science (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 3603357,
+      "modifiedTime": "2021-12-05T09:45:23.206Z",
+      "folderPath": [],
+      "topCollection": "General",
+      "url": "https://drive.google.com/file/d/1-PejOiVDFyvSlu09kK4rgBh6KMqdUWF1/view",
+      "previewUrl": "https://drive.google.com/file/d/1-PejOiVDFyvSlu09kK4rgBh6KMqdUWF1/preview"
+    },
+    {
+      "id": "1QRgD2ae9dJZVS4tTbj4SAvvLg-ZZ7F75",
+      "name": "Nucleotide chemistry (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 330379,
+      "modifiedTime": "2022-05-12T11:42:38.114Z",
+      "folderPath": [],
+      "topCollection": "General",
+      "url": "https://drive.google.com/file/d/1QRgD2ae9dJZVS4tTbj4SAvvLg-ZZ7F75/view",
+      "previewUrl": "https://drive.google.com/file/d/1QRgD2ae9dJZVS4tTbj4SAvvLg-ZZ7F75/preview"
+    },
+    {
+      "id": "11zp3m6SAfWGv1pexjDEJ0cEA1dWwasaq",
+      "name": "Paint analysis notes (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 9118813,
+      "modifiedTime": "2022-06-18T07:27:03.538Z",
+      "folderPath": [],
+      "topCollection": "General",
+      "url": "https://drive.google.com/file/d/11zp3m6SAfWGv1pexjDEJ0cEA1dWwasaq/view",
+      "previewUrl": "https://drive.google.com/file/d/11zp3m6SAfWGv1pexjDEJ0cEA1dWwasaq/preview"
+    },
+    {
+      "id": "1TwtzdBNNvtChNk92PW_j3Y4CvD7zelKF",
+      "name": "Security features of Indian passport (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 1158447,
+      "modifiedTime": "2023-04-13T07:00:29.549Z",
+      "folderPath": [],
+      "topCollection": "General",
+      "url": "https://drive.google.com/file/d/1TwtzdBNNvtChNk92PW_j3Y4CvD7zelKF/view",
+      "previewUrl": "https://drive.google.com/file/d/1TwtzdBNNvtChNk92PW_j3Y4CvD7zelKF/preview"
+    },
+    {
+      "id": "1FvtHNYzS04E7Qpq9EwHteVsdlLnGjNYx",
+      "name": "Tool Marks (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 1516204,
+      "modifiedTime": "2022-06-03T08:43:01.192Z",
+      "folderPath": [],
+      "topCollection": "General",
+      "url": "https://drive.google.com/file/d/1FvtHNYzS04E7Qpq9EwHteVsdlLnGjNYx/view",
+      "previewUrl": "https://drive.google.com/file/d/1FvtHNYzS04E7Qpq9EwHteVsdlLnGjNYx/preview"
+    },
+    {
+      "id": "1yiJzpn7eHii91VzVZYMZ9fC4KmpG7h94",
+      "name": "Toolmarks Sonal Ma'am (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 6057096,
+      "modifiedTime": "2022-06-03T08:48:08.485Z",
+      "folderPath": [],
+      "topCollection": "General",
+      "url": "https://drive.google.com/file/d/1yiJzpn7eHii91VzVZYMZ9fC4KmpG7h94/view",
+      "previewUrl": "https://drive.google.com/file/d/1yiJzpn7eHii91VzVZYMZ9fC4KmpG7h94/preview"
+    },
+    {
+      "id": "1I8zPBVVnBzrQQdRHNgVoqFHTtIup60cS",
+      "name": "XRD_AG NPG[906] (1).ppt",
+      "mimeType": "application/vnd.ms-powerpoint",
+      "size": 8571904,
+      "modifiedTime": "2022-11-04T08:58:17.664Z",
+      "folderPath": [],
+      "topCollection": "General",
+      "url": "https://drive.google.com/file/d/1I8zPBVVnBzrQQdRHNgVoqFHTtIup60cS/view",
+      "previewUrl": "https://drive.google.com/file/d/1I8zPBVVnBzrQQdRHNgVoqFHTtIup60cS/preview"
+    },
+    {
+      "id": "1uQ_qB-YnxzSalWsnJq0RaKpmVJyhZJzD",
+      "name": "Age estimation through tooth (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 532923,
+      "modifiedTime": "2022-12-20T13:23:38.670Z",
+      "folderPath": [
+        "Anthropology (1)"
+      ],
+      "topCollection": "Anthropology (1)",
+      "url": "https://drive.google.com/file/d/1uQ_qB-YnxzSalWsnJq0RaKpmVJyhZJzD/view",
+      "previewUrl": "https://drive.google.com/file/d/1uQ_qB-YnxzSalWsnJq0RaKpmVJyhZJzD/preview"
+    },
+    {
+      "id": "1nRrZJDX6qobMqQ0mvU7fhWKng03DUYVd",
+      "name": "ARCHAEOLOGICAL TECHNIQUES (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 1359815,
+      "modifiedTime": "2022-12-18T08:53:09.839Z",
+      "folderPath": [
+        "Anthropology (1)"
+      ],
+      "topCollection": "Anthropology (1)",
+      "url": "https://drive.google.com/file/d/1nRrZJDX6qobMqQ0mvU7fhWKng03DUYVd/view",
+      "previewUrl": "https://drive.google.com/file/d/1nRrZJDX6qobMqQ0mvU7fhWKng03DUYVd/preview"
+    },
+    {
+      "id": "1Zu8shdvQfZDh9lcob8Qp0gSoixoVEweb",
+      "name": "DEATH FROM ASPHYXIA (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 1331798,
+      "modifiedTime": "2022-12-18T09:09:41.008Z",
+      "folderPath": [
+        "Anthropology (1)"
+      ],
+      "topCollection": "Anthropology (1)",
+      "url": "https://drive.google.com/file/d/1Zu8shdvQfZDh9lcob8Qp0gSoixoVEweb/view",
+      "previewUrl": "https://drive.google.com/file/d/1Zu8shdvQfZDh9lcob8Qp0gSoixoVEweb/preview"
+    },
+    {
+      "id": "1bSMMi1OwrimaUC7hkkdLJX5BymCmJOHm",
+      "name": "Dental anomalies (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 331670,
+      "modifiedTime": "2022-12-20T13:24:12.286Z",
+      "folderPath": [
+        "Anthropology (1)"
+      ],
+      "topCollection": "Anthropology (1)",
+      "url": "https://drive.google.com/file/d/1bSMMi1OwrimaUC7hkkdLJX5BymCmJOHm/view",
+      "previewUrl": "https://drive.google.com/file/d/1bSMMi1OwrimaUC7hkkdLJX5BymCmJOHm/preview"
+    },
+    {
+      "id": "1scBp9Qj910HVz7Zotw19FVO6X-TX1ik7",
+      "name": "INJURIES (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 1393091,
+      "modifiedTime": "2022-12-18T09:09:28.617Z",
+      "folderPath": [
+        "Anthropology (1)"
+      ],
+      "topCollection": "Anthropology (1)",
+      "url": "https://drive.google.com/file/d/1scBp9Qj910HVz7Zotw19FVO6X-TX1ik7/view",
+      "previewUrl": "https://drive.google.com/file/d/1scBp9Qj910HVz7Zotw19FVO6X-TX1ik7/preview"
+    },
+    {
+      "id": "1W7ExE8tJi_jzXRlOeiVX6PxViXzhx1ii",
+      "name": "Investigation of Death (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 6026087,
+      "modifiedTime": "2022-12-18T09:09:05.393Z",
+      "folderPath": [
+        "Anthropology (1)"
+      ],
+      "topCollection": "Anthropology (1)",
+      "url": "https://drive.google.com/file/d/1W7ExE8tJi_jzXRlOeiVX6PxViXzhx1ii/view",
+      "previewUrl": "https://drive.google.com/file/d/1W7ExE8tJi_jzXRlOeiVX6PxViXzhx1ii/preview"
+    },
+    {
+      "id": "1COq6jbNai4k50S29Xk_aCBPQ2mDIR-uI",
+      "name": "MASS DISASTER (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 2477996,
+      "modifiedTime": "2022-12-18T09:10:03.237Z",
+      "folderPath": [
+        "Anthropology (1)"
+      ],
+      "topCollection": "Anthropology (1)",
+      "url": "https://drive.google.com/file/d/1COq6jbNai4k50S29Xk_aCBPQ2mDIR-uI/view",
+      "previewUrl": "https://drive.google.com/file/d/1COq6jbNai4k50S29Xk_aCBPQ2mDIR-uI/preview"
+    },
+    {
+      "id": "1LXIWBfupRV0L4nll6FHKEQTs891tenkT",
+      "name": "Unit - II (1).pptx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 28382348,
+      "modifiedTime": "2022-12-20T17:46:03.686Z",
+      "folderPath": [
+        "Anthropology (1)"
+      ],
+      "topCollection": "Anthropology (1)",
+      "url": "https://drive.google.com/file/d/1LXIWBfupRV0L4nll6FHKEQTs891tenkT/view",
+      "previewUrl": "https://drive.google.com/file/d/1LXIWBfupRV0L4nll6FHKEQTs891tenkT/preview"
+    },
+    {
+      "id": "1lvmPFRJkdaifS_WZo_dmlfahtmIM_RVr",
+      "name": "A1375953315_23462_6_2018_HISTORY AND DEVELOPMENT OF BALISTICS (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 1357690,
+      "modifiedTime": "2021-11-22T11:16:26.000Z",
+      "folderPath": [
+        "Ballistics (1)"
+      ],
+      "topCollection": "Ballistics (1)",
+      "url": "https://drive.google.com/file/d/1lvmPFRJkdaifS_WZo_dmlfahtmIM_RVr/view",
+      "previewUrl": "https://drive.google.com/file/d/1lvmPFRJkdaifS_WZo_dmlfahtmIM_RVr/preview"
+    },
+    {
+      "id": "18tqR_LNN61iBJIA7tK7YL-fsjzUz4ena",
+      "name": "A1912866255_23462_12_2018_GSR (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 350246,
+      "modifiedTime": "2021-11-23T03:36:48.000Z",
+      "folderPath": [
+        "Ballistics (1)"
+      ],
+      "topCollection": "Ballistics (1)",
+      "url": "https://drive.google.com/file/d/18tqR_LNN61iBJIA7tK7YL-fsjzUz4ena/view",
+      "previewUrl": "https://drive.google.com/file/d/18tqR_LNN61iBJIA7tK7YL-fsjzUz4ena/preview"
+    },
+    {
+      "id": "1QdpamkiRJOBTTkxixOhHwn_WXClg72ng",
+      "name": "A2116218693_23462_21_2018_Internal ballistics (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 553839,
+      "modifiedTime": "2021-11-22T13:03:42.000Z",
+      "folderPath": [
+        "Ballistics (1)"
+      ],
+      "topCollection": "Ballistics (1)",
+      "url": "https://drive.google.com/file/d/1QdpamkiRJOBTTkxixOhHwn_WXClg72ng/view",
+      "previewUrl": "https://drive.google.com/file/d/1QdpamkiRJOBTTkxixOhHwn_WXClg72ng/preview"
+    },
+    {
+      "id": "12LnXzmxHWjHu1giTtBPLZmmP-Rt6k7tB",
+      "name": "A32889669_23462_28_2018_Rifled Firearms (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 4997335,
+      "modifiedTime": "2021-11-23T17:53:56.000Z",
+      "folderPath": [
+        "Ballistics (1)"
+      ],
+      "topCollection": "Ballistics (1)",
+      "url": "https://drive.google.com/file/d/12LnXzmxHWjHu1giTtBPLZmmP-Rt6k7tB/view",
+      "previewUrl": "https://drive.google.com/file/d/12LnXzmxHWjHu1giTtBPLZmmP-Rt6k7tB/preview"
+    },
+    {
+      "id": "1DvYPzz4Z0rZdfX2UYBSmZB4B9os-0gln",
+      "name": "Ballistics_02.pdf",
+      "mimeType": "application/pdf",
+      "size": 34458680,
+      "modifiedTime": "2021-10-21T09:25:28.000Z",
+      "folderPath": [
+        "Ballistics (1)"
+      ],
+      "topCollection": "Ballistics (1)",
+      "url": "https://drive.google.com/file/d/1DvYPzz4Z0rZdfX2UYBSmZB4B9os-0gln/view",
+      "previewUrl": "https://drive.google.com/file/d/1DvYPzz4Z0rZdfX2UYBSmZB4B9os-0gln/preview"
+    },
+    {
+      "id": "1ytRuyn2NC2b9JOG_cdos40KbuN-pW8y-",
+      "name": "Ballistics_03.pdf",
+      "mimeType": "application/pdf",
+      "size": 8620579,
+      "modifiedTime": "2022-05-01T13:40:12.000Z",
+      "folderPath": [
+        "Ballistics (1)"
+      ],
+      "topCollection": "Ballistics (1)",
+      "url": "https://drive.google.com/file/d/1ytRuyn2NC2b9JOG_cdos40KbuN-pW8y-/view",
+      "previewUrl": "https://drive.google.com/file/d/1ytRuyn2NC2b9JOG_cdos40KbuN-pW8y-/preview"
+    },
+    {
+      "id": "1_44IqO3iyTk27TrEQKo-t8PtKhlp-0ja",
+      "name": "Arms_and_Explosives_Law_01.pdf",
+      "mimeType": "application/pdf",
+      "size": 94362896,
+      "modifiedTime": "2026-04-08T08:13:00.389Z",
+      "folderPath": [
+        "Books"
+      ],
+      "topCollection": "Books",
+      "url": "https://drive.google.com/file/d/1_44IqO3iyTk27TrEQKo-t8PtKhlp-0ja/view",
+      "previewUrl": "https://drive.google.com/file/d/1_44IqO3iyTk27TrEQKo-t8PtKhlp-0ja/preview"
+    },
+    {
+      "id": "12EE5DM1bG11nTM98d45sIyVKbBrn2-g6",
+      "name": "Explosives_01.pdf",
+      "mimeType": "application/pdf",
+      "size": 15383480,
+      "modifiedTime": "2026-04-08T08:06:18.377Z",
+      "folderPath": [
+        "Books"
+      ],
+      "topCollection": "Books",
+      "url": "https://drive.google.com/file/d/12EE5DM1bG11nTM98d45sIyVKbBrn2-g6/view",
+      "previewUrl": "https://drive.google.com/file/d/12EE5DM1bG11nTM98d45sIyVKbBrn2-g6/preview"
+    },
+    {
+      "id": "10m7uxnhyZbAdJSxlKqpPchFZBexMOXNh",
+      "name": "Explosives_02_compressed.pdf",
+      "mimeType": "application/pdf",
+      "size": 52905357,
+      "modifiedTime": "2026-04-08T09:15:55.315Z",
+      "folderPath": [
+        "Books"
+      ],
+      "topCollection": "Books",
+      "url": "https://drive.google.com/file/d/10m7uxnhyZbAdJSxlKqpPchFZBexMOXNh/view",
+      "previewUrl": "https://drive.google.com/file/d/10m7uxnhyZbAdJSxlKqpPchFZBexMOXNh/preview"
+    },
+    {
+      "id": "1qYpLB2xPquWhVGxuwi37LU1aQJw0qqhg",
+      "name": "Explosives_02.pdf",
+      "mimeType": "application/pdf",
+      "size": 888432787,
+      "modifiedTime": "2026-04-08T09:07:39.937Z",
+      "folderPath": [
+        "Books"
+      ],
+      "topCollection": "Books",
+      "url": "https://drive.google.com/file/d/1qYpLB2xPquWhVGxuwi37LU1aQJw0qqhg/view",
+      "previewUrl": "https://drive.google.com/file/d/1qYpLB2xPquWhVGxuwi37LU1aQJw0qqhg/preview"
+    },
+    {
+      "id": "14PvwQnPYIcjlJKDHe4oCCjMDosw3haHj",
+      "name": "Forensic_Chemistry_01.pdf",
+      "mimeType": "application/pdf",
+      "size": 17759228,
+      "modifiedTime": "2026-04-08T07:55:54.202Z",
+      "folderPath": [
+        "Books"
+      ],
+      "topCollection": "Books",
+      "url": "https://drive.google.com/file/d/14PvwQnPYIcjlJKDHe4oCCjMDosw3haHj/view",
+      "previewUrl": "https://drive.google.com/file/d/14PvwQnPYIcjlJKDHe4oCCjMDosw3haHj/preview"
+    },
+    {
+      "id": "1xdHIoJelXK3gG5duyQFH6s7fos7xI_GJ",
+      "name": "Forensic_Toxicology_01.pdf",
+      "mimeType": "application/pdf",
+      "size": 129871246,
+      "modifiedTime": "2026-04-08T09:10:26.700Z",
+      "folderPath": [
+        "Books"
+      ],
+      "topCollection": "Books",
+      "url": "https://drive.google.com/file/d/1xdHIoJelXK3gG5duyQFH6s7fos7xI_GJ/view",
+      "previewUrl": "https://drive.google.com/file/d/1xdHIoJelXK3gG5duyQFH6s7fos7xI_GJ/preview"
+    },
+    {
+      "id": "1FP7A8uhTl0gKt1f9Sxc7oJHbveD3Etyt",
+      "name": "Forensic_Toxicology_02.pdf",
+      "mimeType": "application/pdf",
+      "size": 70639234,
+      "modifiedTime": "2026-04-15T07:13:38.485Z",
+      "folderPath": [
+        "Books"
+      ],
+      "topCollection": "Books",
+      "url": "https://drive.google.com/file/d/1FP7A8uhTl0gKt1f9Sxc7oJHbveD3Etyt/view",
+      "previewUrl": "https://drive.google.com/file/d/1FP7A8uhTl0gKt1f9Sxc7oJHbveD3Etyt/preview"
+    },
+    {
+      "id": "1q3WONZ48r3cLvwaeRdYHRfwIJhc711Jw",
+      "name": "Paints_and_Pigments_01.pdf",
+      "mimeType": "application/pdf",
+      "size": 11781581,
+      "modifiedTime": "2026-04-08T07:59:59.253Z",
+      "folderPath": [
+        "Books"
+      ],
+      "topCollection": "Books",
+      "url": "https://drive.google.com/file/d/1q3WONZ48r3cLvwaeRdYHRfwIJhc711Jw/view",
+      "previewUrl": "https://drive.google.com/file/d/1q3WONZ48r3cLvwaeRdYHRfwIJhc711Jw/preview"
+    },
+    {
+      "id": "1BGKliKqcn_eSXvLyJkEuMEFKOUAhDUuU",
+      "name": "Forensic_Linguistics_01.pdf",
+      "mimeType": "application/pdf",
+      "size": 58765152,
+      "modifiedTime": "2026-05-12T07:14:26.329Z",
+      "folderPath": [
+        "Books",
+        "New"
+      ],
+      "topCollection": "Books",
+      "url": "https://drive.google.com/file/d/1BGKliKqcn_eSXvLyJkEuMEFKOUAhDUuU/view",
+      "previewUrl": "https://drive.google.com/file/d/1BGKliKqcn_eSXvLyJkEuMEFKOUAhDUuU/preview"
+    },
+    {
+      "id": "1aj5UwAu5nu2DiTX9M7nu-XodXn1xocXF",
+      "name": "Printing_Inks_01.pdf",
+      "mimeType": "application/pdf",
+      "size": 21934115,
+      "modifiedTime": "2026-05-12T07:19:34.242Z",
+      "folderPath": [
+        "Books",
+        "New"
+      ],
+      "topCollection": "Books",
+      "url": "https://drive.google.com/file/d/1aj5UwAu5nu2DiTX9M7nu-XodXn1xocXF/view",
+      "previewUrl": "https://drive.google.com/file/d/1aj5UwAu5nu2DiTX9M7nu-XodXn1xocXF/preview"
+    },
+    {
+      "id": "1goNzSMjxXsHp8kQRv8uO7xV72oUyK8no",
+      "name": "Psychology_of_Writing_01.pdf",
+      "mimeType": "application/pdf",
+      "size": 16741449,
+      "modifiedTime": "2026-05-12T07:18:22.336Z",
+      "folderPath": [
+        "Books",
+        "New"
+      ],
+      "topCollection": "Books",
+      "url": "https://drive.google.com/file/d/1goNzSMjxXsHp8kQRv8uO7xV72oUyK8no/view",
+      "previewUrl": "https://drive.google.com/file/d/1goNzSMjxXsHp8kQRv8uO7xV72oUyK8no/preview"
+    },
+    {
+      "id": "12NS_VUOBmSF6Q7Yo5D3ueRl5FHWdKKhI",
+      "name": "6. Behavioral Genetics I (1).mp4",
+      "mimeType": "video/mp4",
+      "size": 347153504,
+      "modifiedTime": "2016-10-26T01:48:54.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/12NS_VUOBmSF6Q7Yo5D3ueRl5FHWdKKhI/view",
+      "previewUrl": "https://drive.google.com/file/d/12NS_VUOBmSF6Q7Yo5D3ueRl5FHWdKKhI/preview"
+    },
+    {
+      "id": "1mDQvdOgexw-g8x68LU9nm6K4eYLp1WSg",
+      "name": "7. Behavioral Genetics II (1).mp4",
+      "mimeType": "video/mp4",
+      "size": 324585800,
+      "modifiedTime": "2016-10-26T01:49:16.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1mDQvdOgexw-g8x68LU9nm6K4eYLp1WSg/view",
+      "previewUrl": "https://drive.google.com/file/d/1mDQvdOgexw-g8x68LU9nm6K4eYLp1WSg/preview"
+    },
+    {
+      "id": "1OnX9WPw7N6FTi0UAOGhKjV1ck5NSiWDG",
+      "name": "ABH.nfstc (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 84521,
+      "modifiedTime": "2016-10-26T01:48:54.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1OnX9WPw7N6FTi0UAOGhKjV1ck5NSiWDG/view",
+      "previewUrl": "https://drive.google.com/file/d/1OnX9WPw7N6FTi0UAOGhKjV1ck5NSiWDG/preview"
+    },
+    {
+      "id": "1FCXMUQXgRXIOf9IFzqZAj4fEkCjxWznr",
+      "name": "ABO_DR_MOH_3 (2).ppt",
+      "mimeType": "application/vnd.ms-powerpoint",
+      "size": 830464,
+      "modifiedTime": "2016-10-26T01:49:24.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1FCXMUQXgRXIOf9IFzqZAj4fEkCjxWznr/view",
+      "previewUrl": "https://drive.google.com/file/d/1FCXMUQXgRXIOf9IFzqZAj4fEkCjxWznr/preview"
+    },
+    {
+      "id": "1NIMYnKga7NViejfwMHxgIjjcOODvpCYc",
+      "name": "ABO_DR_MOH_3 (3).ppt",
+      "mimeType": "application/vnd.ms-powerpoint",
+      "size": 830464,
+      "modifiedTime": "2016-10-26T01:48:54.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1NIMYnKga7NViejfwMHxgIjjcOODvpCYc/view",
+      "previewUrl": "https://drive.google.com/file/d/1NIMYnKga7NViejfwMHxgIjjcOODvpCYc/preview"
+    },
+    {
+      "id": "1U5U3hlgU55W4rkqaQlx33cI0E3k7KVIL",
+      "name": "behaviour.pdf (1).genetics",
+      "mimeType": "application/pdf",
+      "size": 115733,
+      "modifiedTime": "2016-10-26T01:49:24.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1U5U3hlgU55W4rkqaQlx33cI0E3k7KVIL/view",
+      "previewUrl": "https://drive.google.com/file/d/1U5U3hlgU55W4rkqaQlx33cI0E3k7KVIL/preview"
+    },
+    {
+      "id": "1ElwEwOncJn2ct00IIgt4a3cRIHUphvhw",
+      "name": "Behavioural Genetics_ Why Eugenic Selection is Preferable (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 109783,
+      "modifiedTime": "2016-10-26T01:49:24.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1ElwEwOncJn2ct00IIgt4a3cRIHUphvhw/view",
+      "previewUrl": "https://drive.google.com/file/d/1ElwEwOncJn2ct00IIgt4a3cRIHUphvhw/preview"
+    },
+    {
+      "id": "1BFeB4f5VjmxMKvAwilbqX6b9r7gORe0W",
+      "name": "biological.behaviour (1).ppt",
+      "mimeType": "application/vnd.ms-powerpoint",
+      "size": 270336,
+      "modifiedTime": "2016-10-26T01:49:00.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1BFeB4f5VjmxMKvAwilbqX6b9r7gORe0W/view",
+      "previewUrl": "https://drive.google.com/file/d/1BFeB4f5VjmxMKvAwilbqX6b9r7gORe0W/preview"
+    },
+    {
+      "id": "1HN_aixYmFOOS0muIyaoZWYVmLcAqc-hy",
+      "name": "Blood_type (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 270051,
+      "modifiedTime": "2016-10-26T01:48:56.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1HN_aixYmFOOS0muIyaoZWYVmLcAqc-hy/view",
+      "previewUrl": "https://drive.google.com/file/d/1HN_aixYmFOOS0muIyaoZWYVmLcAqc-hy/preview"
+    },
+    {
+      "id": "1FcOOm2AZHHNxbTucHUI4AO67Tg7-twjx",
+      "name": "blood.hemo (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 898492,
+      "modifiedTime": "2016-10-26T01:48:54.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1FcOOm2AZHHNxbTucHUI4AO67Tg7-twjx/view",
+      "previewUrl": "https://drive.google.com/file/d/1FcOOm2AZHHNxbTucHUI4AO67Tg7-twjx/preview"
+    },
+    {
+      "id": "104xN2J2P92yRDOCpsqZG_Aj9dMvv2seu",
+      "name": "chromosome (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 897926,
+      "modifiedTime": "2016-10-26T01:49:24.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/104xN2J2P92yRDOCpsqZG_Aj9dMvv2seu/view",
+      "previewUrl": "https://drive.google.com/file/d/104xN2J2P92yRDOCpsqZG_Aj9dMvv2seu/preview"
+    },
+    {
+      "id": "1SdYyBVPlh7eAQwvwaSirZNlvG5XkoLpy",
+      "name": "consanguinity (1).docx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 12308,
+      "modifiedTime": "2016-10-26T01:49:00.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1SdYyBVPlh7eAQwvwaSirZNlvG5XkoLpy/view",
+      "previewUrl": "https://drive.google.com/file/d/1SdYyBVPlh7eAQwvwaSirZNlvG5XkoLpy/preview"
+    },
+    {
+      "id": "1JJceoZHcdOv-GoGhN87wxzFJ-fphXOsY",
+      "name": "consanguinity (1).odt",
+      "mimeType": "application/vnd.oasis.opendocument.text",
+      "size": 77251,
+      "modifiedTime": "2016-10-26T01:49:00.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1JJceoZHcdOv-GoGhN87wxzFJ-fphXOsY/view",
+      "previewUrl": "https://drive.google.com/file/d/1JJceoZHcdOv-GoGhN87wxzFJ-fphXOsY/preview"
+    },
+    {
+      "id": "16HznhGDGCPmoc25K1xP-iUZZJWC50yUp",
+      "name": "consanguinity (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 294720,
+      "modifiedTime": "2016-10-26T01:49:26.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/16HznhGDGCPmoc25K1xP-iUZZJWC50yUp/view",
+      "previewUrl": "https://drive.google.com/file/d/16HznhGDGCPmoc25K1xP-iUZZJWC50yUp/preview"
+    },
+    {
+      "id": "1Q9wiMO2ScIN47aXM2XROcrTtk7gB5E7r",
+      "name": "consanguinity2 (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 85462,
+      "modifiedTime": "2016-10-26T01:49:02.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1Q9wiMO2ScIN47aXM2XROcrTtk7gB5E7r/view",
+      "previewUrl": "https://drive.google.com/file/d/1Q9wiMO2ScIN47aXM2XROcrTtk7gB5E7r/preview"
+    },
+    {
+      "id": "1bNRqdXriEHfpM3Vewq8sIuK8R_h7hI86",
+      "name": "conservation (1).genetics",
+      "mimeType": "application/pdf",
+      "size": 10592911,
+      "modifiedTime": "2016-10-26T01:49:26.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1bNRqdXriEHfpM3Vewq8sIuK8R_h7hI86/view",
+      "previewUrl": "https://drive.google.com/file/d/1bNRqdXriEHfpM3Vewq8sIuK8R_h7hI86/preview"
+    },
+    {
+      "id": "1U2aFOdMu7M-AbTtQqwr1UjqLOp6J3nvt",
+      "name": "conservation (1).genetics2",
+      "mimeType": "application/pdf",
+      "size": 2895958,
+      "modifiedTime": "2016-10-26T01:49:26.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1U2aFOdMu7M-AbTtQqwr1UjqLOp6J3nvt/view",
+      "previewUrl": "https://drive.google.com/file/d/1U2aFOdMu7M-AbTtQqwr1UjqLOp6J3nvt/preview"
+    },
+    {
+      "id": "1s6XIga1qvQfDKgBIP0bVEaWHQC2nSxOQ",
+      "name": "Conservation genetics (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 61643,
+      "modifiedTime": "2016-10-26T01:48:58.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1s6XIga1qvQfDKgBIP0bVEaWHQC2nSxOQ/view",
+      "previewUrl": "https://drive.google.com/file/d/1s6XIga1qvQfDKgBIP0bVEaWHQC2nSxOQ/preview"
+    },
+    {
+      "id": "1nG9ezPYf5nQ5FzQGWlq98HI4Id__UPIS",
+      "name": "Database.ethics (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 109645,
+      "modifiedTime": "2016-10-26T01:49:24.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1nG9ezPYf5nQ5FzQGWlq98HI4Id__UPIS/view",
+      "previewUrl": "https://drive.google.com/file/d/1nG9ezPYf5nQ5FzQGWlq98HI4Id__UPIS/preview"
+    },
+    {
+      "id": "1iEUg5v1HdKkFx-h4h4aXRfwEHKm4YwaR",
+      "name": "DNA_barcoding (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 165879,
+      "modifiedTime": "2016-10-26T01:49:00.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1iEUg5v1HdKkFx-h4h4aXRfwEHKm4YwaR/view",
+      "previewUrl": "https://drive.google.com/file/d/1iEUg5v1HdKkFx-h4h4aXRfwEHKm4YwaR/preview"
+    },
+    {
+      "id": "1T8UCtPT0vpyWtOrm6Faw6DUIEG3tDksi",
+      "name": "DNA_profiling (2).pdf",
+      "mimeType": "application/pdf",
+      "size": 221463,
+      "modifiedTime": "2016-10-26T01:49:24.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1T8UCtPT0vpyWtOrm6Faw6DUIEG3tDksi/view",
+      "previewUrl": "https://drive.google.com/file/d/1T8UCtPT0vpyWtOrm6Faw6DUIEG3tDksi/preview"
+    },
+    {
+      "id": "1FlzbRjioygQRhhnFHCAnq1DJ_uB87M-M",
+      "name": "Dr. John Butler - Forensic DNA & DNA Databases- an Introduction to the Use & Iss (1).mp4",
+      "mimeType": "video/mp4",
+      "size": 144645569,
+      "modifiedTime": "2016-10-26T01:49:34.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1FlzbRjioygQRhhnFHCAnq1DJ_uB87M-M/view",
+      "previewUrl": "https://drive.google.com/file/d/1FlzbRjioygQRhhnFHCAnq1DJ_uB87M-M/preview"
+    },
+    {
+      "id": "1ESJ7hE1vQ0tCPNw04NVctTHYyPpiVqw6",
+      "name": "evo_07 (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 59074,
+      "modifiedTime": "2016-10-26T01:49:40.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1ESJ7hE1vQ0tCPNw04NVctTHYyPpiVqw6/view",
+      "previewUrl": "https://drive.google.com/file/d/1ESJ7hE1vQ0tCPNw04NVctTHYyPpiVqw6/preview"
+    },
+    {
+      "id": "11is5vlzD8i_0MKY_Szc4tupGmydGTump",
+      "name": "evo.gen (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 78391,
+      "modifiedTime": "2016-10-26T01:48:58.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/11is5vlzD8i_0MKY_Szc4tupGmydGTump/view",
+      "previewUrl": "https://drive.google.com/file/d/11is5vlzD8i_0MKY_Szc4tupGmydGTump/preview"
+    },
+    {
+      "id": "1Cnyg04QWy0PMoyui9JX3i9wHssW8DzQ_",
+      "name": "forensics-dna-fingerprinting-and-codis-736 (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 386718,
+      "modifiedTime": "2016-10-26T01:49:40.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1Cnyg04QWy0PMoyui9JX3i9wHssW8DzQ_/view",
+      "previewUrl": "https://drive.google.com/file/d/1Cnyg04QWy0PMoyui9JX3i9wHssW8DzQ_/preview"
+    },
+    {
+      "id": "1DAO2QLrf5pABTJMG-ixEjbbCifNpDmww",
+      "name": "Gene-distribution (1).png",
+      "mimeType": "image/png",
+      "size": 91627,
+      "modifiedTime": "2016-10-26T01:49:26.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1DAO2QLrf5pABTJMG-ixEjbbCifNpDmww/view",
+      "previewUrl": "https://drive.google.com/file/d/1DAO2QLrf5pABTJMG-ixEjbbCifNpDmww/preview"
+    },
+    {
+      "id": "1Vua8mNhjhvu3g9rftF6HOY6WdUOHSvpt",
+      "name": "General introduction Human Cytogenetics (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 106910,
+      "modifiedTime": "2016-10-26T01:48:58.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1Vua8mNhjhvu3g9rftF6HOY6WdUOHSvpt/view",
+      "previewUrl": "https://drive.google.com/file/d/1Vua8mNhjhvu3g9rftF6HOY6WdUOHSvpt/preview"
+    },
+    {
+      "id": "1oMzl386ITaXxpLhrIlfNfRCYFSrN1UYe",
+      "name": "Genetic distance (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 24247,
+      "modifiedTime": "2016-10-26T01:49:42.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1oMzl386ITaXxpLhrIlfNfRCYFSrN1UYe/view",
+      "previewUrl": "https://drive.google.com/file/d/1oMzl386ITaXxpLhrIlfNfRCYFSrN1UYe/preview"
+    },
+    {
+      "id": "1N5wK_mcCJIvpvHUxtsZtYwXk0kO0qbzQ",
+      "name": "Genetic_drift-1 (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 1086587,
+      "modifiedTime": "2016-10-26T01:49:44.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1N5wK_mcCJIvpvHUxtsZtYwXk0kO0qbzQ/view",
+      "previewUrl": "https://drive.google.com/file/d/1N5wK_mcCJIvpvHUxtsZtYwXk0kO0qbzQ/preview"
+    },
+    {
+      "id": "1nuA_l-Gxn_9ZI0nTmkYdXCsCCOsfH0dq",
+      "name": "Genetics and Violence (1)",
+      "mimeType": "application/pdf",
+      "size": 66552,
+      "modifiedTime": "2016-10-26T01:49:02.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1nuA_l-Gxn_9ZI0nTmkYdXCsCCOsfH0dq/view",
+      "previewUrl": "https://drive.google.com/file/d/1nuA_l-Gxn_9ZI0nTmkYdXCsCCOsfH0dq/preview"
+    },
+    {
+      "id": "1-RUBAzOVv6wNVGtkI63s3G10w6h1xywZ",
+      "name": "Government-plans-DNA-database-help-missing-people.html (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 1755708,
+      "modifiedTime": "2016-10-26T01:49:44.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1-RUBAzOVv6wNVGtkI63s3G10w6h1xywZ/view",
+      "previewUrl": "https://drive.google.com/file/d/1-RUBAzOVv6wNVGtkI63s3G10w6h1xywZ/preview"
+    },
+    {
+      "id": "1s9KWE6YtiNtzy7g9SpFuM1IhZu-aNAHj",
+      "name": "Haptoglobin (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 196283,
+      "modifiedTime": "2016-10-26T01:49:44.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1s9KWE6YtiNtzy7g9SpFuM1IhZu-aNAHj/view",
+      "previewUrl": "https://drive.google.com/file/d/1s9KWE6YtiNtzy7g9SpFuM1IhZu-aNAHj/preview"
+    },
+    {
+      "id": "1hLeI92Z58uksjB_3cVWJzV7j9yN7dDoO",
+      "name": "Hardy.weinberg (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 41755,
+      "modifiedTime": "2016-10-26T01:49:44.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1hLeI92Z58uksjB_3cVWJzV7j9yN7dDoO/view",
+      "previewUrl": "https://drive.google.com/file/d/1hLeI92Z58uksjB_3cVWJzV7j9yN7dDoO/preview"
+    },
+    {
+      "id": "1iLHSzijzavet2WjlQ1BMaTC1uL3GDqMU",
+      "name": "Hb agarose gel Electrophoresis 181152 (1).mp4",
+      "mimeType": "video/mp4",
+      "size": 35073406,
+      "modifiedTime": "2016-10-26T01:49:36.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1iLHSzijzavet2WjlQ1BMaTC1uL3GDqMU/view",
+      "previewUrl": "https://drive.google.com/file/d/1iLHSzijzavet2WjlQ1BMaTC1uL3GDqMU/preview"
+    },
+    {
+      "id": "1EwJniOf_oMGSe-z5x0jah0Wn8PI5uABF",
+      "name": "heamo-punjab (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 63181,
+      "modifiedTime": "2016-10-26T01:48:56.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1EwJniOf_oMGSe-z5x0jah0Wn8PI5uABF/view",
+      "previewUrl": "https://drive.google.com/file/d/1EwJniOf_oMGSe-z5x0jah0Wn8PI5uABF/preview"
+    },
+    {
+      "id": "1thUpCk8Lw9l4gsUeR0e6q2yuCy8hyexx",
+      "name": "heamoglobin (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 855622,
+      "modifiedTime": "2016-10-26T01:48:56.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1thUpCk8Lw9l4gsUeR0e6q2yuCy8hyexx/view",
+      "previewUrl": "https://drive.google.com/file/d/1thUpCk8Lw9l4gsUeR0e6q2yuCy8hyexx/preview"
+    },
+    {
+      "id": "1pwunDWe5N7gwrXfo6IjWqR2uGd0KlkT8",
+      "name": "Heamoglobin.test.pero (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 560313,
+      "modifiedTime": "2016-10-26T01:49:44.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1pwunDWe5N7gwrXfo6IjWqR2uGd0KlkT8/view",
+      "previewUrl": "https://drive.google.com/file/d/1pwunDWe5N7gwrXfo6IjWqR2uGd0KlkT8/preview"
+    },
+    {
+      "id": "1nCEvPrP5gLxLRYMkLYaS62H-7yxmEMCX",
+      "name": "HGDP (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 61182,
+      "modifiedTime": "2016-10-26T01:49:44.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1nCEvPrP5gLxLRYMkLYaS62H-7yxmEMCX/view",
+      "previewUrl": "https://drive.google.com/file/d/1nCEvPrP5gLxLRYMkLYaS62H-7yxmEMCX/preview"
+    },
+    {
+      "id": "1oH-P3VKbFPmy4sXcMHVM_uy6GU4c_noP",
+      "name": "HGP (1)",
+      "mimeType": "application/pdf",
+      "size": 315674,
+      "modifiedTime": "2016-10-26T01:49:00.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1oH-P3VKbFPmy4sXcMHVM_uy6GU4c_noP/view",
+      "previewUrl": "https://drive.google.com/file/d/1oH-P3VKbFPmy4sXcMHVM_uy6GU4c_noP/preview"
+    },
+    {
+      "id": "1gIWWpBTnNjOTssw3q8Og0ZTS8GjuHnOZ",
+      "name": "hGP2 (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 751848,
+      "modifiedTime": "2016-10-26T01:49:02.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1gIWWpBTnNjOTssw3q8Og0ZTS8GjuHnOZ/view",
+      "previewUrl": "https://drive.google.com/file/d/1gIWWpBTnNjOTssw3q8Og0ZTS8GjuHnOZ/preview"
+    },
+    {
+      "id": "1yYl7rUUDCvxY0qDU33lK6a57N2vTlo31",
+      "name": "history.not.available (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 91106,
+      "modifiedTime": "2016-10-26T01:48:58.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1yYl7rUUDCvxY0qDU33lK6a57N2vTlo31/view",
+      "previewUrl": "https://drive.google.com/file/d/1yYl7rUUDCvxY0qDU33lK6a57N2vTlo31/preview"
+    },
+    {
+      "id": "1VH1XZ7onnPUNGc1jdzrzi3h0DLWlwtec",
+      "name": "history.shtml (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 91106,
+      "modifiedTime": "2016-10-26T01:49:44.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1VH1XZ7onnPUNGc1jdzrzi3h0DLWlwtec/view",
+      "previewUrl": "https://drive.google.com/file/d/1VH1XZ7onnPUNGc1jdzrzi3h0DLWlwtec/preview"
+    },
+    {
+      "id": "1EUlfI6ski5xhgQeFa51JvpWRLGa5VKFD",
+      "name": "IAM distance (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 48463,
+      "modifiedTime": "2016-10-26T01:49:44.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1EUlfI6ski5xhgQeFa51JvpWRLGa5VKFD/view",
+      "previewUrl": "https://drive.google.com/file/d/1EUlfI6ski5xhgQeFa51JvpWRLGa5VKFD/preview"
+    },
+    {
+      "id": "1gWOqjEB6N-p1fx8H3rlzNT8W0RlDo95q",
+      "name": "Ifsc3.syllabus (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 30870,
+      "modifiedTime": "2016-10-26T01:49:02.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1gWOqjEB6N-p1fx8H3rlzNT8W0RlDo95q/view",
+      "previewUrl": "https://drive.google.com/file/d/1gWOqjEB6N-p1fx8H3rlzNT8W0RlDo95q/preview"
+    },
+    {
+      "id": "1sM9Lqpy0w2Xi0mJ0nQYIHTq-i_IavQ7o",
+      "name": "IIE1cMolecularclocks.shtml (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 97041,
+      "modifiedTime": "2016-10-26T01:49:46.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1sM9Lqpy0w2Xi0mJ0nQYIHTq-i_IavQ7o/view",
+      "previewUrl": "https://drive.google.com/file/d/1sM9Lqpy0w2Xi0mJ0nQYIHTq-i_IavQ7o/preview"
+    },
+    {
+      "id": "1ASoTRziq_7a-U5tkRrsyphnFcIkOmq4w",
+      "name": "IIID3Bottlenecks.shtml (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 202300,
+      "modifiedTime": "2016-10-26T01:49:46.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1ASoTRziq_7a-U5tkRrsyphnFcIkOmq4w/view",
+      "previewUrl": "https://drive.google.com/file/d/1ASoTRziq_7a-U5tkRrsyphnFcIkOmq4w/preview"
+    },
+    {
+      "id": "1w02qdMSlpdkz4EYTPM7UUP08arq598N7",
+      "name": "IIIDGeneticdrift.shtml (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 63471,
+      "modifiedTime": "2016-10-26T01:49:46.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1w02qdMSlpdkz4EYTPM7UUP08arq598N7/view",
+      "previewUrl": "https://drive.google.com/file/d/1w02qdMSlpdkz4EYTPM7UUP08arq598N7/preview"
+    },
+    {
+      "id": "1PtR0Ylg0bVlwK2ejd5QWS35czwKVlTrF",
+      "name": "independent-assortment_2.htm (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 159570,
+      "modifiedTime": "2016-10-26T01:49:24.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1PtR0Ylg0bVlwK2ejd5QWS35czwKVlTrF/view",
+      "previewUrl": "https://drive.google.com/file/d/1PtR0Ylg0bVlwK2ejd5QWS35czwKVlTrF/preview"
+    },
+    {
+      "id": "1oQ5sbInZ3JmwkXrs8UqMLTP1JpJ37F1E",
+      "name": "indian-draft-dna-profiling-act (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 111921,
+      "modifiedTime": "2016-10-26T01:49:24.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1oQ5sbInZ3JmwkXrs8UqMLTP1JpJ37F1E/view",
+      "previewUrl": "https://drive.google.com/file/d/1oQ5sbInZ3JmwkXrs8UqMLTP1JpJ37F1E/preview"
+    },
+    {
+      "id": "15cn4_RdniQ6rXAEJSsW5QyEL7ldfcNgc",
+      "name": "karyotype (1).swf",
+      "mimeType": "application/x-shockwave-flash",
+      "size": 461861,
+      "modifiedTime": "2016-10-26T01:49:02.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/15cn4_RdniQ6rXAEJSsW5QyEL7ldfcNgc/view",
+      "previewUrl": "https://drive.google.com/file/d/15cn4_RdniQ6rXAEJSsW5QyEL7ldfcNgc/preview"
+    },
+    {
+      "id": "14cUFfN-wPCtU_yRLXnUIJ4PngvTPAbLp",
+      "name": "Lacones.WCCB (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 31444,
+      "modifiedTime": "2016-10-26T01:49:02.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/14cUFfN-wPCtU_yRLXnUIJ4PngvTPAbLp/view",
+      "previewUrl": "https://drive.google.com/file/d/14cUFfN-wPCtU_yRLXnUIJ4PngvTPAbLp/preview"
+    },
+    {
+      "id": "1j0vd3deNiV1BZ7u0GUi7NHTk9BAwdAXH",
+      "name": "Lecture 5- Conservation Genetics (1).mp4",
+      "mimeType": "video/mp4",
+      "size": 103404895,
+      "modifiedTime": "2016-10-26T01:49:20.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1j0vd3deNiV1BZ7u0GUi7NHTk9BAwdAXH/view",
+      "previewUrl": "https://drive.google.com/file/d/1j0vd3deNiV1BZ7u0GUi7NHTk9BAwdAXH/preview"
+    },
+    {
+      "id": "15-sruRRWSPQinPnegMLGoStWp5aMBlef",
+      "name": "MNS_antigen_system (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 61780,
+      "modifiedTime": "2016-10-26T01:48:58.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/15-sruRRWSPQinPnegMLGoStWp5aMBlef/view",
+      "previewUrl": "https://drive.google.com/file/d/15-sruRRWSPQinPnegMLGoStWp5aMBlef/preview"
+    },
+    {
+      "id": "1WFmhJxcJcGI81ipDCQYlS6lutCHp1o1n",
+      "name": "Molecular_evolution (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 127328,
+      "modifiedTime": "2016-10-26T01:49:46.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1WFmhJxcJcGI81ipDCQYlS6lutCHp1o1n/view",
+      "previewUrl": "https://drive.google.com/file/d/1WFmhJxcJcGI81ipDCQYlS6lutCHp1o1n/preview"
+    },
+    {
+      "id": "1WEMi_98yPI7MlCUAao0Bv8xCG6qFlSwt",
+      "name": "mutation (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 2789694,
+      "modifiedTime": "2016-10-26T01:49:26.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1WEMi_98yPI7MlCUAao0Bv8xCG6qFlSwt/view",
+      "previewUrl": "https://drive.google.com/file/d/1WEMi_98yPI7MlCUAao0Bv8xCG6qFlSwt/preview"
+    },
+    {
+      "id": "14h9VPvvu9a6fi08jm39gACwLK44Npm9m",
+      "name": "Nfstc.haPtoglobin (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 127097,
+      "modifiedTime": "2016-10-26T01:49:46.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/14h9VPvvu9a6fi08jm39gACwLK44Npm9m/view",
+      "previewUrl": "https://drive.google.com/file/d/14h9VPvvu9a6fi08jm39gACwLK44Npm9m/preview"
+    },
+    {
+      "id": "12B-zJu0V5apFum2hhpZNmVkR6DLHp5WM",
+      "name": "Nfstc.heamoglobin (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 128845,
+      "modifiedTime": "2016-10-26T01:49:46.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/12B-zJu0V5apFum2hhpZNmVkR6DLHp5WM/view",
+      "previewUrl": "https://drive.google.com/file/d/12B-zJu0V5apFum2hhpZNmVkR6DLHp5WM/preview"
+    },
+    {
+      "id": "1WgnwIE8ZOMGiZgK0gNdvJP4SPGPe84vK",
+      "name": "Ouchturlony.aba (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 136967,
+      "modifiedTime": "2016-10-26T01:49:46.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1WgnwIE8ZOMGiZgK0gNdvJP4SPGPe84vK/view",
+      "previewUrl": "https://drive.google.com/file/d/1WgnwIE8ZOMGiZgK0gNdvJP4SPGPe84vK/preview"
+    },
+    {
+      "id": "17ToCOTQjt39SEfyBvXTYZuawPTKV2WEU",
+      "name": "p.freq (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 188654,
+      "modifiedTime": "2016-10-26T01:48:58.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/17ToCOTQjt39SEfyBvXTYZuawPTKV2WEU/view",
+      "previewUrl": "https://drive.google.com/file/d/17ToCOTQjt39SEfyBvXTYZuawPTKV2WEU/preview"
+    },
+    {
+      "id": "1mgoug5r0frXKwEEB3AHm_QjBxmCDtc-p",
+      "name": "pero-heam (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 124289,
+      "modifiedTime": "2016-10-26T01:48:58.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1mgoug5r0frXKwEEB3AHm_QjBxmCDtc-p/view",
+      "previewUrl": "https://drive.google.com/file/d/1mgoug5r0frXKwEEB3AHm_QjBxmCDtc-p/preview"
+    },
+    {
+      "id": "1OLQbBqe53ZcAZ9L7KkDms00H9EcGf-hQ",
+      "name": "PTC-learn.genetics (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 3460212,
+      "modifiedTime": "2016-10-26T01:49:00.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1OLQbBqe53ZcAZ9L7KkDms00H9EcGf-hQ/view",
+      "previewUrl": "https://drive.google.com/file/d/1OLQbBqe53ZcAZ9L7KkDms00H9EcGf-hQ/preview"
+    },
+    {
+      "id": "1SOcHZhNcsg5kX51WwSs0VqNZKVYapqeu",
+      "name": "RHarding_HTLect2_Polymorphism_2007[1] (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 684878,
+      "modifiedTime": "2016-10-26T01:49:24.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1SOcHZhNcsg5kX51WwSs0VqNZKVYapqeu/view",
+      "previewUrl": "https://drive.google.com/file/d/1SOcHZhNcsg5kX51WwSs0VqNZKVYapqeu/preview"
+    },
+    {
+      "id": "1ViDJecql8ijce-acJi0J0K_KTWx0q5Vs",
+      "name": "Richard.Li.Chapter 5.1  PP (1).ppt",
+      "mimeType": "application/vnd.ms-powerpoint",
+      "size": 2957312,
+      "modifiedTime": "2016-10-26T01:48:58.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1ViDJecql8ijce-acJi0J0K_KTWx0q5Vs/view",
+      "previewUrl": "https://drive.google.com/file/d/1ViDJecql8ijce-acJi0J0K_KTWx0q5Vs/preview"
+    },
+    {
+      "id": "1mYhJXrocrsrRNBOKeVgdxBhcN4N1yU-F",
+      "name": "Science Matters- The Genetics of Wildlife Conservation (1).mp4",
+      "mimeType": "video/mp4",
+      "size": 67098528,
+      "modifiedTime": "2016-10-26T01:49:38.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1mYhJXrocrsrRNBOKeVgdxBhcN4N1yU-F/view",
+      "previewUrl": "https://drive.google.com/file/d/1mYhJXrocrsrRNBOKeVgdxBhcN4N1yU-F/preview"
+    },
+    {
+      "id": "1cGFTthchcxtw_UqKiZf81gYy7uWfhkc-",
+      "name": "Scitaable.codis (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 346617,
+      "modifiedTime": "2016-10-26T01:49:46.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1cGFTthchcxtw_UqKiZf81gYy7uWfhkc-/view",
+      "previewUrl": "https://drive.google.com/file/d/1cGFTthchcxtw_UqKiZf81gYy7uWfhkc-/preview"
+    },
+    {
+      "id": "19gEXqRNEmwiznJrkPSa4_KlbtcP2cKQl",
+      "name": "SecretorInfo (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 93913,
+      "modifiedTime": "2016-10-26T01:49:40.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/19gEXqRNEmwiznJrkPSa4_KlbtcP2cKQl/view",
+      "previewUrl": "https://drive.google.com/file/d/19gEXqRNEmwiznJrkPSa4_KlbtcP2cKQl/preview"
+    },
+    {
+      "id": "1QmkW_IkypCqhFQSAsbzFIGe3yI5Mc4gb",
+      "name": "source.txt~ (1)",
+      "mimeType": "application/octet-stream",
+      "size": 62,
+      "modifiedTime": "2016-10-26T01:48:58.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1QmkW_IkypCqhFQSAsbzFIGe3yI5Mc4gb/view",
+      "previewUrl": "https://drive.google.com/file/d/1QmkW_IkypCqhFQSAsbzFIGe3yI5Mc4gb/preview"
+    },
+    {
+      "id": "1RuXKbkM1pdbUmz-pck5EYWW7gy2GQf-b",
+      "name": "source1 (1).txt",
+      "mimeType": "text/plain",
+      "size": 186,
+      "modifiedTime": "2016-10-26T01:48:58.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1RuXKbkM1pdbUmz-pck5EYWW7gy2GQf-b/view",
+      "previewUrl": "https://drive.google.com/file/d/1RuXKbkM1pdbUmz-pck5EYWW7gy2GQf-b/preview"
+    },
+    {
+      "id": "1fIIPs_ySgpUYiV_5EVtJ4sFvKFM3KYYM",
+      "name": "species.htm (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 40264,
+      "modifiedTime": "2016-10-26T01:49:02.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1fIIPs_ySgpUYiV_5EVtJ4sFvKFM3KYYM/view",
+      "previewUrl": "https://drive.google.com/file/d/1fIIPs_ySgpUYiV_5EVtJ4sFvKFM3KYYM/preview"
+    },
+    {
+      "id": "1Cpjpk9BaBPrlEdDzQioVB3IHM8rqRm7s",
+      "name": "Sub-semi (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 85215,
+      "modifiedTime": "2016-10-26T01:49:02.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1Cpjpk9BaBPrlEdDzQioVB3IHM8rqRm7s/view",
+      "previewUrl": "https://drive.google.com/file/d/1Cpjpk9BaBPrlEdDzQioVB3IHM8rqRm7s/preview"
+    },
+    {
+      "id": "1Xc1k71gtoRJeDBoYElFeh4Ej808qVYBs",
+      "name": "Sub-semi.useful (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 22488,
+      "modifiedTime": "2016-10-26T01:49:02.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1Xc1k71gtoRJeDBoYElFeh4Ej808qVYBs/view",
+      "previewUrl": "https://drive.google.com/file/d/1Xc1k71gtoRJeDBoYElFeh4Ej808qVYBs/preview"
+    },
+    {
+      "id": "1yR_tqON8zWzrbpTz7d2GQ1rEdEjO4J8S",
+      "name": "sweetness (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 397803,
+      "modifiedTime": "2016-10-26T01:49:00.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1yR_tqON8zWzrbpTz7d2GQ1rEdEjO4J8S/view",
+      "previewUrl": "https://drive.google.com/file/d/1yR_tqON8zWzrbpTz7d2GQ1rEdEjO4J8S/preview"
+    },
+    {
+      "id": "1D0tejs3VMwdGg1mmYyebwd7cV-NpMGAk",
+      "name": "Table_of_Consanguinity_showing_degrees_of_relationship (1).png",
+      "mimeType": "image/png",
+      "size": 69406,
+      "modifiedTime": "2016-10-26T01:49:26.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1D0tejs3VMwdGg1mmYyebwd7cV-NpMGAk/view",
+      "previewUrl": "https://drive.google.com/file/d/1D0tejs3VMwdGg1mmYyebwd7cV-NpMGAk/preview"
+    },
+    {
+      "id": "19ez7zvOVW1uALinfprtxc2SyN_LLHAcl",
+      "name": "The concept of Genetics polymorphism (1).pptx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 118508,
+      "modifiedTime": "2016-10-26T01:49:26.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/19ez7zvOVW1uALinfprtxc2SyN_LLHAcl/view",
+      "previewUrl": "https://drive.google.com/file/d/19ez7zvOVW1uALinfprtxc2SyN_LLHAcl/preview"
+    },
+    {
+      "id": "1Fgwvzvf5XlnZHcu8Ng25uMG-_tWWGjpt",
+      "name": "THE.scarlet.gene (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 1659717,
+      "modifiedTime": "2016-10-26T01:49:02.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1Fgwvzvf5XlnZHcu8Ng25uMG-_tWWGjpt/view",
+      "previewUrl": "https://drive.google.com/file/d/1Fgwvzvf5XlnZHcu8Ng25uMG-_tWWGjpt/preview"
+    },
+    {
+      "id": "1ZGJDnwBRohH-vtJSe_EwDELTAXWYvTf2",
+      "name": "Wildlife.forensics (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 381934,
+      "modifiedTime": "2016-10-26T01:49:40.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1ZGJDnwBRohH-vtJSe_EwDELTAXWYvTf2/view",
+      "previewUrl": "https://drive.google.com/file/d/1ZGJDnwBRohH-vtJSe_EwDELTAXWYvTf2/preview"
+    },
+    {
+      "id": "1ltqjvfPRYNoUYLg7Q7I_yNIVDluzRxbt",
+      "name": "chromosomal-abnormalities-aneuploidies-290 (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 304191,
+      "modifiedTime": "2016-10-26T01:49:56.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Aneiploidy (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1ltqjvfPRYNoUYLg7Q7I_yNIVDluzRxbt/view",
+      "previewUrl": "https://drive.google.com/file/d/1ltqjvfPRYNoUYLg7Q7I_yNIVDluzRxbt/preview"
+    },
+    {
+      "id": "1BqduSXkCKGO7Y4rHuWB-C9cplV7qmCnr",
+      "name": "mutation-drift.migration (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 181390,
+      "modifiedTime": "2016-10-26T01:50:16.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "drift (1).refrences"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1BqduSXkCKGO7Y4rHuWB-C9cplV7qmCnr/view",
+      "previewUrl": "https://drive.google.com/file/d/1BqduSXkCKGO7Y4rHuWB-C9cplV7qmCnr/preview"
+    },
+    {
+      "id": "1tgbbERgkxRNqrUrra_1Qp-nMDie4EPVH",
+      "name": "endangered-species-of-india-1-638(2) (1).jpg",
+      "mimeType": "image/jpeg",
+      "size": 178474,
+      "modifiedTime": "2016-10-26T01:50:08.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "endangered (1)",
+        "endangered (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1tgbbERgkxRNqrUrra_1Qp-nMDie4EPVH/view",
+      "previewUrl": "https://drive.google.com/file/d/1tgbbERgkxRNqrUrra_1Qp-nMDie4EPVH/preview"
+    },
+    {
+      "id": "1AIC305H0c0QeFbprAFo4iT0pmi0HPAfb",
+      "name": "endangered-species-of-india-10-1024 (1).jpg",
+      "mimeType": "image/jpeg",
+      "size": 276106,
+      "modifiedTime": "2016-10-26T01:50:08.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "endangered (1)",
+        "endangered (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1AIC305H0c0QeFbprAFo4iT0pmi0HPAfb/view",
+      "previewUrl": "https://drive.google.com/file/d/1AIC305H0c0QeFbprAFo4iT0pmi0HPAfb/preview"
+    },
+    {
+      "id": "1amrB8n9qi8adSwPsf4Ktaj0J0nrCMJUG",
+      "name": "endangered-species-of-india-11-1024 (1).jpg",
+      "mimeType": "image/jpeg",
+      "size": 163904,
+      "modifiedTime": "2016-10-26T01:50:06.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "endangered (1)",
+        "endangered (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1amrB8n9qi8adSwPsf4Ktaj0J0nrCMJUG/view",
+      "previewUrl": "https://drive.google.com/file/d/1amrB8n9qi8adSwPsf4Ktaj0J0nrCMJUG/preview"
+    },
+    {
+      "id": "1yrRKkpxdqMtauKRiuuPeUHqfDvsitOpu",
+      "name": "endangered-species-of-india-12-1024 (1).jpg",
+      "mimeType": "image/jpeg",
+      "size": 410907,
+      "modifiedTime": "2016-10-26T01:50:06.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "endangered (1)",
+        "endangered (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1yrRKkpxdqMtauKRiuuPeUHqfDvsitOpu/view",
+      "previewUrl": "https://drive.google.com/file/d/1yrRKkpxdqMtauKRiuuPeUHqfDvsitOpu/preview"
+    },
+    {
+      "id": "1s5CaKPOBfzHMby2Tm9mDVLIClTb6dPHS",
+      "name": "endangered-species-of-india-13-1024 (1).jpg",
+      "mimeType": "image/jpeg",
+      "size": 368543,
+      "modifiedTime": "2016-10-26T01:50:06.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "endangered (1)",
+        "endangered (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1s5CaKPOBfzHMby2Tm9mDVLIClTb6dPHS/view",
+      "previewUrl": "https://drive.google.com/file/d/1s5CaKPOBfzHMby2Tm9mDVLIClTb6dPHS/preview"
+    },
+    {
+      "id": "1PLLFQVsUQnJUkx6QcRj1j8UWX_XPz8ck",
+      "name": "endangered-species-of-india-14-1024 (1).jpg",
+      "mimeType": "image/jpeg",
+      "size": 324903,
+      "modifiedTime": "2016-10-26T01:50:06.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "endangered (1)",
+        "endangered (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1PLLFQVsUQnJUkx6QcRj1j8UWX_XPz8ck/view",
+      "previewUrl": "https://drive.google.com/file/d/1PLLFQVsUQnJUkx6QcRj1j8UWX_XPz8ck/preview"
+    },
+    {
+      "id": "10_dlSqKCoj7mfdv7euu3H6xZi_JEGPU7",
+      "name": "endangered-species-of-india-15-1024 (1).jpg",
+      "mimeType": "image/jpeg",
+      "size": 264632,
+      "modifiedTime": "2016-10-26T01:50:06.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "endangered (1)",
+        "endangered (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/10_dlSqKCoj7mfdv7euu3H6xZi_JEGPU7/view",
+      "previewUrl": "https://drive.google.com/file/d/10_dlSqKCoj7mfdv7euu3H6xZi_JEGPU7/preview"
+    },
+    {
+      "id": "1WEMGMDD-ZylBxHQOMYRtr6QjBmjKMsgF",
+      "name": "endangered-species-of-india-16-1024 (1).jpg",
+      "mimeType": "image/jpeg",
+      "size": 132481,
+      "modifiedTime": "2016-10-26T01:50:06.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "endangered (1)",
+        "endangered (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1WEMGMDD-ZylBxHQOMYRtr6QjBmjKMsgF/view",
+      "previewUrl": "https://drive.google.com/file/d/1WEMGMDD-ZylBxHQOMYRtr6QjBmjKMsgF/preview"
+    },
+    {
+      "id": "1qwx1cRwOHM6OcctE63R-92NxIGCGrTQu",
+      "name": "endangered-species-of-india-17-1024 (1).jpg",
+      "mimeType": "image/jpeg",
+      "size": 203952,
+      "modifiedTime": "2016-10-26T01:50:06.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "endangered (1)",
+        "endangered (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1qwx1cRwOHM6OcctE63R-92NxIGCGrTQu/view",
+      "previewUrl": "https://drive.google.com/file/d/1qwx1cRwOHM6OcctE63R-92NxIGCGrTQu/preview"
+    },
+    {
+      "id": "1NNdr_bnfaDq1Q1FmfiegSGgCQfK3x6WQ",
+      "name": "endangered-species-of-india-18-1024 (1).jpg",
+      "mimeType": "image/jpeg",
+      "size": 103755,
+      "modifiedTime": "2016-10-26T01:50:06.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "endangered (1)",
+        "endangered (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1NNdr_bnfaDq1Q1FmfiegSGgCQfK3x6WQ/view",
+      "previewUrl": "https://drive.google.com/file/d/1NNdr_bnfaDq1Q1FmfiegSGgCQfK3x6WQ/preview"
+    },
+    {
+      "id": "1242qRm9p7_n6pr5s0nbfajzHyBpS7QEC",
+      "name": "endangered-species-of-india-19-1024 (1).jpg",
+      "mimeType": "image/jpeg",
+      "size": 203652,
+      "modifiedTime": "2016-10-26T01:50:04.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "endangered (1)",
+        "endangered (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1242qRm9p7_n6pr5s0nbfajzHyBpS7QEC/view",
+      "previewUrl": "https://drive.google.com/file/d/1242qRm9p7_n6pr5s0nbfajzHyBpS7QEC/preview"
+    },
+    {
+      "id": "1C_ckAYfUhmpMa6sPawdL73yJZBQgDlfs",
+      "name": "endangered-species-of-india-2-1024 (1).jpg",
+      "mimeType": "image/jpeg",
+      "size": 300779,
+      "modifiedTime": "2016-10-26T01:50:08.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "endangered (1)",
+        "endangered (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1C_ckAYfUhmpMa6sPawdL73yJZBQgDlfs/view",
+      "previewUrl": "https://drive.google.com/file/d/1C_ckAYfUhmpMa6sPawdL73yJZBQgDlfs/preview"
+    },
+    {
+      "id": "1R-J2GeskOeoFMPLQ9DoGfYQxQ7NesMrG",
+      "name": "endangered-species-of-india-20-1024 (1).jpg",
+      "mimeType": "image/jpeg",
+      "size": 167876,
+      "modifiedTime": "2016-10-26T01:50:04.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "endangered (1)",
+        "endangered (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1R-J2GeskOeoFMPLQ9DoGfYQxQ7NesMrG/view",
+      "previewUrl": "https://drive.google.com/file/d/1R-J2GeskOeoFMPLQ9DoGfYQxQ7NesMrG/preview"
+    },
+    {
+      "id": "16U1qJ_75MXFiHnW-3IY2SwnPZLr_wwbR",
+      "name": "endangered-species-of-india-21-1024 (1).jpg",
+      "mimeType": "image/jpeg",
+      "size": 279366,
+      "modifiedTime": "2016-10-26T01:50:04.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "endangered (1)",
+        "endangered (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/16U1qJ_75MXFiHnW-3IY2SwnPZLr_wwbR/view",
+      "previewUrl": "https://drive.google.com/file/d/16U1qJ_75MXFiHnW-3IY2SwnPZLr_wwbR/preview"
+    },
+    {
+      "id": "1c7i20FPMBBGOlTvT9iv21NbptjYAr7_M",
+      "name": "endangered-species-of-india-22-1024 (1).jpg",
+      "mimeType": "image/jpeg",
+      "size": 216124,
+      "modifiedTime": "2016-10-26T01:50:04.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "endangered (1)",
+        "endangered (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1c7i20FPMBBGOlTvT9iv21NbptjYAr7_M/view",
+      "previewUrl": "https://drive.google.com/file/d/1c7i20FPMBBGOlTvT9iv21NbptjYAr7_M/preview"
+    },
+    {
+      "id": "1atVE45e3NWFOsrvGslus0zKI2yxq0O6s",
+      "name": "endangered-species-of-india-23-1024 (1).jpg",
+      "mimeType": "image/jpeg",
+      "size": 159899,
+      "modifiedTime": "2016-10-26T01:50:04.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "endangered (1)",
+        "endangered (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1atVE45e3NWFOsrvGslus0zKI2yxq0O6s/view",
+      "previewUrl": "https://drive.google.com/file/d/1atVE45e3NWFOsrvGslus0zKI2yxq0O6s/preview"
+    },
+    {
+      "id": "1WSDNd0UuG669lIf2pjqyVXrv4YkoRhsG",
+      "name": "endangered-species-of-india-24-1024 (1).jpg",
+      "mimeType": "image/jpeg",
+      "size": 169143,
+      "modifiedTime": "2016-10-26T01:50:04.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "endangered (1)",
+        "endangered (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1WSDNd0UuG669lIf2pjqyVXrv4YkoRhsG/view",
+      "previewUrl": "https://drive.google.com/file/d/1WSDNd0UuG669lIf2pjqyVXrv4YkoRhsG/preview"
+    },
+    {
+      "id": "1-y32Yh_3iFHIIDqAEy4VmnbRsCrHOT6z",
+      "name": "endangered-species-of-india-25-1024 (1).jpg",
+      "mimeType": "image/jpeg",
+      "size": 208437,
+      "modifiedTime": "2016-10-26T01:50:04.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "endangered (1)",
+        "endangered (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1-y32Yh_3iFHIIDqAEy4VmnbRsCrHOT6z/view",
+      "previewUrl": "https://drive.google.com/file/d/1-y32Yh_3iFHIIDqAEy4VmnbRsCrHOT6z/preview"
+    },
+    {
+      "id": "1LrNMbWHMPQppD8UbzIxRFOQZnug7U7dI",
+      "name": "endangered-species-of-india-26-1024 (1).jpg",
+      "mimeType": "image/jpeg",
+      "size": 166031,
+      "modifiedTime": "2016-10-26T01:50:04.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "endangered (1)",
+        "endangered (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1LrNMbWHMPQppD8UbzIxRFOQZnug7U7dI/view",
+      "previewUrl": "https://drive.google.com/file/d/1LrNMbWHMPQppD8UbzIxRFOQZnug7U7dI/preview"
+    },
+    {
+      "id": "12OAZZB8HeKXm7OIYZEEWr7BrbbsA6LoR",
+      "name": "endangered-species-of-india-27-1024 (1).jpg",
+      "mimeType": "image/jpeg",
+      "size": 334179,
+      "modifiedTime": "2016-10-26T01:50:04.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "endangered (1)",
+        "endangered (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/12OAZZB8HeKXm7OIYZEEWr7BrbbsA6LoR/view",
+      "previewUrl": "https://drive.google.com/file/d/12OAZZB8HeKXm7OIYZEEWr7BrbbsA6LoR/preview"
+    },
+    {
+      "id": "1m2fUq5wQm6-nrDMcD44pm7JwI8ZQyu-F",
+      "name": "endangered-species-of-india-28-1024 (1).jpg",
+      "mimeType": "image/jpeg",
+      "size": 161283,
+      "modifiedTime": "2016-10-26T01:50:02.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "endangered (1)",
+        "endangered (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1m2fUq5wQm6-nrDMcD44pm7JwI8ZQyu-F/view",
+      "previewUrl": "https://drive.google.com/file/d/1m2fUq5wQm6-nrDMcD44pm7JwI8ZQyu-F/preview"
+    },
+    {
+      "id": "1bMsid224VBp3WPEK3DokBKUAHYXhBSY5",
+      "name": "endangered-species-of-india-29-1024 (1).jpg",
+      "mimeType": "image/jpeg",
+      "size": 197094,
+      "modifiedTime": "2016-10-26T01:50:02.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "endangered (1)",
+        "endangered (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1bMsid224VBp3WPEK3DokBKUAHYXhBSY5/view",
+      "previewUrl": "https://drive.google.com/file/d/1bMsid224VBp3WPEK3DokBKUAHYXhBSY5/preview"
+    },
+    {
+      "id": "1lgqFy0Awje3xVbnTt1wPcfs91QEORYmq",
+      "name": "endangered-species-of-india-3-1024 (1).jpg",
+      "mimeType": "image/jpeg",
+      "size": 129091,
+      "modifiedTime": "2016-10-26T01:50:08.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "endangered (1)",
+        "endangered (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1lgqFy0Awje3xVbnTt1wPcfs91QEORYmq/view",
+      "previewUrl": "https://drive.google.com/file/d/1lgqFy0Awje3xVbnTt1wPcfs91QEORYmq/preview"
+    },
+    {
+      "id": "1IJZ6_13D913jJFP5yLN59PegN92fK09G",
+      "name": "endangered-species-of-india-30-1024 (1).jpg",
+      "mimeType": "image/jpeg",
+      "size": 122454,
+      "modifiedTime": "2016-10-26T01:50:02.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "endangered (1)",
+        "endangered (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1IJZ6_13D913jJFP5yLN59PegN92fK09G/view",
+      "previewUrl": "https://drive.google.com/file/d/1IJZ6_13D913jJFP5yLN59PegN92fK09G/preview"
+    },
+    {
+      "id": "1uPqolbohHXGNua1WV7intI9O02DtBs9o",
+      "name": "endangered-species-of-india-4-1024 (1).jpg",
+      "mimeType": "image/jpeg",
+      "size": 96483,
+      "modifiedTime": "2016-10-26T01:50:08.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "endangered (1)",
+        "endangered (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1uPqolbohHXGNua1WV7intI9O02DtBs9o/view",
+      "previewUrl": "https://drive.google.com/file/d/1uPqolbohHXGNua1WV7intI9O02DtBs9o/preview"
+    },
+    {
+      "id": "11nveW6-WhWPtCUp2fY5Ilg4VMeyPHOBN",
+      "name": "endangered-species-of-india-5-1024 (1).jpg",
+      "mimeType": "image/jpeg",
+      "size": 205787,
+      "modifiedTime": "2016-10-26T01:50:08.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "endangered (1)",
+        "endangered (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/11nveW6-WhWPtCUp2fY5Ilg4VMeyPHOBN/view",
+      "previewUrl": "https://drive.google.com/file/d/11nveW6-WhWPtCUp2fY5Ilg4VMeyPHOBN/preview"
+    },
+    {
+      "id": "1eWhn128UBA3wkNgbi866iBiwxTFZBf80",
+      "name": "endangered-species-of-india-6-1024 (1).jpg",
+      "mimeType": "image/jpeg",
+      "size": 199637,
+      "modifiedTime": "2016-10-26T01:50:08.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "endangered (1)",
+        "endangered (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1eWhn128UBA3wkNgbi866iBiwxTFZBf80/view",
+      "previewUrl": "https://drive.google.com/file/d/1eWhn128UBA3wkNgbi866iBiwxTFZBf80/preview"
+    },
+    {
+      "id": "1pB96R82cE1EpZJHgj6Y8r8zj6EWo_mWc",
+      "name": "endangered-species-of-india-7-1024 (1).jpg",
+      "mimeType": "image/jpeg",
+      "size": 235988,
+      "modifiedTime": "2016-10-26T01:50:08.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "endangered (1)",
+        "endangered (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1pB96R82cE1EpZJHgj6Y8r8zj6EWo_mWc/view",
+      "previewUrl": "https://drive.google.com/file/d/1pB96R82cE1EpZJHgj6Y8r8zj6EWo_mWc/preview"
+    },
+    {
+      "id": "1CUUxC7NBGhzQi01FY8dHtiHi6gAL1wcg",
+      "name": "endangered-species-of-india-8-1024 (1).jpg",
+      "mimeType": "image/jpeg",
+      "size": 221486,
+      "modifiedTime": "2016-10-26T01:50:08.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "endangered (1)",
+        "endangered (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1CUUxC7NBGhzQi01FY8dHtiHi6gAL1wcg/view",
+      "previewUrl": "https://drive.google.com/file/d/1CUUxC7NBGhzQi01FY8dHtiHi6gAL1wcg/preview"
+    },
+    {
+      "id": "1hk_T0Y60z7YTxvjzs_xeFomid6zB05j1",
+      "name": "endangered-species-of-india-9-1024 (1).jpg",
+      "mimeType": "image/jpeg",
+      "size": 404161,
+      "modifiedTime": "2016-10-26T01:50:08.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "endangered (1)",
+        "endangered (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1hk_T0Y60z7YTxvjzs_xeFomid6zB05j1/view",
+      "previewUrl": "https://drive.google.com/file/d/1hk_T0Y60z7YTxvjzs_xeFomid6zB05j1/preview"
+    },
+    {
+      "id": "1J0SS15_IqOmEsoFPcbkN3FcryCMUYvYl",
+      "name": "EnvironmentEarth[2] (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 156882,
+      "modifiedTime": "2016-10-26T01:50:10.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "endangered (1)",
+        "endangered (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1J0SS15_IqOmEsoFPcbkN3FcryCMUYvYl/view",
+      "previewUrl": "https://drive.google.com/file/d/1J0SS15_IqOmEsoFPcbkN3FcryCMUYvYl/preview"
+    },
+    {
+      "id": "1Fu-xJc-IVjDgcMbwe080zprDCnCjzBd2",
+      "name": "1 Mendelian Inheritance (1).ppt",
+      "mimeType": "application/vnd.ms-powerpoint",
+      "size": 4061696,
+      "modifiedTime": "2016-10-26T01:49:48.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Ifsc3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1Fu-xJc-IVjDgcMbwe080zprDCnCjzBd2/view",
+      "previewUrl": "https://drive.google.com/file/d/1Fu-xJc-IVjDgcMbwe080zprDCnCjzBd2/preview"
+    },
+    {
+      "id": "14A_EkAAx8kGI6gsBybR_WgIFb9h0Hiqw",
+      "name": "1(a)deviation from mendel's laws (1).pptx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 3963467,
+      "modifiedTime": "2016-10-26T01:49:48.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Ifsc3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/14A_EkAAx8kGI6gsBybR_WgIFb9h0Hiqw/view",
+      "previewUrl": "https://drive.google.com/file/d/14A_EkAAx8kGI6gsBybR_WgIFb9h0Hiqw/preview"
+    },
+    {
+      "id": "11pGJPHhKVRW5a7555sA-X7MQeZ3kl3S1",
+      "name": "10a Natural Selection (1).pptx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 1670431,
+      "modifiedTime": "2016-10-26T01:49:48.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Ifsc3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/11pGJPHhKVRW5a7555sA-X7MQeZ3kl3S1/view",
+      "previewUrl": "https://drive.google.com/file/d/11pGJPHhKVRW5a7555sA-X7MQeZ3kl3S1/preview"
+    },
+    {
+      "id": "1NQ7FDxQY8Q-3S-0CIrQ-USEFG7uuGqyF",
+      "name": "10b Mutations (1).pptx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 119745,
+      "modifiedTime": "2016-10-26T01:49:48.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Ifsc3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1NQ7FDxQY8Q-3S-0CIrQ-USEFG7uuGqyF/view",
+      "previewUrl": "https://drive.google.com/file/d/1NQ7FDxQY8Q-3S-0CIrQ-USEFG7uuGqyF/preview"
+    },
+    {
+      "id": "1dqu--wOS4FUQtUA_3YYZoeLhxxsZDfif",
+      "name": "2 Genetic Polymorphism (1).ppt",
+      "mimeType": "application/vnd.ms-powerpoint",
+      "size": 3039744,
+      "modifiedTime": "2016-10-26T01:49:48.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Ifsc3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1dqu--wOS4FUQtUA_3YYZoeLhxxsZDfif/view",
+      "previewUrl": "https://drive.google.com/file/d/1dqu--wOS4FUQtUA_3YYZoeLhxxsZDfif/preview"
+    },
+    {
+      "id": "1v0EYNopPIfRU7-l0J0b4lgbU17CaSrm1",
+      "name": "4 Haemoglobin (1).pptx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 1828151,
+      "modifiedTime": "2016-10-26T01:49:48.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Ifsc3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1v0EYNopPIfRU7-l0J0b4lgbU17CaSrm1/view",
+      "previewUrl": "https://drive.google.com/file/d/1v0EYNopPIfRU7-l0J0b4lgbU17CaSrm1/preview"
+    },
+    {
+      "id": "11XHAYh51eciAxRUPRGy6ZQprhYdzcXR1",
+      "name": "5 Haptoglobin (1).pptx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 478972,
+      "modifiedTime": "2016-10-26T01:49:48.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Ifsc3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/11XHAYh51eciAxRUPRGy6ZQprhYdzcXR1/view",
+      "previewUrl": "https://drive.google.com/file/d/11XHAYh51eciAxRUPRGy6ZQprhYdzcXR1/preview"
+    },
+    {
+      "id": "1GSzqlmS49RNg3c0g9NqUkabpQHK8vvnA",
+      "name": "5a Plasma proteins (1).pptx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 282742,
+      "modifiedTime": "2016-10-26T01:49:48.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Ifsc3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1GSzqlmS49RNg3c0g9NqUkabpQHK8vvnA/view",
+      "previewUrl": "https://drive.google.com/file/d/1GSzqlmS49RNg3c0g9NqUkabpQHK8vvnA/preview"
+    },
+    {
+      "id": "16iJc84riq5WZFPcm3aRYAPgDCFfETgQX",
+      "name": "6 Inborn errors of metabolism (1).pptx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 555374,
+      "modifiedTime": "2016-10-26T01:49:50.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Ifsc3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/16iJc84riq5WZFPcm3aRYAPgDCFfETgQX/view",
+      "previewUrl": "https://drive.google.com/file/d/16iJc84riq5WZFPcm3aRYAPgDCFfETgQX/preview"
+    },
+    {
+      "id": "15vF3jtMQH5MlkCOlFW0vlQJiqt_Xc7BG",
+      "name": "6a PTC (1).pptx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 465770,
+      "modifiedTime": "2016-10-26T01:49:50.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Ifsc3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/15vF3jtMQH5MlkCOlFW0vlQJiqt_Xc7BG/view",
+      "previewUrl": "https://drive.google.com/file/d/15vF3jtMQH5MlkCOlFW0vlQJiqt_Xc7BG/preview"
+    },
+    {
+      "id": "1beE453Hs00zm6rQxAGexAMurqsTzQ8-i",
+      "name": "7 Hardy-Weinberg Equilibrium (1).pptx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 724277,
+      "modifiedTime": "2016-10-26T01:49:50.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Ifsc3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1beE453Hs00zm6rQxAGexAMurqsTzQ8-i/view",
+      "previewUrl": "https://drive.google.com/file/d/1beE453Hs00zm6rQxAGexAMurqsTzQ8-i/preview"
+    },
+    {
+      "id": "1Hn22lNWaADbeS2EOjHhTnpsTs27o5KiK",
+      "name": "8 Genetic Drift (1).pptx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 1385657,
+      "modifiedTime": "2016-10-26T01:49:50.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Ifsc3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1Hn22lNWaADbeS2EOjHhTnpsTs27o5KiK/view",
+      "previewUrl": "https://drive.google.com/file/d/1Hn22lNWaADbeS2EOjHhTnpsTs27o5KiK/preview"
+    },
+    {
+      "id": "1lq3CrpLnNLIPPbF6WHuMdN4BRl9ofYjf",
+      "name": "9 Molecular Evolution (1).ppt",
+      "mimeType": "application/vnd.ms-powerpoint",
+      "size": 382464,
+      "modifiedTime": "2016-10-26T01:49:50.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Ifsc3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1lq3CrpLnNLIPPbF6WHuMdN4BRl9ofYjf/view",
+      "previewUrl": "https://drive.google.com/file/d/1lq3CrpLnNLIPPbF6WHuMdN4BRl9ofYjf/preview"
+    },
+    {
+      "id": "12oLP3gQwWWyYdJCCILvQiHLlNODPBkOW",
+      "name": "Cytogenetics Note (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 104343,
+      "modifiedTime": "2016-10-26T01:49:50.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Ifsc3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/12oLP3gQwWWyYdJCCILvQiHLlNODPBkOW/view",
+      "previewUrl": "https://drive.google.com/file/d/12oLP3gQwWWyYdJCCILvQiHLlNODPBkOW/preview"
+    },
+    {
+      "id": "1HssV417wrW6CAx55JsXHRGuqZqyk8nDn",
+      "name": "DNA Repair (1).ppt",
+      "mimeType": "application/vnd.ms-powerpoint",
+      "size": 3264512,
+      "modifiedTime": "2016-10-26T01:49:50.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Ifsc3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1HssV417wrW6CAx55JsXHRGuqZqyk8nDn/view",
+      "previewUrl": "https://drive.google.com/file/d/1HssV417wrW6CAx55JsXHRGuqZqyk8nDn/preview"
+    },
+    {
+      "id": "1wMkP0UPI6GPTmuzsQS2a7OytYfuYrmGq",
+      "name": "genetic 1 (1).docx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 1280730,
+      "modifiedTime": "2016-10-26T01:49:52.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Ifsc3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1wMkP0UPI6GPTmuzsQS2a7OytYfuYrmGq/view",
+      "previewUrl": "https://drive.google.com/file/d/1wMkP0UPI6GPTmuzsQS2a7OytYfuYrmGq/preview"
+    },
+    {
+      "id": "1fIe_BDzwU1UX8psYoAxLQKvN0u1YxlI8",
+      "name": "human genetics(2) (1).zip",
+      "mimeType": "application/x-zip-compressed",
+      "size": 16891336,
+      "modifiedTime": "2016-10-26T01:49:52.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Ifsc3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1fIe_BDzwU1UX8psYoAxLQKvN0u1YxlI8/view",
+      "previewUrl": "https://drive.google.com/file/d/1fIe_BDzwU1UX8psYoAxLQKvN0u1YxlI8/preview"
+    },
+    {
+      "id": "1z7_-NR37qHyrILJ9uYYjUyst6sCim7gR",
+      "name": "ifsc DNA replication (1).pptx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 637298,
+      "modifiedTime": "2016-10-26T01:49:52.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Ifsc3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1z7_-NR37qHyrILJ9uYYjUyst6sCim7gR/view",
+      "previewUrl": "https://drive.google.com/file/d/1z7_-NR37qHyrILJ9uYYjUyst6sCim7gR/preview"
+    },
+    {
+      "id": "1GUQ4mw-qph9Q5tNwHq2rJ7wGf8_IWpF1",
+      "name": "IFSCgenomic imprinting (1).pptx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 303283,
+      "modifiedTime": "2016-10-26T01:49:52.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Ifsc3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1GUQ4mw-qph9Q5tNwHq2rJ7wGf8_IWpF1/view",
+      "previewUrl": "https://drive.google.com/file/d/1GUQ4mw-qph9Q5tNwHq2rJ7wGf8_IWpF1/preview"
+    },
+    {
+      "id": "1Pq7QMMIgsTIGzEtrGWzLO_ArFDc7WnhM",
+      "name": "methylation (1).pptx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 250682,
+      "modifiedTime": "2016-10-26T01:49:52.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Ifsc3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1Pq7QMMIgsTIGzEtrGWzLO_ArFDc7WnhM/view",
+      "previewUrl": "https://drive.google.com/file/d/1Pq7QMMIgsTIGzEtrGWzLO_ArFDc7WnhM/preview"
+    },
+    {
+      "id": "1p5QtzjC_B6e2KBxAqN5rM9nZv2Up2DaP",
+      "name": "nucleic acids (3).pptx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 400755,
+      "modifiedTime": "2016-10-26T01:49:54.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Ifsc3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1p5QtzjC_B6e2KBxAqN5rM9nZv2Up2DaP/view",
+      "previewUrl": "https://drive.google.com/file/d/1p5QtzjC_B6e2KBxAqN5rM9nZv2Up2DaP/preview"
+    },
+    {
+      "id": "1krGFW3l-064OTUeV3JjkhLtX-eifcjVL",
+      "name": "Site directed mutagenesis (1).pptx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 2446051,
+      "modifiedTime": "2016-10-26T01:49:54.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Ifsc3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1krGFW3l-064OTUeV3JjkhLtX-eifcjVL/view",
+      "previewUrl": "https://drive.google.com/file/d/1krGFW3l-064OTUeV3JjkhLtX-eifcjVL/preview"
+    },
+    {
+      "id": "1t_OklNUhxsNegyEx1mj1nMfn46y0-55H",
+      "name": "terimouj (1).xps",
+      "mimeType": "application/vnd.ms-xpsdocument",
+      "size": 91722,
+      "modifiedTime": "2016-10-26T01:49:54.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Ifsc3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1t_OklNUhxsNegyEx1mj1nMfn46y0-55H/view",
+      "previewUrl": "https://drive.google.com/file/d/1t_OklNUhxsNegyEx1mj1nMfn46y0-55H/preview"
+    },
+    {
+      "id": "1MVIzg8kJ48OQgl40Omv81zd1KbTQIaof",
+      "name": "Thumbs (1).db",
+      "mimeType": "application/octet-stream",
+      "size": 31744,
+      "modifiedTime": "2004-12-31T21:54:46.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Ifsc3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1MVIzg8kJ48OQgl40Omv81zd1KbTQIaof/view",
+      "previewUrl": "https://drive.google.com/file/d/1MVIzg8kJ48OQgl40Omv81zd1KbTQIaof/preview"
+    },
+    {
+      "id": "1D7h0fhynlF8BZ2_zdltkFBLrpJBn_D7H",
+      "name": "transcription (1).pptx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 1078476,
+      "modifiedTime": "2016-10-26T01:49:54.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Ifsc3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1D7h0fhynlF8BZ2_zdltkFBLrpJBn_D7H/view",
+      "previewUrl": "https://drive.google.com/file/d/1D7h0fhynlF8BZ2_zdltkFBLrpJBn_D7H/preview"
+    },
+    {
+      "id": "1aE5r7J4ahUwY83W4_cCAjwLm_0GQQDRv",
+      "name": "Transcription in Eukaryotes (1).pptx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 1889102,
+      "modifiedTime": "2016-10-26T01:49:54.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Ifsc3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1aE5r7J4ahUwY83W4_cCAjwLm_0GQQDRv/view",
+      "previewUrl": "https://drive.google.com/file/d/1aE5r7J4ahUwY83W4_cCAjwLm_0GQQDRv/preview"
+    },
+    {
+      "id": "1ZK8lXCd05e2D-7vvSmqY0VBxls0J1gy2",
+      "name": "translation (1).pptx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 1391029,
+      "modifiedTime": "2016-10-26T01:49:54.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Ifsc3 (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1ZK8lXCd05e2D-7vvSmqY0VBxls0J1gy2/view",
+      "previewUrl": "https://drive.google.com/file/d/1ZK8lXCd05e2D-7vvSmqY0VBxls0J1gy2/preview"
+    },
+    {
+      "id": "1KJSG8wz14HFVPEzAkN38uJBKFyIJHIXg",
+      "name": "Albinism (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 1330493,
+      "modifiedTime": "2016-10-26T01:50:24.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Inborn errors (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1KJSG8wz14HFVPEzAkN38uJBKFyIJHIXg/view",
+      "previewUrl": "https://drive.google.com/file/d/1KJSG8wz14HFVPEzAkN38uJBKFyIJHIXg/preview"
+    },
+    {
+      "id": "15HJIuryQl9PDqLbycic7ZYuk95gNnE7H",
+      "name": "Alkaptonuria - Wikipedia, the free encyclopedia (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 482578,
+      "modifiedTime": "2016-10-26T01:50:24.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Inborn errors (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/15HJIuryQl9PDqLbycic7ZYuk95gNnE7H/view",
+      "previewUrl": "https://drive.google.com/file/d/15HJIuryQl9PDqLbycic7ZYuk95gNnE7H/preview"
+    },
+    {
+      "id": "1MQLLMA6Jer3TeNHoX-QsgazHiifk2r-a",
+      "name": "Phenylketonuria (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 394763,
+      "modifiedTime": "2016-10-26T01:50:24.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Inborn errors (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1MQLLMA6Jer3TeNHoX-QsgazHiifk2r-a/view",
+      "previewUrl": "https://drive.google.com/file/d/1MQLLMA6Jer3TeNHoX-QsgazHiifk2r-a/preview"
+    },
+    {
+      "id": "1xdns8p5u7563JPgMRsVYpRUfIFjcL1Cf",
+      "name": "Phenylthiocarbamide (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 121892,
+      "modifiedTime": "2016-10-26T01:50:24.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Inborn errors (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1xdns8p5u7563JPgMRsVYpRUfIFjcL1Cf/view",
+      "previewUrl": "https://drive.google.com/file/d/1xdns8p5u7563JPgMRsVYpRUfIFjcL1Cf/preview"
+    },
+    {
+      "id": "1eEHwKbFgC6IZ2w0IebjnWYOLpqYDotsf",
+      "name": "Sweetness (1).odt",
+      "mimeType": "application/vnd.oasis.opendocument.text",
+      "size": 71023,
+      "modifiedTime": "2016-10-26T01:50:24.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Inborn errors (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1eEHwKbFgC6IZ2w0IebjnWYOLpqYDotsf/view",
+      "previewUrl": "https://drive.google.com/file/d/1eEHwKbFgC6IZ2w0IebjnWYOLpqYDotsf/preview"
+    },
+    {
+      "id": "18IUjIgArfJXAWqVlwQvCeqQjpWWAkub8",
+      "name": "Sweetness (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 183231,
+      "modifiedTime": "2016-10-26T01:50:24.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Inborn errors (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/18IUjIgArfJXAWqVlwQvCeqQjpWWAkub8/view",
+      "previewUrl": "https://drive.google.com/file/d/18IUjIgArfJXAWqVlwQvCeqQjpWWAkub8/preview"
+    },
+    {
+      "id": "1Aj5N2sbfpo5s-b94dx6cjboVdiG5zpdn",
+      "name": "taste (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 1213436,
+      "modifiedTime": "2016-10-26T01:50:24.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Inborn errors (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1Aj5N2sbfpo5s-b94dx6cjboVdiG5zpdn/view",
+      "previewUrl": "https://drive.google.com/file/d/1Aj5N2sbfpo5s-b94dx6cjboVdiG5zpdn/preview"
+    },
+    {
+      "id": "19pDUpMsAkUdGwA2QMRah0BVEjAHe17mH",
+      "name": "Mandel (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 1066971,
+      "modifiedTime": "2016-10-26T01:50:26.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Mendelian Inheritance (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/19pDUpMsAkUdGwA2QMRah0BVEjAHe17mH/view",
+      "previewUrl": "https://drive.google.com/file/d/19pDUpMsAkUdGwA2QMRah0BVEjAHe17mH/preview"
+    },
+    {
+      "id": "1XEFIp8cOUM-t8hSnRAzR_OZPrevFRiZv",
+      "name": "Mendelian_inheritance (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 72631,
+      "modifiedTime": "2016-10-26T01:50:26.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Mendelian Inheritance (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1XEFIp8cOUM-t8hSnRAzR_OZPrevFRiZv/view",
+      "previewUrl": "https://drive.google.com/file/d/1XEFIp8cOUM-t8hSnRAzR_OZPrevFRiZv/preview"
+    },
+    {
+      "id": "1qvvYZ_klgOFHskIsYoG5z97SrvrzA8lx",
+      "name": "Meiosis- Crossing Over and Variability [3D Animation] (1).mp4",
+      "mimeType": "video/mp4",
+      "size": 17200064,
+      "modifiedTime": "2016-10-26T01:49:58.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Meosis (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1qvvYZ_klgOFHskIsYoG5z97SrvrzA8lx/view",
+      "previewUrl": "https://drive.google.com/file/d/1qvvYZ_klgOFHskIsYoG5z97SrvrzA8lx/preview"
+    },
+    {
+      "id": "105GialZXcgIqHHrySdUKQHMZzX8cSznq",
+      "name": "meiosis-genetic-recombination-and-sexual-reproduction-210-2 (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 154637,
+      "modifiedTime": "2016-10-26T01:49:56.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "Meosis (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/105GialZXcgIqHHrySdUKQHMZzX8cSznq/view",
+      "previewUrl": "https://drive.google.com/file/d/105GialZXcgIqHHrySdUKQHMZzX8cSznq/preview"
+    },
+    {
+      "id": "1sHviXDFlQlya3fKDhNngD5h2NyMfx7T6",
+      "name": "Aba.swf (1).swf",
+      "mimeType": "application/x-shockwave-flash",
+      "size": 49620,
+      "modifiedTime": "2016-10-26T01:50:18.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "practicals (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1sHviXDFlQlya3fKDhNngD5h2NyMfx7T6/view",
+      "previewUrl": "https://drive.google.com/file/d/1sHviXDFlQlya3fKDhNngD5h2NyMfx7T6/preview"
+    },
+    {
+      "id": "1KyvQetndXwRrxd3GMh07Vt1VBd3VjjES",
+      "name": "barr-body-staining-6-638 (1).jpg",
+      "mimeType": "image/jpeg",
+      "size": 61825,
+      "modifiedTime": "2016-10-26T01:50:18.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "practicals (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1KyvQetndXwRrxd3GMh07Vt1VBd3VjjES/view",
+      "previewUrl": "https://drive.google.com/file/d/1KyvQetndXwRrxd3GMh07Vt1VBd3VjjES/preview"
+    },
+    {
+      "id": "14TrN4ko0jqRRjZqq4qrF2wsh9_E3PSPY",
+      "name": "BestGiemsa (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 303812,
+      "modifiedTime": "2022-08-21T22:59:22.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "practicals (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/14TrN4ko0jqRRjZqq4qrF2wsh9_E3PSPY/view",
+      "previewUrl": "https://drive.google.com/file/d/14TrN4ko0jqRRjZqq4qrF2wsh9_E3PSPY/preview"
+    },
+    {
+      "id": "15oGVsd9HZ4A9KiPMPDJOAi84VpIGTt0A",
+      "name": "DEMONSTRATION OF THE SICKLE CELL PHENOMENON (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 87388,
+      "modifiedTime": "2016-10-26T01:50:20.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "practicals (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/15oGVsd9HZ4A9KiPMPDJOAi84VpIGTt0A/view",
+      "previewUrl": "https://drive.google.com/file/d/15oGVsd9HZ4A9KiPMPDJOAi84VpIGTt0A/preview"
+    },
+    {
+      "id": "1KZGZv6DHiuOQlHPfUIDtj4a-V0iSOJlr",
+      "name": "easy.heamolysate .prep (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 96301,
+      "modifiedTime": "2016-10-26T01:50:18.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "practicals (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1KZGZv6DHiuOQlHPfUIDtj4a-V0iSOJlr/view",
+      "previewUrl": "https://drive.google.com/file/d/1KZGZv6DHiuOQlHPfUIDtj4a-V0iSOJlr/preview"
+    },
+    {
+      "id": "1vqfqazKMRI0-ze4o2gBVEx8OlrKHZ62s",
+      "name": "edta.blood.anticoagulant (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 41669,
+      "modifiedTime": "2016-10-26T01:50:16.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "practicals (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1vqfqazKMRI0-ze4o2gBVEx8OlrKHZ62s/view",
+      "previewUrl": "https://drive.google.com/file/d/1vqfqazKMRI0-ze4o2gBVEx8OlrKHZ62s/preview"
+    },
+    {
+      "id": "1bRyci0CkRcw1-468bh4rFXLCe7elHJfR",
+      "name": "FILTER PAPER ELECTROPHORESIS OF HUMAN HEMOGLOBIN (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 956286,
+      "modifiedTime": "2016-10-26T01:50:20.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "practicals (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1bRyci0CkRcw1-468bh4rFXLCe7elHJfR/view",
+      "previewUrl": "https://drive.google.com/file/d/1bRyci0CkRcw1-468bh4rFXLCe7elHJfR/preview"
+    },
+    {
+      "id": "1bUrWVt_eQz9Jou3jY0Y_aSGkzsX77IeM",
+      "name": "freeze.thaw.heamolysate (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 535961,
+      "modifiedTime": "2016-10-26T01:50:18.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "practicals (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1bUrWVt_eQz9Jou3jY0Y_aSGkzsX77IeM/view",
+      "previewUrl": "https://drive.google.com/file/d/1bUrWVt_eQz9Jou3jY0Y_aSGkzsX77IeM/preview"
+    },
+    {
+      "id": "1_6h5pdxfN2ljjllrIxnV_jIvD46bNCQZ",
+      "name": "g6pd (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 480587,
+      "modifiedTime": "2018-08-01T04:05:16.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "practicals (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1_6h5pdxfN2ljjllrIxnV_jIvD46bNCQZ/view",
+      "previewUrl": "https://drive.google.com/file/d/1_6h5pdxfN2ljjllrIxnV_jIvD46bNCQZ/preview"
+    },
+    {
+      "id": "1wL-9Up94agBVc8yI6Ew_wcCPkHB5n_UI",
+      "name": "G6PDg-6-pd_quantitative_kinetic (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 195511,
+      "modifiedTime": "2016-10-26T01:50:22.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "practicals (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1wL-9Up94agBVc8yI6Ew_wcCPkHB5n_UI/view",
+      "previewUrl": "https://drive.google.com/file/d/1wL-9Up94agBVc8yI6Ew_wcCPkHB5n_UI/preview"
+    },
+    {
+      "id": "1b6Q8fsGaHOaiRTyBCGgm1kWpshpvV9gu",
+      "name": "giemsa (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 130595,
+      "modifiedTime": "2022-08-21T22:54:24.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "practicals (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1b6Q8fsGaHOaiRTyBCGgm1kWpshpvV9gu/view",
+      "previewUrl": "https://drive.google.com/file/d/1b6Q8fsGaHOaiRTyBCGgm1kWpshpvV9gu/preview"
+    },
+    {
+      "id": "1NPLOS2SuvM-mVSJ97-qwz0GdCrxI0yvj",
+      "name": "giemsa.foelgen stain (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 210290,
+      "modifiedTime": "2016-10-26T01:50:20.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "practicals (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1NPLOS2SuvM-mVSJ97-qwz0GdCrxI0yvj/view",
+      "previewUrl": "https://drive.google.com/file/d/1NPLOS2SuvM-mVSJ97-qwz0GdCrxI0yvj/preview"
+    },
+    {
+      "id": "1f2mGiQsVnPkv4Fr-0GN4CA3XJyhDLbZv",
+      "name": "Glucose-6-Phosphate Dehydrogenase Deficiency (G6PD Deficiency) (1).mp4",
+      "mimeType": "video/mp4",
+      "size": 18458251,
+      "modifiedTime": "2016-10-26T01:50:22.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "practicals (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1f2mGiQsVnPkv4Fr-0GN4CA3XJyhDLbZv/view",
+      "previewUrl": "https://drive.google.com/file/d/1f2mGiQsVnPkv4Fr-0GN4CA3XJyhDLbZv/preview"
+    },
+    {
+      "id": "1bxaY10JqE2zDHhAoM2YEhAQ6h7WLKIl-",
+      "name": "Hematrace Test (1).mp4",
+      "mimeType": "video/mp4",
+      "size": 4287601,
+      "modifiedTime": "2016-10-26T01:50:22.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "practicals (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1bxaY10JqE2zDHhAoM2YEhAQ6h7WLKIl-/view",
+      "previewUrl": "https://drive.google.com/file/d/1bxaY10JqE2zDHhAoM2YEhAQ6h7WLKIl-/preview"
+    },
+    {
+      "id": "1lAXXELK8A45RsgGatZeeosIy2xMXtZ9c",
+      "name": "Hemoglobin Electrophoresis (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 876407,
+      "modifiedTime": "2016-10-26T01:50:20.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "practicals (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1lAXXELK8A45RsgGatZeeosIy2xMXtZ9c/view",
+      "previewUrl": "https://drive.google.com/file/d/1lAXXELK8A45RsgGatZeeosIy2xMXtZ9c/preview"
+    },
+    {
+      "id": "1XQUoBPE55Hu5lT0WZwEW1GfY28R_YfBt",
+      "name": "Hemoglobin-Electrophoresis (1).pptx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 310339,
+      "modifiedTime": "2016-10-26T01:50:20.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "practicals (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1XQUoBPE55Hu5lT0WZwEW1GfY28R_YfBt/view",
+      "previewUrl": "https://drive.google.com/file/d/1XQUoBPE55Hu5lT0WZwEW1GfY28R_YfBt/preview"
+    },
+    {
+      "id": "1xtS43SMUbSqXKuMO6cIhmBpKBzy2Pt0I",
+      "name": "Himedia.Alkaline Hemoglobin Electrophoresis Kit (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 355034,
+      "modifiedTime": "2016-10-26T01:50:18.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "practicals (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1xtS43SMUbSqXKuMO6cIhmBpKBzy2Pt0I/view",
+      "previewUrl": "https://drive.google.com/file/d/1xtS43SMUbSqXKuMO6cIhmBpKBzy2Pt0I/preview"
+    },
+    {
+      "id": "17w-iusVH6x9BaamEs8gD3FJbTQQiXkMi",
+      "name": "paper.electr (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 509024,
+      "modifiedTime": "2016-10-26T01:50:20.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "practicals (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/17w-iusVH6x9BaamEs8gD3FJbTQQiXkMi/view",
+      "previewUrl": "https://drive.google.com/file/d/17w-iusVH6x9BaamEs8gD3FJbTQQiXkMi/preview"
+    },
+    {
+      "id": "1yguKmDEI_WfwnfzbQPgKwMfycRhSUMuK",
+      "name": "practical_6Hb-paper.elec (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 196779,
+      "modifiedTime": "2016-10-26T01:50:18.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "practicals (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1yguKmDEI_WfwnfzbQPgKwMfycRhSUMuK/view",
+      "previewUrl": "https://drive.google.com/file/d/1yguKmDEI_WfwnfzbQPgKwMfycRhSUMuK/preview"
+    },
+    {
+      "id": "1dUJu-4Sv8hzucvpdXPDROOMhKGH42Lkf",
+      "name": "QuickGel ® Alkaline.Hemoglobin Procedure (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 419608,
+      "modifiedTime": "2016-10-26T01:50:18.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "practicals (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1dUJu-4Sv8hzucvpdXPDROOMhKGH42Lkf/view",
+      "previewUrl": "https://drive.google.com/file/d/1dUJu-4Sv8hzucvpdXPDROOMhKGH42Lkf/preview"
+    },
+    {
+      "id": "1a907mjXEYQvQRhyo3kNSjw-xAZFVsU5q",
+      "name": "SC-FISH-probe-hybridization-protocol-Cytognomix (1)",
+      "mimeType": "application/pdf",
+      "size": 352681,
+      "modifiedTime": "2018-08-01T23:41:38.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "practicals (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1a907mjXEYQvQRhyo3kNSjw-xAZFVsU5q/view",
+      "previewUrl": "https://drive.google.com/file/d/1a907mjXEYQvQRhyo3kNSjw-xAZFVsU5q/preview"
+    },
+    {
+      "id": "1mVukfK24eQg8BtJBAt5cwQvC3US0LGDl",
+      "name": "Sickle-Cell-Test (1).ppt",
+      "mimeType": "application/vnd.ms-powerpoint",
+      "size": 1392640,
+      "modifiedTime": "2016-10-26T01:50:18.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "practicals (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1mVukfK24eQg8BtJBAt5cwQvC3US0LGDl/view",
+      "previewUrl": "https://drive.google.com/file/d/1mVukfK24eQg8BtJBAt5cwQvC3US0LGDl/preview"
+    },
+    {
+      "id": "1ecvAAQC99_I_kTWwRITW7jLrJTYXB67D",
+      "name": "THE USE AND LIMITATIONS OF FILTER-PAPER (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 3562049,
+      "modifiedTime": "2016-10-26T01:50:20.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "practicals (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1ecvAAQC99_I_kTWwRITW7jLrJTYXB67D/view",
+      "previewUrl": "https://drive.google.com/file/d/1ecvAAQC99_I_kTWwRITW7jLrJTYXB67D/preview"
+    },
+    {
+      "id": "148LszUUL6doXn6ooMc6eC1vZZvWzV8X_",
+      "name": "conservation (1).genetics3",
+      "mimeType": "application/pdf",
+      "size": 2441376,
+      "modifiedTime": "2016-10-26T01:50:12.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "refernces (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/148LszUUL6doXn6ooMc6eC1vZZvWzV8X_/view",
+      "previewUrl": "https://drive.google.com/file/d/148LszUUL6doXn6ooMc6eC1vZZvWzV8X_/preview"
+    },
+    {
+      "id": "1aI3qgYFvFxLdB3YBGFDH8pBuBlDoKlpH",
+      "name": "Cytogenetics Note (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 104343,
+      "modifiedTime": "2016-10-26T01:50:14.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "refernces (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1aI3qgYFvFxLdB3YBGFDH8pBuBlDoKlpH/view",
+      "previewUrl": "https://drive.google.com/file/d/1aI3qgYFvFxLdB3YBGFDH8pBuBlDoKlpH/preview"
+    },
+    {
+      "id": "1tHZu9OVehT3FxAtYUah7C5AcFXynY_63",
+      "name": "dna-databank-database-of-india.php (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 567705,
+      "modifiedTime": "2016-10-26T01:50:14.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "refernces (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1tHZu9OVehT3FxAtYUah7C5AcFXynY_63/view",
+      "previewUrl": "https://drive.google.com/file/d/1tHZu9OVehT3FxAtYUah7C5AcFXynY_63/preview"
+    },
+    {
+      "id": "1gECwMld0Zdu1ymwgDHXtr0SEE49yMjrK",
+      "name": "Drift.mut.balance (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 199828,
+      "modifiedTime": "2016-10-26T01:50:14.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "refernces (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1gECwMld0Zdu1ymwgDHXtr0SEE49yMjrK/view",
+      "previewUrl": "https://drive.google.com/file/d/1gECwMld0Zdu1ymwgDHXtr0SEE49yMjrK/preview"
+    },
+    {
+      "id": "162AT_4pySwOjbs-sy63BnW40iu9HbDBG",
+      "name": "DriftMut (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 868073,
+      "modifiedTime": "2016-10-26T01:50:16.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "refernces (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/162AT_4pySwOjbs-sy63BnW40iu9HbDBG/view",
+      "previewUrl": "https://drive.google.com/file/d/162AT_4pySwOjbs-sy63BnW40iu9HbDBG/preview"
+    },
+    {
+      "id": "1b5AoygsJmDSbN1vuv7_CLKu_MLCB6Y8N",
+      "name": "DriftMut.mig.pp5 (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 868073,
+      "modifiedTime": "2016-10-26T01:50:14.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "refernces (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1b5AoygsJmDSbN1vuv7_CLKu_MLCB6Y8N/view",
+      "previewUrl": "https://drive.google.com/file/d/1b5AoygsJmDSbN1vuv7_CLKu_MLCB6Y8N/preview"
+    },
+    {
+      "id": "1OowAcpY7eQVg4ZQBEj8NRllrnCj8ckPs",
+      "name": "Heamoglobin.test.pero (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 560313,
+      "modifiedTime": "2016-10-26T01:50:10.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "refernces (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1OowAcpY7eQVg4ZQBEj8NRllrnCj8ckPs/view",
+      "previewUrl": "https://drive.google.com/file/d/1OowAcpY7eQVg4ZQBEj8NRllrnCj8ckPs/preview"
+    },
+    {
+      "id": "15p8dM60sUhcU3mfPYetNNFeDfioXJ2XR",
+      "name": "heamolysate.preparation.from.blood (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 535961,
+      "modifiedTime": "2016-10-26T01:50:12.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "refernces (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/15p8dM60sUhcU3mfPYetNNFeDfioXJ2XR/view",
+      "previewUrl": "https://drive.google.com/file/d/15p8dM60sUhcU3mfPYetNNFeDfioXJ2XR/preview"
+    },
+    {
+      "id": "1BROMYjogVRUTC-u-1JNNMJgbfmR9RXXi",
+      "name": "High.FILTER PAPER ELECTROPHORESIS OF HUMAN HEMOGLOBIN (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 972603,
+      "modifiedTime": "2016-10-26T01:50:10.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "refernces (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1BROMYjogVRUTC-u-1JNNMJgbfmR9RXXi/view",
+      "previewUrl": "https://drive.google.com/file/d/1BROMYjogVRUTC-u-1JNNMJgbfmR9RXXi/preview"
+    },
+    {
+      "id": "10TVTfenCilBoX6w3ajCkml4lZIA5JuJv",
+      "name": "indian-draft-dna-profiling-act (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 111921,
+      "modifiedTime": "2016-10-26T01:50:16.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "refernces (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/10TVTfenCilBoX6w3ajCkml4lZIA5JuJv/view",
+      "previewUrl": "https://drive.google.com/file/d/10TVTfenCilBoX6w3ajCkml4lZIA5JuJv/preview"
+    },
+    {
+      "id": "1cIe8k6sgm9VHwHPhF_VQ6zeU3gWkHgLZ",
+      "name": "Lecture Notes_ BIOL B242 Conservation Genetics  (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 109309,
+      "modifiedTime": "2016-10-26T01:50:14.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "refernces (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1cIe8k6sgm9VHwHPhF_VQ6zeU3gWkHgLZ/view",
+      "previewUrl": "https://drive.google.com/file/d/1cIe8k6sgm9VHwHPhF_VQ6zeU3gWkHgLZ/preview"
+    },
+    {
+      "id": "1D0lbwefu-fbXn6tBDV3irSBvzYuvm4sU",
+      "name": "Minisatellite (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 70334,
+      "modifiedTime": "2016-10-26T01:50:16.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "refernces (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1D0lbwefu-fbXn6tBDV3irSBvzYuvm4sU/view",
+      "previewUrl": "https://drive.google.com/file/d/1D0lbwefu-fbXn6tBDV3irSBvzYuvm4sU/preview"
+    },
+    {
+      "id": "1QjpNiLLGwC2VoyOfaoCEnOtwc2k5_8kt",
+      "name": "Nfstc.heamoglobin (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 128845,
+      "modifiedTime": "2016-10-26T01:50:10.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "refernces (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1QjpNiLLGwC2VoyOfaoCEnOtwc2k5_8kt/view",
+      "previewUrl": "https://drive.google.com/file/d/1QjpNiLLGwC2VoyOfaoCEnOtwc2k5_8kt/preview"
+    },
+    {
+      "id": "1PbSZZtV2AdxgTzDYjzQdC433OO8po30Y",
+      "name": "NOS1 - An Impulsivity Gene_ - Neuroskeptic _ DiscoverMagazine.com (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 159335,
+      "modifiedTime": "2016-10-26T01:50:10.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "refernces (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1PbSZZtV2AdxgTzDYjzQdC433OO8po30Y/view",
+      "previewUrl": "https://drive.google.com/file/d/1PbSZZtV2AdxgTzDYjzQdC433OO8po30Y/preview"
+    },
+    {
+      "id": "13swVqkgkEHgKuSZjU6s_WwhBadsjkX0y",
+      "name": "Paper Electrophoresis Explanation (1).mp4",
+      "mimeType": "video/mp4",
+      "size": 37831390,
+      "modifiedTime": "2016-10-26T01:50:12.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "refernces (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/13swVqkgkEHgKuSZjU6s_WwhBadsjkX0y/view",
+      "previewUrl": "https://drive.google.com/file/d/13swVqkgkEHgKuSZjU6s_WwhBadsjkX0y/preview"
+    },
+    {
+      "id": "1CZsQxXcvpQXt7Snmm7bii6qMTEz2je0t",
+      "name": "paper.electroBOOK (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 33252,
+      "modifiedTime": "2016-10-26T01:50:10.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "refernces (1)"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1CZsQxXcvpQXt7Snmm7bii6qMTEz2je0t/view",
+      "previewUrl": "https://drive.google.com/file/d/1CZsQxXcvpQXt7Snmm7bii6qMTEz2je0t/preview"
+    },
+    {
+      "id": "1bNu6Y0jBm_i9GtZubVnFQBrjMD3NZJuE",
+      "name": "10.1038_7734-f5b_mid_1 (1).jpg",
+      "mimeType": "image/jpeg",
+      "size": 7578,
+      "modifiedTime": "2016-10-26T01:49:58.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "X (1).chromosme"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1bNu6Y0jBm_i9GtZubVnFQBrjMD3NZJuE/view",
+      "previewUrl": "https://drive.google.com/file/d/1bNu6Y0jBm_i9GtZubVnFQBrjMD3NZJuE/preview"
+    },
+    {
+      "id": "1NELq07KRCaN1xNWw7c-RWI9iySGDQnLM",
+      "name": "10.1038_nrg1604-f2_large_2 (1).jpg",
+      "mimeType": "image/jpeg",
+      "size": 74506,
+      "modifiedTime": "2016-10-26T01:50:00.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "X (1).chromosme"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1NELq07KRCaN1xNWw7c-RWI9iySGDQnLM/view",
+      "previewUrl": "https://drive.google.com/file/d/1NELq07KRCaN1xNWw7c-RWI9iySGDQnLM/preview"
+    },
+    {
+      "id": "19Ap0EXD0En9vL_PsGfKF1uZLDzIQ6GFh",
+      "name": "Adler_12_400_FULL (1).jpg",
+      "mimeType": "image/jpeg",
+      "size": 25408,
+      "modifiedTime": "2016-10-26T01:49:58.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "X (1).chromosme"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/19Ap0EXD0En9vL_PsGfKF1uZLDzIQ6GFh/view",
+      "previewUrl": "https://drive.google.com/file/d/19Ap0EXD0En9vL_PsGfKF1uZLDzIQ6GFh/preview"
+    },
+    {
+      "id": "10PTuy0Be7z1scL77KSWntkyH55yj24Pt",
+      "name": "chromosome-abnormalities-and-cancer-cytogenetics-879 (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 101347,
+      "modifiedTime": "2016-10-26T01:50:00.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "X (1).chromosme"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/10PTuy0Be7z1scL77KSWntkyH55yj24Pt/view",
+      "previewUrl": "https://drive.google.com/file/d/10PTuy0Be7z1scL77KSWntkyH55yj24Pt/preview"
+    },
+    {
+      "id": "1B1SVvCVY75BfS-yh71GF0Sx0gLoAvlT9",
+      "name": "chromosome-mapping-idiograms-302 (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 179823,
+      "modifiedTime": "2016-10-26T01:50:00.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "X (1).chromosme"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1B1SVvCVY75BfS-yh71GF0Sx0gLoAvlT9/view",
+      "previewUrl": "https://drive.google.com/file/d/1B1SVvCVY75BfS-yh71GF0Sx0gLoAvlT9/preview"
+    },
+    {
+      "id": "1sa3t-u28-MTw4RBYpjD7i0D3ghhFOsEA",
+      "name": "Cytogenetic Methods in Diagnosing Genetic DisordersCitation (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 169552,
+      "modifiedTime": "2016-10-26T01:50:00.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "X (1).chromosme"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1sa3t-u28-MTw4RBYpjD7i0D3ghhFOsEA/view",
+      "previewUrl": "https://drive.google.com/file/d/1sa3t-u28-MTw4RBYpjD7i0D3ghhFOsEA/preview"
+    },
+    {
+      "id": "1zU5Fg468xxaQYYiDrc7ixxzN1ZvIRIGJ",
+      "name": "Forensics, DNA Fingerprinting, and CODIS (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 310394,
+      "modifiedTime": "2016-10-26T01:49:58.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "X (1).chromosme"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1zU5Fg468xxaQYYiDrc7ixxzN1ZvIRIGJ/view",
+      "previewUrl": "https://drive.google.com/file/d/1zU5Fg468xxaQYYiDrc7ixxzN1ZvIRIGJ/preview"
+    },
+    {
+      "id": "1demLrxvN3DprifjuRZ6cM2dgRQ95hUWP",
+      "name": "human-chromosome-translocations-and-cancer-23487 (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 384659,
+      "modifiedTime": "2016-10-26T01:50:00.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "X (1).chromosme"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1demLrxvN3DprifjuRZ6cM2dgRQ95hUWP/view",
+      "previewUrl": "https://drive.google.com/file/d/1demLrxvN3DprifjuRZ6cM2dgRQ95hUWP/preview"
+    },
+    {
+      "id": "1vxZhXH_xAYMYe5UreVDDt0p6amIGwrE8",
+      "name": "karyotype_compiled_LARGE_2 (1).jpg",
+      "mimeType": "image/jpeg",
+      "size": 38261,
+      "modifiedTime": "2016-10-26T01:50:00.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "X (1).chromosme"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1vxZhXH_xAYMYe5UreVDDt0p6amIGwrE8/view",
+      "previewUrl": "https://drive.google.com/file/d/1vxZhXH_xAYMYe5UreVDDt0p6amIGwrE8/preview"
+    },
+    {
+      "id": "1ks8BbbXRMx6wAePPcsfRxcyE5efkkMrU",
+      "name": "karyotyping-for-chromosomal-abnormalities-298 (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 315946,
+      "modifiedTime": "2016-10-26T01:50:00.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "X (1).chromosme"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1ks8BbbXRMx6wAePPcsfRxcyE5efkkMrU/view",
+      "previewUrl": "https://drive.google.com/file/d/1ks8BbbXRMx6wAePPcsfRxcyE5efkkMrU/preview"
+    },
+    {
+      "id": "1T8jhRIRYJ0LZ-Txv-YUJU1mpZY7BHayb",
+      "name": "resource (2).pdf",
+      "mimeType": "application/pdf",
+      "size": 486556,
+      "modifiedTime": "2016-10-26T01:50:00.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "X (1).chromosme"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1T8jhRIRYJ0LZ-Txv-YUJU1mpZY7BHayb/view",
+      "previewUrl": "https://drive.google.com/file/d/1T8jhRIRYJ0LZ-Txv-YUJU1mpZY7BHayb/preview"
+    },
+    {
+      "id": "1cXgC9kfoCQE9S5gfEoDgSgPXOKIikRLk",
+      "name": "resource (3).pdf",
+      "mimeType": "application/pdf",
+      "size": 23437,
+      "modifiedTime": "2016-10-26T01:49:58.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "X (1).chromosme"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1cXgC9kfoCQE9S5gfEoDgSgPXOKIikRLk/view",
+      "previewUrl": "https://drive.google.com/file/d/1cXgC9kfoCQE9S5gfEoDgSgPXOKIikRLk/preview"
+    },
+    {
+      "id": "1_pGmhcFFFJrJ_RHwpFiCKkPYGGarBIvO",
+      "name": "resource-1 (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 51924,
+      "modifiedTime": "2016-10-26T01:50:00.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "X (1).chromosme"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1_pGmhcFFFJrJ_RHwpFiCKkPYGGarBIvO/view",
+      "previewUrl": "https://drive.google.com/file/d/1_pGmhcFFFJrJ_RHwpFiCKkPYGGarBIvO/preview"
+    },
+    {
+      "id": "1XHDBgg-4mQJob85BqOWk8TthNh0Spbeh",
+      "name": "resource-2 (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 92141,
+      "modifiedTime": "2016-10-26T01:50:00.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "X (1).chromosme"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1XHDBgg-4mQJob85BqOWk8TthNh0Spbeh/view",
+      "previewUrl": "https://drive.google.com/file/d/1XHDBgg-4mQJob85BqOWk8TthNh0Spbeh/preview"
+    },
+    {
+      "id": "1NVV9OE2JwD-B_z4mQA5o4UclDFp7_pe4",
+      "name": "x-chromosome-x-inactivation-323 (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 881067,
+      "modifiedTime": "2016-10-26T01:50:00.000Z",
+      "folderPath": [
+        "Cytogenetics Semester 3 (1)",
+        "X (1).chromosme"
+      ],
+      "topCollection": "Cytogenetics Semester 3 (1)",
+      "url": "https://drive.google.com/file/d/1NVV9OE2JwD-B_z4mQA5o4UclDFp7_pe4/view",
+      "previewUrl": "https://drive.google.com/file/d/1NVV9OE2JwD-B_z4mQA5o4UclDFp7_pe4/preview"
+    },
+    {
+      "id": "1qPL6gxOt8Rx23ujzdoUQSm_HCqnTfoA3",
+      "name": "forensic_analysis_of_glass (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 2742269,
+      "modifiedTime": "2023-02-15T13:12:36.181Z",
+      "folderPath": [
+        "Sem-2 (1)"
+      ],
+      "topCollection": "Sem-2 (1)",
+      "url": "https://drive.google.com/file/d/1qPL6gxOt8Rx23ujzdoUQSm_HCqnTfoA3/view",
+      "previewUrl": "https://drive.google.com/file/d/1qPL6gxOt8Rx23ujzdoUQSm_HCqnTfoA3/preview"
+    },
+    {
+      "id": "1i1f4rRwHdqYdkZLLdT8TUB68hAImFhfv",
+      "name": "Forensic_Glass_edit (1).ppt",
+      "mimeType": "application/vnd.ms-powerpoint",
+      "size": 3090432,
+      "modifiedTime": "2023-02-15T13:12:34.937Z",
+      "folderPath": [
+        "Sem-2 (1)"
+      ],
+      "topCollection": "Sem-2 (1)",
+      "url": "https://drive.google.com/file/d/1i1f4rRwHdqYdkZLLdT8TUB68hAImFhfv/view",
+      "previewUrl": "https://drive.google.com/file/d/1i1f4rRwHdqYdkZLLdT8TUB68hAImFhfv/preview"
+    },
+    {
+      "id": "1fwDWxbwYHUA8_1SBvaLsV_wmDdzJXh3f",
+      "name": "glass properties (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 2012693,
+      "modifiedTime": "2023-02-15T13:12:33.825Z",
+      "folderPath": [
+        "Sem-2 (1)"
+      ],
+      "topCollection": "Sem-2 (1)",
+      "url": "https://drive.google.com/file/d/1fwDWxbwYHUA8_1SBvaLsV_wmDdzJXh3f/view",
+      "previewUrl": "https://drive.google.com/file/d/1fwDWxbwYHUA8_1SBvaLsV_wmDdzJXh3f/preview"
+    },
+    {
+      "id": "1a-tpbp5cWEKZrvW07VYnEwp9aFgrTP6j",
+      "name": "GlassSoil (1).ppt",
+      "mimeType": "application/vnd.ms-powerpoint",
+      "size": 2073088,
+      "modifiedTime": "2023-02-15T13:12:32.826Z",
+      "folderPath": [
+        "Sem-2 (1)"
+      ],
+      "topCollection": "Sem-2 (1)",
+      "url": "https://drive.google.com/file/d/1a-tpbp5cWEKZrvW07VYnEwp9aFgrTP6j/view",
+      "previewUrl": "https://drive.google.com/file/d/1a-tpbp5cWEKZrvW07VYnEwp9aFgrTP6j/preview"
+    },
+    {
+      "id": "1hekeeAgVP2ontekqrPjc5qStymbXXHqr",
+      "name": "ICP-MS, XRF (1).pptx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 10059319,
+      "modifiedTime": "2023-02-15T13:14:56.432Z",
+      "folderPath": [
+        "Sem-2 (1)"
+      ],
+      "topCollection": "Sem-2 (1)",
+      "url": "https://drive.google.com/file/d/1hekeeAgVP2ontekqrPjc5qStymbXXHqr/view",
+      "previewUrl": "https://drive.google.com/file/d/1hekeeAgVP2ontekqrPjc5qStymbXXHqr/preview"
+    },
+    {
+      "id": "1XUFzDkkJoqyOigYDI_uaQm7JPh4Eh2AS",
+      "name": "Isotropic Minerals imp (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 375388,
+      "modifiedTime": "2023-02-15T13:12:31.781Z",
+      "folderPath": [
+        "Sem-2 (1)"
+      ],
+      "topCollection": "Sem-2 (1)",
+      "url": "https://drive.google.com/file/d/1XUFzDkkJoqyOigYDI_uaQm7JPh4Eh2AS/view",
+      "previewUrl": "https://drive.google.com/file/d/1XUFzDkkJoqyOigYDI_uaQm7JPh4Eh2AS/preview"
+    },
+    {
+      "id": "16tFvJk3jUMSpTLBraLDP0k_11NKSu5gu",
+      "name": "SOIL, CEMENT, MORTAR, CONCRETE (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 101038,
+      "modifiedTime": "2023-02-15T13:16:45.403Z",
+      "folderPath": [
+        "Sem-2 (1)"
+      ],
+      "topCollection": "Sem-2 (1)",
+      "url": "https://drive.google.com/file/d/16tFvJk3jUMSpTLBraLDP0k_11NKSu5gu/view",
+      "previewUrl": "https://drive.google.com/file/d/16tFvJk3jUMSpTLBraLDP0k_11NKSu5gu/preview"
+    },
+    {
+      "id": "1E-n4nGgAjZP5k2E5g29ee1IDuAb4v263",
+      "name": "SOIL=A-Z (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 1573665,
+      "modifiedTime": "2023-02-15T13:18:45.101Z",
+      "folderPath": [
+        "Sem-2 (1)"
+      ],
+      "topCollection": "Sem-2 (1)",
+      "url": "https://drive.google.com/file/d/1E-n4nGgAjZP5k2E5g29ee1IDuAb4v263/view",
+      "previewUrl": "https://drive.google.com/file/d/1E-n4nGgAjZP5k2E5g29ee1IDuAb4v263/preview"
+    },
+    {
+      "id": "1Ft9oU0ZM64xBQzgSdaVIsYSnISRSlgCh",
+      "name": "DFS Mannual Toxicology[1534] (1).docx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 814365,
+      "modifiedTime": "2022-12-12T03:34:28.778Z",
+      "folderPath": [
+        "Toxicology (1)"
+      ],
+      "topCollection": "Toxicology (1)",
+      "url": "https://drive.google.com/file/d/1Ft9oU0ZM64xBQzgSdaVIsYSnISRSlgCh/view",
+      "previewUrl": "https://drive.google.com/file/d/1Ft9oU0ZM64xBQzgSdaVIsYSnISRSlgCh/preview"
+    },
+    {
+      "id": "19_p3-UoR_RNPAa6Fkqdw2hy-RBa_BURP",
+      "name": "dose-response_relationships_in_toxicology (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 16992,
+      "modifiedTime": "2022-12-10T08:59:04.153Z",
+      "folderPath": [
+        "Toxicology (1)"
+      ],
+      "topCollection": "Toxicology (1)",
+      "url": "https://drive.google.com/file/d/19_p3-UoR_RNPAa6Fkqdw2hy-RBa_BURP/view",
+      "previewUrl": "https://drive.google.com/file/d/19_p3-UoR_RNPAa6Fkqdw2hy-RBa_BURP/preview"
+    },
+    {
+      "id": "18tGZPWmmBmzvKuE-BCbP6RjqDmUoqrNU",
+      "name": "Forensic_Medicine_Toxicology_03.pdf",
+      "mimeType": "application/pdf",
+      "size": 7891802,
+      "modifiedTime": "2026-03-03T12:00:43.216Z",
+      "folderPath": [
+        "Toxicology (1)"
+      ],
+      "topCollection": "Toxicology (1)",
+      "url": "https://drive.google.com/file/d/18tGZPWmmBmzvKuE-BCbP6RjqDmUoqrNU/view",
+      "previewUrl": "https://drive.google.com/file/d/18tGZPWmmBmzvKuE-BCbP6RjqDmUoqrNU/preview"
+    },
+    {
+      "id": "1tkEXTsb3DgYXLPXcp1PMQs_HWXuU8rNO",
+      "name": "Spectrum of Toxic Effects (1).pdf",
+      "mimeType": "application/pdf",
+      "size": 540111,
+      "modifiedTime": "2022-12-09T16:09:11.719Z",
+      "folderPath": [
+        "Toxicology (1)"
+      ],
+      "topCollection": "Toxicology (1)",
+      "url": "https://drive.google.com/file/d/1tkEXTsb3DgYXLPXcp1PMQs_HWXuU8rNO/view",
+      "previewUrl": "https://drive.google.com/file/d/1tkEXTsb3DgYXLPXcp1PMQs_HWXuU8rNO/preview"
+    }
+  ]
+}
