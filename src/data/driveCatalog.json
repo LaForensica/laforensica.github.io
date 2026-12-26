@@ -2,9 +2,9 @@
   "rootFolderName": "My Diary",
   "rootFolderId": "1gp7kr3cLSK-Lju8_VxSwtgI7zlkFYND1",
   "rootFolderUrl": "https://drive.google.com/drive/folders/1gp7kr3cLSK-Lju8_VxSwtgI7zlkFYND1",
-  "collectedAt": "2026-12-26T09:04:44.452Z",
+  "collectedAt": "2026-12-26T09:16:28.044Z",
   "folderCount": 8,
-  "fileCount": 623,
+  "fileCount": 611,
   "folders": [
     {
       "id": "1MuLe6s7CiblNYQYoTuGfkY6BszTQPkip",
@@ -669,20 +669,6 @@
       "topCollection": "Explosives & Arson"
     },
     {
-      "id": "1qYpLB2xPquWhVGxuwi37LU1aQJw0qqhg",
-      "name": "Explosives_02.pdf",
-      "mimeType": "application/pdf",
-      "size": 888432787,
-      "modifiedTime": "2026-04-08T09:07:39.937Z",
-      "folderPath": [
-        "Explosives & Arson",
-        "Explosives & Arson"
-      ],
-      "url": "https://drive.google.com/file/d/1qYpLB2xPquWhVGxuwi37LU1aQJw0qqhg/view",
-      "previewUrl": "https://drive.google.com/file/d/1qYpLB2xPquWhVGxuwi37LU1aQJw0qqhg/preview",
-      "topCollection": "Explosives & Arson"
-    },
-    {
       "id": "14PvwQnPYIcjlJKDHe4oCCjMDosw3haHj",
       "name": "Forensic_Chemistry_01.pdf",
       "mimeType": "application/pdf",
@@ -918,34 +904,6 @@
       ],
       "url": "https://drive.google.com/file/d/104xN2J2P92yRDOCpsqZG_Aj9dMvv2seu/view",
       "previewUrl": "https://drive.google.com/file/d/104xN2J2P92yRDOCpsqZG_Aj9dMvv2seu/preview",
-      "topCollection": "Cytogenetics & DNA"
-    },
-    {
-      "id": "1SdYyBVPlh7eAQwvwaSirZNlvG5XkoLpy",
-      "name": "consanguinity (1).docx",
-      "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-      "size": 12308,
-      "modifiedTime": "2016-10-26T01:49:00.000Z",
-      "folderPath": [
-        "Cytogenetics & DNA",
-        "Cytogenetics & DNA"
-      ],
-      "url": "https://drive.google.com/file/d/1SdYyBVPlh7eAQwvwaSirZNlvG5XkoLpy/view",
-      "previewUrl": "https://drive.google.com/file/d/1SdYyBVPlh7eAQwvwaSirZNlvG5XkoLpy/preview",
-      "topCollection": "Cytogenetics & DNA"
-    },
-    {
-      "id": "1JJceoZHcdOv-GoGhN87wxzFJ-fphXOsY",
-      "name": "consanguinity (1).odt",
-      "mimeType": "application/vnd.oasis.opendocument.text",
-      "size": 77251,
-      "modifiedTime": "2016-10-26T01:49:00.000Z",
-      "folderPath": [
-        "Cytogenetics & DNA",
-        "Cytogenetics & DNA"
-      ],
-      "url": "https://drive.google.com/file/d/1JJceoZHcdOv-GoGhN87wxzFJ-fphXOsY/view",
-      "previewUrl": "https://drive.google.com/file/d/1JJceoZHcdOv-GoGhN87wxzFJ-fphXOsY/preview",
       "topCollection": "Cytogenetics & DNA"
     },
     {
@@ -2685,34 +2643,6 @@
       "topCollection": "Cytogenetics & DNA"
     },
     {
-      "id": "1eEHwKbFgC6IZ2w0IebjnWYOLpqYDotsf",
-      "name": "Sweetness (1).odt",
-      "mimeType": "application/vnd.oasis.opendocument.text",
-      "size": 71023,
-      "modifiedTime": "2016-10-26T01:50:24.000Z",
-      "folderPath": [
-        "Cytogenetics & DNA",
-        "Cytogenetics & DNA"
-      ],
-      "url": "https://drive.google.com/file/d/1eEHwKbFgC6IZ2w0IebjnWYOLpqYDotsf/view",
-      "previewUrl": "https://drive.google.com/file/d/1eEHwKbFgC6IZ2w0IebjnWYOLpqYDotsf/preview",
-      "topCollection": "Cytogenetics & DNA"
-    },
-    {
-      "id": "18IUjIgArfJXAWqVlwQvCeqQjpWWAkub8",
-      "name": "Sweetness (1).pdf",
-      "mimeType": "application/pdf",
-      "size": 183231,
-      "modifiedTime": "2016-10-26T01:50:24.000Z",
-      "folderPath": [
-        "Cytogenetics & DNA",
-        "Cytogenetics & DNA"
-      ],
-      "url": "https://drive.google.com/file/d/18IUjIgArfJXAWqVlwQvCeqQjpWWAkub8/view",
-      "previewUrl": "https://drive.google.com/file/d/18IUjIgArfJXAWqVlwQvCeqQjpWWAkub8/preview",
-      "topCollection": "Cytogenetics & DNA"
-    },
-    {
       "id": "1Aj5N2sbfpo5s-b94dx6cjboVdiG5zpdn",
       "name": "taste (1).pdf",
       "mimeType": "application/pdf",
@@ -2990,20 +2920,6 @@
       ],
       "url": "https://drive.google.com/file/d/1lAXXELK8A45RsgGatZeeosIy2xMXtZ9c/view",
       "previewUrl": "https://drive.google.com/file/d/1lAXXELK8A45RsgGatZeeosIy2xMXtZ9c/preview",
-      "topCollection": "Cytogenetics & DNA"
-    },
-    {
-      "id": "1XQUoBPE55Hu5lT0WZwEW1GfY28R_YfBt",
-      "name": "Hemoglobin-Electrophoresis (1).pptx",
-      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-      "size": 310339,
-      "modifiedTime": "2016-10-26T01:50:20.000Z",
-      "folderPath": [
-        "Cytogenetics & DNA",
-        "Cytogenetics & DNA"
-      ],
-      "url": "https://drive.google.com/file/d/1XQUoBPE55Hu5lT0WZwEW1GfY28R_YfBt/view",
-      "previewUrl": "https://drive.google.com/file/d/1XQUoBPE55Hu5lT0WZwEW1GfY28R_YfBt/preview",
       "topCollection": "Cytogenetics & DNA"
     },
     {
@@ -3973,34 +3889,6 @@
       "topCollection": "Cyber & Documents"
     },
     {
-      "id": "1IfFcKhG-tditl-09n81rGJ99gujMz5GH",
-      "name": "Forensic Biology  Identification and DNA Analysis of Biological Evidence by Li, Richard (z-lib.org).pdf",
-      "mimeType": "application/pdf",
-      "size": 35963390,
-      "modifiedTime": "2021-09-29T06:33:38.000Z",
-      "folderPath": [
-        "Cytogenetics & DNA",
-        "Cytogenetics & DNA"
-      ],
-      "url": "https://drive.google.com/file/d/1IfFcKhG-tditl-09n81rGJ99gujMz5GH/view",
-      "previewUrl": "https://drive.google.com/file/d/1IfFcKhG-tditl-09n81rGJ99gujMz5GH/preview",
-      "topCollection": "Cytogenetics & DNA"
-    },
-    {
-      "id": "15SQI3d2M0q4INdIKRC840Rpc5cgFphvf",
-      "name": "Forensic Biology by Li, Richard (z-lib.org).pdf",
-      "mimeType": "application/pdf",
-      "size": 18685474,
-      "modifiedTime": "2023-11-09T11:15:12.000Z",
-      "folderPath": [
-        "Cytogenetics & DNA",
-        "Cytogenetics & DNA"
-      ],
-      "url": "https://drive.google.com/file/d/15SQI3d2M0q4INdIKRC840Rpc5cgFphvf/view",
-      "previewUrl": "https://drive.google.com/file/d/15SQI3d2M0q4INdIKRC840Rpc5cgFphvf/preview",
-      "topCollection": "Cytogenetics & DNA"
-    },
-    {
       "id": "1dPSiz8Cu1ujVDYxdgmFxWFBdp0pfmWgi",
       "name": "forensic entomology library notes.pdf",
       "mimeType": "application/pdf",
@@ -4110,20 +3998,6 @@
       ],
       "url": "https://drive.google.com/file/d/1S3tJ1XginV1ycAjUKOPfoY-qvia57IfV/view",
       "previewUrl": "https://drive.google.com/file/d/1S3tJ1XginV1ycAjUKOPfoY-qvia57IfV/preview",
-      "topCollection": "Cytogenetics & DNA"
-    },
-    {
-      "id": "1jIQqP-8t5RUiC0rPO-4I8IUSqk8dB2nQ",
-      "name": "Wildlife-Protection-Act-1972-UPSC.pdf",
-      "mimeType": "application/pdf",
-      "size": 336702,
-      "modifiedTime": "2021-12-28T00:49:46.000Z",
-      "folderPath": [
-        "Cytogenetics & DNA",
-        "Cytogenetics & DNA"
-      ],
-      "url": "https://drive.google.com/file/d/1jIQqP-8t5RUiC0rPO-4I8IUSqk8dB2nQ/view",
-      "previewUrl": "https://drive.google.com/file/d/1jIQqP-8t5RUiC0rPO-4I8IUSqk8dB2nQ/preview",
       "topCollection": "Cytogenetics & DNA"
     },
     {
@@ -5849,20 +5723,6 @@
       "topCollection": "Cytogenetics & DNA"
     },
     {
-      "id": "1y3oGynHIWR-lIs_rpvAiGcvnhWb_GZkn",
-      "name": "Forensic Biology_2ed.pdf",
-      "mimeType": "application/pdf",
-      "size": 18154225,
-      "modifiedTime": "2016-11-17T14:34:40.000Z",
-      "folderPath": [
-        "Cytogenetics & DNA",
-        "Cytogenetics & DNA"
-      ],
-      "url": "https://drive.google.com/file/d/1y3oGynHIWR-lIs_rpvAiGcvnhWb_GZkn/view",
-      "previewUrl": "https://drive.google.com/file/d/1y3oGynHIWR-lIs_rpvAiGcvnhWb_GZkn/preview",
-      "topCollection": "Cytogenetics & DNA"
-    },
-    {
       "id": "1kYDQBgm5RA9l65VLsBBUc7x9p6VJve-W",
       "name": "Human Blood Groups.pdf",
       "mimeType": "application/pdf",
@@ -6135,12 +5995,12 @@
       "size": 35033578,
       "modifiedTime": "2013-01-01T05:47:02.000Z",
       "folderPath": [
-        "Anthropology",
-        "Anthropology"
+        "Cytogenetics & DNA",
+        "Forensic Biology"
       ],
       "url": "https://drive.google.com/file/d/1AkzB6hYyDaVNzeXEbeEED9WZRDSAZOi9/view",
       "previewUrl": "https://drive.google.com/file/d/1AkzB6hYyDaVNzeXEbeEED9WZRDSAZOi9/preview",
-      "topCollection": "Anthropology"
+      "topCollection": "Cytogenetics & DNA"
     },
     {
       "id": "1yjQhlVl93dFtj5FFnfjbA2_NI6dAnyKo",
@@ -6812,20 +6672,6 @@
       ],
       "url": "https://drive.google.com/file/d/1SV8fCUbZcZeEtXwvTmp_nB7oOLdvIBho/view",
       "previewUrl": "https://drive.google.com/file/d/1SV8fCUbZcZeEtXwvTmp_nB7oOLdvIBho/preview",
-      "topCollection": "Toxicology & Drugs"
-    },
-    {
-      "id": "1DV0GZdMvetWabDi2AOQlh6QKEkGZF78t",
-      "name": "Depressants.doc",
-      "mimeType": "application/msword",
-      "size": 78848,
-      "modifiedTime": "2020-12-23T07:16:56.000Z",
-      "folderPath": [
-        "Toxicology & Drugs",
-        "Toxicology & Drugs"
-      ],
-      "url": "https://drive.google.com/file/d/1DV0GZdMvetWabDi2AOQlh6QKEkGZF78t/view",
-      "previewUrl": "https://drive.google.com/file/d/1DV0GZdMvetWabDi2AOQlh6QKEkGZF78t/preview",
       "topCollection": "Toxicology & Drugs"
     },
     {
@@ -8730,20 +8576,6 @@
       ],
       "url": "https://drive.google.com/file/d/1Dfobtfaj67tl7fLDOyt4ridIeMXzo38a/view",
       "previewUrl": "https://drive.google.com/file/d/1Dfobtfaj67tl7fLDOyt4ridIeMXzo38a/preview",
-      "topCollection": "Cyber & Documents"
-    },
-    {
-      "id": "1rcthnTpbqCYoqUQbmM9bSz0voszTU7vC",
-      "name": "Investigating Computer-Related Crime.pdf",
-      "mimeType": "application/pdf",
-      "size": 1273401,
-      "modifiedTime": "2013-01-01T05:46:54.000Z",
-      "folderPath": [
-        "Cyber & Documents",
-        "Cyber & Documents"
-      ],
-      "url": "https://drive.google.com/file/d/1rcthnTpbqCYoqUQbmM9bSz0voszTU7vC/view",
-      "previewUrl": "https://drive.google.com/file/d/1rcthnTpbqCYoqUQbmM9bSz0voszTU7vC/preview",
       "topCollection": "Cyber & Documents"
     },
     {
