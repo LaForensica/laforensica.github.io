@@ -2,9 +2,9 @@
   "rootFolderName": "My Diary",
   "rootFolderId": "1gp7kr3cLSK-Lju8_VxSwtgI7zlkFYND1",
   "rootFolderUrl": "https://drive.google.com/drive/folders/1gp7kr3cLSK-Lju8_VxSwtgI7zlkFYND1",
-  "collectedAt": "2026-12-26T09:16:28.044Z",
+  "collectedAt": "2026-12-26T09:27:15.096Z",
   "folderCount": 8,
-  "fileCount": 611,
+  "fileCount": 597,
   "folders": [
     {
       "id": "1MuLe6s7CiblNYQYoTuGfkY6BszTQPkip",
@@ -1632,34 +1632,6 @@
       ],
       "url": "https://drive.google.com/file/d/19gEXqRNEmwiznJrkPSa4_KlbtcP2cKQl/view",
       "previewUrl": "https://drive.google.com/file/d/19gEXqRNEmwiznJrkPSa4_KlbtcP2cKQl/preview",
-      "topCollection": "Cytogenetics & DNA"
-    },
-    {
-      "id": "1QmkW_IkypCqhFQSAsbzFIGe3yI5Mc4gb",
-      "name": "source.txt~ (1)",
-      "mimeType": "application/octet-stream",
-      "size": 62,
-      "modifiedTime": "2016-10-26T01:48:58.000Z",
-      "folderPath": [
-        "Cytogenetics & DNA",
-        "Cytogenetics & DNA"
-      ],
-      "url": "https://drive.google.com/file/d/1QmkW_IkypCqhFQSAsbzFIGe3yI5Mc4gb/view",
-      "previewUrl": "https://drive.google.com/file/d/1QmkW_IkypCqhFQSAsbzFIGe3yI5Mc4gb/preview",
-      "topCollection": "Cytogenetics & DNA"
-    },
-    {
-      "id": "1RuXKbkM1pdbUmz-pck5EYWW7gy2GQf-b",
-      "name": "source1 (1).txt",
-      "mimeType": "text/plain",
-      "size": 186,
-      "modifiedTime": "2016-10-26T01:48:58.000Z",
-      "folderPath": [
-        "Cytogenetics & DNA",
-        "Cytogenetics & DNA"
-      ],
-      "url": "https://drive.google.com/file/d/1RuXKbkM1pdbUmz-pck5EYWW7gy2GQf-b/view",
-      "previewUrl": "https://drive.google.com/file/d/1RuXKbkM1pdbUmz-pck5EYWW7gy2GQf-b/preview",
       "topCollection": "Cytogenetics & DNA"
     },
     {
@@ -4183,20 +4155,6 @@
       "topCollection": "Cytogenetics & DNA"
     },
     {
-      "id": "1oPxFxRK_le7MXwxqcWDo_Nmi3FQ-AKhM",
-      "name": "Hair analysis index.pdf",
-      "mimeType": "application/pdf",
-      "size": 56501,
-      "modifiedTime": "2023-01-19T09:14:08.000Z",
-      "folderPath": [
-        "Cytogenetics & DNA",
-        "Cytogenetics & DNA"
-      ],
-      "url": "https://drive.google.com/file/d/1oPxFxRK_le7MXwxqcWDo_Nmi3FQ-AKhM/view",
-      "previewUrl": "https://drive.google.com/file/d/1oPxFxRK_le7MXwxqcWDo_Nmi3FQ-AKhM/preview",
-      "topCollection": "Cytogenetics & DNA"
-    },
-    {
       "id": "1aAcNHd5qOzjcfsKHJYfnMzujZyd5iXWX",
       "name": "FORENSIC DICTIONARY.pdf",
       "mimeType": "application/pdf",
@@ -4824,118 +4782,6 @@
       ],
       "url": "https://drive.google.com/file/d/1_8L-A8JN37GW_qIbGTIzI8NqtFmWWOWs/view",
       "previewUrl": "https://drive.google.com/file/d/1_8L-A8JN37GW_qIbGTIzI8NqtFmWWOWs/preview",
-      "topCollection": "Explosives & Arson"
-    },
-    {
-      "id": "1vGNT-idOyj0LHD4yA8NSRU5W-Mu5e8PB",
-      "name": "Abbreviations.pdf",
-      "mimeType": "application/pdf",
-      "size": 85395,
-      "modifiedTime": "2024-04-05T04:21:58.000Z",
-      "folderPath": [
-        "Explosives & Arson",
-        "Explosives & Arson"
-      ],
-      "url": "https://drive.google.com/file/d/1vGNT-idOyj0LHD4yA8NSRU5W-Mu5e8PB/view",
-      "previewUrl": "https://drive.google.com/file/d/1vGNT-idOyj0LHD4yA8NSRU5W-Mu5e8PB/preview",
-      "topCollection": "Explosives & Arson"
-    },
-    {
-      "id": "10XKkgL1zwY_HXJeRBxD8K_pyRvZtPjvx",
-      "name": "acknowledgment.pdf",
-      "mimeType": "application/pdf",
-      "size": 33998,
-      "modifiedTime": "2024-04-05T04:25:52.000Z",
-      "folderPath": [
-        "Explosives & Arson",
-        "Explosives & Arson"
-      ],
-      "url": "https://drive.google.com/file/d/10XKkgL1zwY_HXJeRBxD8K_pyRvZtPjvx/view",
-      "previewUrl": "https://drive.google.com/file/d/10XKkgL1zwY_HXJeRBxD8K_pyRvZtPjvx/preview",
-      "topCollection": "Explosives & Arson"
-    },
-    {
-      "id": "1x4WSLohbYLsSl8BxFxqV07R_BIweiWJQ",
-      "name": "biography.pdf",
-      "mimeType": "application/pdf",
-      "size": 39056,
-      "modifiedTime": "2024-04-05T04:24:52.000Z",
-      "folderPath": [
-        "Explosives & Arson",
-        "Explosives & Arson"
-      ],
-      "url": "https://drive.google.com/file/d/1x4WSLohbYLsSl8BxFxqV07R_BIweiWJQ/view",
-      "previewUrl": "https://drive.google.com/file/d/1x4WSLohbYLsSl8BxFxqV07R_BIweiWJQ/preview",
-      "topCollection": "Explosives & Arson"
-    },
-    {
-      "id": "17ajIGNe2EDR1pbgYhyFxw-OXUCpdmbOI",
-      "name": "copyright.pdf",
-      "mimeType": "application/pdf",
-      "size": 30919,
-      "modifiedTime": "2024-04-05T04:23:46.000Z",
-      "folderPath": [
-        "Explosives & Arson",
-        "Explosives & Arson"
-      ],
-      "url": "https://drive.google.com/file/d/17ajIGNe2EDR1pbgYhyFxw-OXUCpdmbOI/view",
-      "previewUrl": "https://drive.google.com/file/d/17ajIGNe2EDR1pbgYhyFxw-OXUCpdmbOI/preview",
-      "topCollection": "Explosives & Arson"
-    },
-    {
-      "id": "11Q5Chww7DrIknFACAJ6no8KFTnCY9OPD",
-      "name": "foreword.pdf",
-      "mimeType": "application/pdf",
-      "size": 31792,
-      "modifiedTime": "2024-04-05T04:26:30.000Z",
-      "folderPath": [
-        "Explosives & Arson",
-        "Explosives & Arson"
-      ],
-      "url": "https://drive.google.com/file/d/11Q5Chww7DrIknFACAJ6no8KFTnCY9OPD/view",
-      "previewUrl": "https://drive.google.com/file/d/11Q5Chww7DrIknFACAJ6no8KFTnCY9OPD/preview",
-      "topCollection": "Explosives & Arson"
-    },
-    {
-      "id": "1GXTVDGRIQD-x8NFN3ckLWi1EhFGjMn9n",
-      "name": "front.pdf",
-      "mimeType": "application/pdf",
-      "size": 25132,
-      "modifiedTime": "2024-04-05T04:23:08.000Z",
-      "folderPath": [
-        "Explosives & Arson",
-        "Explosives & Arson"
-      ],
-      "url": "https://drive.google.com/file/d/1GXTVDGRIQD-x8NFN3ckLWi1EhFGjMn9n/view",
-      "previewUrl": "https://drive.google.com/file/d/1GXTVDGRIQD-x8NFN3ckLWi1EhFGjMn9n/preview",
-      "topCollection": "Explosives & Arson"
-    },
-    {
-      "id": "1O0TnUi9YXRxSmO6tt-mripsorzsGuzky",
-      "name": "Index.pdf",
-      "mimeType": "application/pdf",
-      "size": 60399,
-      "modifiedTime": "2024-04-05T04:22:20.000Z",
-      "folderPath": [
-        "Explosives & Arson",
-        "Explosives & Arson"
-      ],
-      "url": "https://drive.google.com/file/d/1O0TnUi9YXRxSmO6tt-mripsorzsGuzky/view",
-      "previewUrl": "https://drive.google.com/file/d/1O0TnUi9YXRxSmO6tt-mripsorzsGuzky/preview",
-      "topCollection": "Explosives & Arson"
-    },
-    {
-      "id": "18PG9qFSXLDtAzY-MtFauIiYe9bvKwOxX",
-      "name": "preface.pdf",
-      "mimeType": "application/pdf",
-      "size": 35169,
-      "modifiedTime": "2024-04-05T04:25:14.000Z",
-      "folderPath": [
-        "Explosives & Arson",
-        "Explosives & Arson"
-      ],
-      "url": "https://drive.google.com/file/d/18PG9qFSXLDtAzY-MtFauIiYe9bvKwOxX/view",
-      "previewUrl": "https://drive.google.com/file/d/18PG9qFSXLDtAzY-MtFauIiYe9bvKwOxX/preview",
       "topCollection": "Explosives & Arson"
     },
     {
@@ -8285,20 +8131,6 @@
       "topCollection": "Toxicology & Drugs"
     },
     {
-      "id": "17RqyL-1PBeyLzUjhp6nqBkPMvbNJbxyx",
-      "name": "L1668_Bibl.pdf",
-      "mimeType": "application/pdf",
-      "size": 386825,
-      "modifiedTime": "2020-12-06T13:57:32.000Z",
-      "folderPath": [
-        "Toxicology & Drugs",
-        "Toxicology & Drugs"
-      ],
-      "url": "https://drive.google.com/file/d/17RqyL-1PBeyLzUjhp6nqBkPMvbNJbxyx/view",
-      "previewUrl": "https://drive.google.com/file/d/17RqyL-1PBeyLzUjhp6nqBkPMvbNJbxyx/preview",
-      "topCollection": "Toxicology & Drugs"
-    },
-    {
       "id": "1mV5AfJU2pXUCKIJzMJv3gMv5N_HZEXCe",
       "name": "L1668_CH01.pdf",
       "mimeType": "application/pdf",
@@ -8464,34 +8296,6 @@
       ],
       "url": "https://drive.google.com/file/d/1ZQEKYZHG77OP1YmSdq9a-1XVFTKRAvuv/view",
       "previewUrl": "https://drive.google.com/file/d/1ZQEKYZHG77OP1YmSdq9a-1XVFTKRAvuv/preview",
-      "topCollection": "Toxicology & Drugs"
-    },
-    {
-      "id": "1fwpf0az8w0dl6xjWCwMSYbveZpRHb98U",
-      "name": "l1668_fm.pdf",
-      "mimeType": "application/pdf",
-      "size": 486454,
-      "modifiedTime": "2020-12-06T13:57:34.000Z",
-      "folderPath": [
-        "Toxicology & Drugs",
-        "Toxicology & Drugs"
-      ],
-      "url": "https://drive.google.com/file/d/1fwpf0az8w0dl6xjWCwMSYbveZpRHb98U/view",
-      "previewUrl": "https://drive.google.com/file/d/1fwpf0az8w0dl6xjWCwMSYbveZpRHb98U/preview",
-      "topCollection": "Toxicology & Drugs"
-    },
-    {
-      "id": "19kDqrRtHkWhIGz4ea8eqQe7wHRyGq0DQ",
-      "name": "L1668_Glss.pdf",
-      "mimeType": "application/pdf",
-      "size": 348955,
-      "modifiedTime": "2020-12-06T13:57:34.000Z",
-      "folderPath": [
-        "Toxicology & Drugs",
-        "Toxicology & Drugs"
-      ],
-      "url": "https://drive.google.com/file/d/19kDqrRtHkWhIGz4ea8eqQe7wHRyGq0DQ/view",
-      "previewUrl": "https://drive.google.com/file/d/19kDqrRtHkWhIGz4ea8eqQe7wHRyGq0DQ/preview",
       "topCollection": "Toxicology & Drugs"
     },
     {
