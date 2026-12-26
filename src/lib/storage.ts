@@ -1,12 +1,14 @@
-import type { ColorMode, LocalCustomEntry, ReadingStatus, StoredState, ThemeStyle } from '../types';
+import type { ColorMode, LocalCustomEntry, NoteFontStyle, ReadingStatus, ScratchNote, StoredState, ThemeStyle } from '../types';
 
 const STORAGE_KEY = 'fieldnotes-library-state-v1';
 const MODE_KEY = 'fieldnotes-library-mode-v1';
 const STYLE_KEY = 'fieldnotes-library-style-v1';
+const NOTE_FONT_KEY = 'la-forensica-note-font-v1';
 
 const EMPTY_STATE: StoredState = {
   bookmarks: [],
   notes: {},
+  scratchNotes: [],
   customEntries: [],
   readingStatuses: {},
   recentIds: [],
@@ -20,6 +22,7 @@ export function loadStoredState(): StoredState {
     return {
       bookmarks: Array.isArray(parsed.bookmarks) ? parsed.bookmarks : [],
       notes: parsed.notes && typeof parsed.notes === 'object' ? parsed.notes : {},
+      scratchNotes: Array.isArray(parsed.scratchNotes) ? parsed.scratchNotes : [],
       customEntries: Array.isArray(parsed.customEntries) ? parsed.customEntries : [],
       readingStatuses:
         parsed.readingStatuses && typeof parsed.readingStatuses === 'object'
@@ -76,6 +79,24 @@ export function saveThemeStyle(style: ThemeStyle): void {
   }
 }
 
+export function loadNoteFontStyle(): NoteFontStyle {
+  try {
+    const saved = window.localStorage.getItem(NOTE_FONT_KEY);
+    if (saved === 'typewriter' || saved === 'handwritten') return saved;
+  } catch {
+    // ignore
+  }
+  return 'handwritten';
+}
+
+export function saveNoteFontStyle(font: NoteFontStyle): void {
+  try {
+    window.localStorage.setItem(NOTE_FONT_KEY, font);
+  } catch {
+    // ignore
+  }
+}
+
 export function exportPersonalData(
   state: StoredState,
   bookmarkedTitles: { id: string; name: string; url: string }[]
@@ -86,6 +107,7 @@ export function exportPersonalData(
     bookmarks: bookmarkedTitles,
     readingStatuses: state.readingStatuses,
     notes: state.notes,
+    scratchNotes: state.scratchNotes,
     customEntries: state.customEntries as LocalCustomEntry[],
   };
   const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
@@ -101,6 +123,7 @@ export interface ImportedPersonalData {
   bookmarkIds: string[];
   readingStatuses: Record<string, ReadingStatus>;
   notes: Record<string, string>;
+  scratchNotes: ScratchNote[];
   customEntries: LocalCustomEntry[];
 }
 
@@ -135,6 +158,19 @@ export function parseImportedPersonalData(rawJson: string): ImportedPersonalData
       }
     }
   }
+  const scratchNotes: ScratchNote[] = [];
+  if (Array.isArray(parsed.scratchNotes)) {
+    for (const n of parsed.scratchNotes) {
+      if (
+        n &&
+        typeof n === 'object' &&
+        typeof (n as ScratchNote).id === 'string' &&
+        typeof (n as ScratchNote).body === 'string'
+      ) {
+        scratchNotes.push(n as ScratchNote);
+      }
+    }
+  }
   const customEntries: LocalCustomEntry[] = [];
   if (Array.isArray(parsed.customEntries)) {
     for (const item of parsed.customEntries) {
@@ -149,7 +185,7 @@ export function parseImportedPersonalData(rawJson: string): ImportedPersonalData
       }
     }
   }
-  return { bookmarkIds, readingStatuses, notes, customEntries };
+  return { bookmarkIds, readingStatuses, notes, scratchNotes, customEntries };
 }
 
 function escapeCsvCell(value: string): string {

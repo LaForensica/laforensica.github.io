@@ -93,7 +93,20 @@ export type SortMode =
   | 'size_asc'
   | 'collection';
 
-export type ViewMode = 'overview' | 'bookshelf' | 'grid' | 'table';
+export type ViewMode = 'overview' | 'bookshelf' | 'grid' | 'table' | 'notes';
+
+export type StickyColor = 'cream' | 'butter' | 'sage' | 'rose' | 'slate';
+export type NoteFontStyle = 'typewriter' | 'handwritten';
+
+export interface ScratchNote {
+  id: string;
+  title: string;
+  body: string;
+  tag: string;
+  color: StickyColor;
+  pinned: boolean;
+  updatedAt: string;
+}
 
 export interface SearchQuery {
   text: string;
@@ -138,6 +151,7 @@ export interface LocalCustomEntry {
 export interface StoredState {
   bookmarks: string[];
   notes: Record<string, string>;
+  scratchNotes: ScratchNote[];
   customEntries: LocalCustomEntry[];
   readingStatuses: Record<string, ReadingStatus>;
   recentIds: string[];

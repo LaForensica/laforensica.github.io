@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Bookmark, Clock, ExternalLink, Shuffle } from 'lucide-react';
+import { ArrowRight, BookOpen, Bookmark, Clock, ExternalLink, Shuffle, StickyNote } from 'lucide-react';
 import type { LibraryItem, ReadingStatus } from '../types';
 
 interface RightRailProps {
@@ -10,9 +10,13 @@ interface RightRailProps {
   totalVisible: number;
   finishedCount: number;
   readingCount: number;
+  scratchNoteCount: number;
+  dictionaryTermCount: number;
   onSelectItem: (item: LibraryItem) => void;
   onShuffleSpotlight: () => void;
   onViewAllSaved: () => void;
+  onOpenDictionary: () => void;
+  onOpenNotes: () => void;
 }
 
 export function RightRail({
@@ -23,16 +27,43 @@ export function RightRail({
   totalVisible,
   finishedCount,
   readingCount,
+  scratchNoteCount,
+  dictionaryTermCount,
   onSelectItem,
   onShuffleSpotlight,
   onViewAllSaved,
+  onOpenDictionary,
+  onOpenNotes,
 }: RightRailProps) {
   const [feedTab, setFeedTab] = useState<'recent' | 'saved'>('recent');
   const feedItems = feedTab === 'recent' ? recentItems : savedItems.slice(0, 6);
   const pct = totalVisible > 0 ? Math.round((finishedCount / totalVisible) * 100) : 0;
 
   return (
-    <aside className="right-rail" aria-label="Spotlight and reading activity">
+    <aside className="right-rail" aria-label="Dictionary, spotlight, and reading activity">
+      {/* Prominent Forensic Dictionary launcher right above Spotlight Pick */}
+      <button
+        type="button"
+        className="dict-launcher-card"
+        onClick={onOpenDictionary}
+      >
+        <div className="dict-launcher-top">
+          <span className="dict-launcher-badge">
+            <BookOpen size={14} aria-hidden="true" />
+            <span>Illustrated Lexicon</span>
+          </span>
+          <span className="dict-launcher-count">{dictionaryTermCount} terms</span>
+        </div>
+        <h3 className="dict-launcher-title">Forensic Science Dictionary</h3>
+        <p className="dict-launcher-desc">
+          A–Z illustrated guide with diagrams &amp; interactive page-turning reader.
+        </p>
+        <span className="dict-launcher-cta">
+          <span>Open Dictionary</span>
+          <ArrowRight size={13} aria-hidden="true" />
+        </span>
+      </button>
+
       {/* Spotlight featured volume card */}
       {spotlightItem && (
         <section
@@ -91,6 +122,22 @@ export function RightRail({
           </div>
         </section>
       )}
+
+      {/* Quick Sticky Notes shortcut */}
+      <button type="button" className="notes-launcher-card" onClick={onOpenNotes}>
+        <div className="notes-launcher-icon" aria-hidden="true">
+          <StickyNote size={16} />
+        </div>
+        <div className="notes-launcher-copy">
+          <strong>My Notes</strong>
+          <span>
+            {scratchNoteCount === 0
+              ? 'Sticky notes & field pad'
+              : `${scratchNoteCount} ${scratchNoteCount === 1 ? 'note' : 'notes'} pinned`}
+          </span>
+        </div>
+        <ArrowRight size={14} aria-hidden="true" className="notes-launcher-arrow" />
+      </button>
 
       {/* Recent / Saved Activity Feed Panel */}
       <section className="activity-panel" aria-label="Reading activity">

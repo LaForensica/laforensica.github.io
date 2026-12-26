@@ -11,21 +11,20 @@ import type {
 export const rawCatalog = rawCatalogData as RawDriveCatalog;
 
 const COLLECTION_PALETTES: Record<string, { spine: string; tint: string }> = {
-  'Anthropology (1)': { spine: '#b83242', tint: '#f3e5dc' },
-  'Ballistics (1)': { spine: '#4a6b8a', tint: '#e4ecf2' },
-  Books: { spine: '#3d7a5e', tint: '#e3ede6' },
-  'Cytogenetics Semester 3 (1)': { spine: '#8a6d9c', tint: '#eee6f0' },
-  'Sem-2 (1)': { spine: '#b8883b', tint: '#f4ecd8' },
-  'Toxicology (1)': { spine: '#c92a3e', tint: '#f3e2e5' },
-  General: { spine: '#8c8079', tint: '#ece7df' },
+  Anthropology: { spine: '#b83242', tint: '#f3e5dc' },
+  Ballistics: { spine: '#4a6b8a', tint: '#e4ecf2' },
+  'Chemistry & Trace': { spine: '#0d9488', tint: '#e0f2f0' },
+  'Cyber & Documents': { spine: '#4f6fd6', tint: '#e6ecfa' },
+  'Cytogenetics & DNA': { spine: '#8a6d9c', tint: '#eee6f0' },
+  'Explosives & Arson': { spine: '#d95a2b', tint: '#f8e6dd' },
+  'Toxicology & Drugs': { spine: '#c92a3e', tint: '#f3e2e5' },
+  'General & Manuals': { spine: '#7c726b', tint: '#ece7df' },
   'Custom Entries': { spine: '#2f8f8b', tint: '#dfeeed' },
 };
 
-const DEFAULT_PALETTE = { spine: '#8c8079', tint: '#ece7df' };
+const DEFAULT_PALETTE = { spine: '#7c726b', tint: '#ece7df' };
 
-const COLLECTION_LABELS: Record<string, string> = {
-  'Cytogenetics Semester 3 (1)': 'Cytogenetics',
-};
+const COLLECTION_LABELS: Record<string, string> = {};
 
 const SUBFOLDER_LABELS: Record<string, string> = {
   'Aneiploidy (1)': 'Aneuploidy',
@@ -39,6 +38,29 @@ const SUBFOLDER_LABELS: Record<string, string> = {
   'refernces (1)': 'References',
   'X (1).chromosme': 'X Chromosome',
   New: 'New Additions',
+  'CHEM WARFARE': 'Chemical Warfare',
+  CHEMISTRY: 'Chemistry',
+  CYBER: 'Cyber & Digital',
+  'forensic biology': 'Forensic Biology',
+  'Hair analysis': 'Hair Analysis',
+  PHOTOGRAPHY: 'Photography',
+  TOXICOLOGY: 'Toxicology',
+  'Toxicology notes searched': 'Searched Notes',
+  'AUDIO VIDEO FORENSICS': 'Audio & Video',
+  BALLISTICS: 'Ballistics',
+  'FORENSIC ANTHROPOLOGY': 'Anthropology',
+  'FORENSIC BIOCHEMISTRY': 'Biochemistry',
+  'FORENSIC BIOLOGY': 'Forensic Biology',
+  'FORENSIC CHEMISTRY': 'Forensic Chemistry',
+  'FORENSIC CYBER CRIME': 'Cybercrime',
+  'FORENSIC DEATH SCENE INVESTIGATION': 'Death Scene',
+  'FORENSIC PSYCHOLOGY': 'Psychology',
+  'FORENSIC TOXICOLOGY': 'Toxicology',
+  'GENERAL FORENSIC SCIENCE': 'General Science',
+  'QUALITY MANAGEMENT': 'Quality & NABL',
+  DRUGS: 'Drugs & NDPS',
+  EXPLOSIVES: 'Explosives',
+  INSTRUMENTATION: 'Instrumentation',
 };
 
 export function cleanCollectionLabel(raw: string): string {
@@ -368,8 +390,8 @@ export function buildCollections(
   }
 
   const orderedNames = [...map.keys()].sort((a, b) => {
-    if (a === 'General') return 1;
-    if (b === 'General') return -1;
+    if (a === 'General & Manuals' || a === 'General') return 1;
+    if (b === 'General & Manuals' || b === 'General') return -1;
     if (a === 'Custom Entries') return 1;
     if (b === 'Custom Entries') return -1;
     return cleanCollectionLabel(a).localeCompare(cleanCollectionLabel(b));

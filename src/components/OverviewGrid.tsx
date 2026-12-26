@@ -10,30 +10,32 @@ interface OverviewGridProps {
 }
 
 const COLLECTION_BLURBS: Record<string, string> = {
-  'Anthropology (1)': 'Skeletal records, field methods & death investigation.',
-  'Ballistics (1)': 'Firearms, rifling, GSR & internal ballistics.',
-  Books: 'Reference texts, explosives law & linguistics.',
-  'Cytogenetics Semester 3 (1)': 'Genetics, DNA profiling, blood typing & practicals.',
-  'Sem-2 (1)': 'Glass, soil, minerals & lab instrumentation.',
-  'Toxicology (1)': 'Dose-response assays, manuals & toxic effects.',
-  General: 'Syllabus, arson exhibits, tool marks & notes.',
+  Anthropology: 'Skeletal records, odontology, archaeology & death scene.',
+  Ballistics: 'Firearms, rifling, ammunition, GSR & wound ballistics.',
+  'Chemistry & Trace': 'Glass, soil, paints, inks, tool marks & lab analysis.',
+  'Cyber & Documents': 'Digital forensics, audio/video, photos & documents.',
+  'Cytogenetics & DNA': 'Genetics, DNA profiling, serology, biology & hair.',
+  'Explosives & Arson': 'Explosives law, blast injuries, fire debris & arson.',
+  'Toxicology & Drugs': 'Poisons, dose-response, NDPS drugs & chem warfare.',
+  'General & Manuals': 'Core textbooks, syllabus, NABL manuals & references.',
   'Custom Entries': 'Bookmarks saved locally in this browser.',
 };
 
 const COLLECTION_KEYS: Record<string, string> = {
-  'Anthropology (1)': 'anthro',
-  'Ballistics (1)': 'ballistics',
-  Books: 'books',
-  'Cytogenetics Semester 3 (1)': 'cytogenetics',
-  'Sem-2 (1)': 'sem2',
-  'Toxicology (1)': 'toxicology',
-  General: 'general',
+  Anthropology: 'anthro',
+  Ballistics: 'ballistics',
+  'Chemistry & Trace': 'chemistry',
+  'Cyber & Documents': 'cyber',
+  'Cytogenetics & DNA': 'cytogenetics',
+  'Explosives & Arson': 'explosives',
+  'Toxicology & Drugs': 'toxicology',
+  'General & Manuals': 'general',
   'Custom Entries': 'custom',
 };
 
 function CollectionGlyph({ id }: { id: string }) {
   switch (id) {
-    case 'Anthropology (1)':
+    case 'Anthropology':
       return (
         <svg viewBox="0 0 48 48" width="40" height="40" fill="none" aria-hidden="true">
           <circle cx="24" cy="24" r="18" stroke="currentColor" strokeWidth="1.4" opacity="0.4" />
@@ -42,7 +44,7 @@ function CollectionGlyph({ id }: { id: string }) {
           <circle cx="24" cy="24" r="2" fill="currentColor" />
         </svg>
       );
-    case 'Ballistics (1)':
+    case 'Ballistics':
       return (
         <svg viewBox="0 0 48 48" width="40" height="40" fill="none" aria-hidden="true">
           <circle cx="24" cy="24" r="15.5" stroke="currentColor" strokeWidth="1.5" opacity="0.45" />
@@ -51,22 +53,21 @@ function CollectionGlyph({ id }: { id: string }) {
           <circle cx="24" cy="24" r="2.2" fill="currentColor" />
         </svg>
       );
-    case 'Books':
+    case 'Explosives & Arson':
       return (
         <svg viewBox="0 0 48 48" width="40" height="40" fill="none" aria-hidden="true">
           <path
-            d="M8 33c5.5-3.2 11-2.8 16 0.6 5-3.4 10.5-3.8 16-0.6V14.5c-5.5-2.8-11-2.4-16 1-5-3.4-10.5-3.8-16-1V33Z"
+            d="M24 9c1 6 8 9 8 18a8 8 0 1 1-16 0c0-4 2-7 4-9 0 3 2 4 3 4-1-5 0-9 1-13Z"
             stroke="currentColor"
             strokeWidth="1.7"
             strokeLinejoin="round"
             fill="currentColor"
-            fillOpacity="0.14"
+            fillOpacity="0.16"
           />
-          <path d="M24 15.5v18" stroke="currentColor" strokeWidth="1.5" />
-          <path d="M13 21h6M29 21h6M13 26h5M29 26h5" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" opacity="0.58" />
+          <circle cx="24" cy="28" r="3" fill="currentColor" opacity="0.7" />
         </svg>
       );
-    case 'Cytogenetics Semester 3 (1)':
+    case 'Cytogenetics & DNA':
       return (
         <svg viewBox="0 0 48 48" width="40" height="40" fill="none" aria-hidden="true">
           <path d="M16 9c0 10 16 10 16 20s-16 10-16 10" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />
@@ -74,7 +75,7 @@ function CollectionGlyph({ id }: { id: string }) {
           <path d="M17.5 13h13M19 20h10M19 28h10M17.5 35h13" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" opacity="0.52" />
         </svg>
       );
-    case 'Sem-2 (1)':
+    case 'Chemistry & Trace':
       return (
         <svg viewBox="0 0 48 48" width="40" height="40" fill="none" aria-hidden="true">
           <polygon
@@ -88,7 +89,14 @@ function CollectionGlyph({ id }: { id: string }) {
           <path d="M24 8l-4 14 4 17 4-17-4-14ZM10 19l10 3 18-3" stroke="currentColor" strokeWidth="1.2" opacity="0.55" />
         </svg>
       );
-    case 'Toxicology (1)':
+    case 'Cyber & Documents':
+      return (
+        <svg viewBox="0 0 48 48" width="40" height="40" fill="none" aria-hidden="true">
+          <rect x="9" y="12" width="30" height="20" rx="4" stroke="currentColor" strokeWidth="1.7" fill="currentColor" fillOpacity="0.1" />
+          <path d="M16 21h9M16 26h14M18 37h12" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+        </svg>
+      );
+    case 'Toxicology & Drugs':
       return (
         <svg viewBox="0 0 48 48" width="40" height="40" fill="none" aria-hidden="true">
           <path d="M19 9h10M21 9v10l-9.5 16.5a3 3 0 0 0 2.6 4.5h19.8a3 3 0 0 0 2.6-4.5L27 19V9" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />

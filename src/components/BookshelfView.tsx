@@ -18,8 +18,8 @@ interface BookshelfViewProps {
   onToggleBookmark: (id: string) => void;
 }
 
-const BOOK_WIDTH = 44;
-const BOOK_HEIGHT = 208;
+const BOOK_WIDTH = 48;
+const BOOK_HEIGHT = 214;
 
 /** Deterministic subtle shade selector per collection so neighboring spines have tonal depth. */
 function hashStr(input: string): number {
@@ -34,29 +34,31 @@ function hashStr(input: string): number {
 /** Maps collection + theme to rich, moody, cohesive book-spine colors. */
 function getThemedSpineColor(collection: string, seed: number, themeStyle: ThemeStyle): string {
   const vintageMap: Record<string, string[]> = {
-    'Anthropology (1)': ['#6e1d26', '#82242e', '#57161e'],
-    'Ballistics (1)': ['#232f3b', '#2c3a48', '#1b242e'],
-    Books: ['#263d33', '#2f4b3e', '#1e3028'],
-    'Cytogenetics Semester 3 (1)': ['#332c2b', '#4d1f28', '#2a2a33', '#3c3128', '#2f3338'],
-    'Sem-2 (1)': ['#5b3d22', '#6c492a', '#48301a'],
-    'Toxicology (1)': ['#7b1c27', '#61161f', '#8f2431'],
-    General: ['#2b2624', '#38312e', '#211d1b'],
+    Anthropology: ['#6e1d26', '#82242e', '#57161e'],
+    Ballistics: ['#232f3b', '#2c3a48', '#1b242e'],
+    'Chemistry & Trace': ['#1b4d47', '#235f58', '#163f3a'],
+    'Cyber & Documents': ['#2a3966', '#33467c', '#202d52'],
+    'Cytogenetics & DNA': ['#3d2c4a', '#4d365c', '#30233b'],
+    'Explosives & Arson': ['#7d3219', '#943c1e', '#632613'],
+    'Toxicology & Drugs': ['#7b1c27', '#61161f', '#8f2431'],
+    'General & Manuals': ['#3a322d', '#473d37', '#2c2622'],
     'Custom Entries': ['#294345', '#1f3335', '#345255'],
   };
 
   const modernMap: Record<string, string[]> = {
-    'Anthropology (1)': ['#8f1d2e', '#731624', '#a62639'],
-    'Ballistics (1)': ['#1e293b', '#334155', '#0f172a'],
-    Books: ['#164e63', '#0e7490', '#155e75'],
-    'Cytogenetics Semester 3 (1)': ['#1f2937', '#27272a', '#312e3d', '#3b1d28', '#1e293b'],
-    'Sem-2 (1)': ['#374151', '#4b5563', '#2c3542'],
-    'Toxicology (1)': ['#9f1239', '#881337', '#be123c'],
-    General: ['#27272a', '#3f3f46', '#18181b'],
+    Anthropology: ['#8f1d2e', '#731624', '#a62639'],
+    Ballistics: ['#1e293b', '#334155', '#0f172a'],
+    'Chemistry & Trace': ['#0f766e', '#115e59', '#0d9488'],
+    'Cyber & Documents': ['#1d4ed8', '#1e40af', '#2563eb'],
+    'Cytogenetics & DNA': ['#4c1d95', '#5b21b6', '#3b1d5e'],
+    'Explosives & Arson': ['#c2410c', '#9a3412', '#ea580c'],
+    'Toxicology & Drugs': ['#9f1239', '#881337', '#be123c'],
+    'General & Manuals': ['#3f3f46', '#27272a', '#52525b'],
     'Custom Entries': ['#0f766e', '#115e59', '#0d9488'],
   };
 
   const table = themeStyle === 'modern' ? modernMap : vintageMap;
-  const palette = table[collection] ?? table.General;
+  const palette = table[collection] ?? table['General & Manuals'];
   return palette[seed % palette.length];
 }
 
@@ -117,8 +119,8 @@ export function BookshelfView({
       }
 
       const orderedKeys = [...grouped.keys()].sort((a, b) => {
-        if (a === 'General') return 1;
-        if (b === 'General') return -1;
+        if (a === 'General & Manuals' || a === 'General') return 1;
+        if (b === 'General & Manuals' || b === 'General') return -1;
         if (a === 'Custom Entries') return 1;
         if (b === 'Custom Entries') return -1;
         const la = grouped.get(a)![0].collectionLabel;

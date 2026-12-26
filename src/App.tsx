@@ -27,10 +27,14 @@ import { BookDrawer } from './components/BookDrawer';
 import { BookshelfView } from './components/BookshelfView';
 import { CatalogTable } from './components/CatalogTable';
 import { CollectionBackdrop } from './components/CollectionBackdrop';
+import { DictionaryModal } from './components/DictionaryModal';
 import { ForensicBackdrop } from './components/ForensicBackdrop';
 import { InfoModal, type InfoTab } from './components/InfoModal';
+import { MyNotesView } from './components/MyNotesView';
 import { OverviewGrid } from './components/OverviewGrid';
 import { RightRail } from './components/RightRail';
+import { SuggestedReadings } from './components/SuggestedReadings';
+import { FORENSIC_DICTIONARY } from './data/forensicDictionary';
 import {
   loadWeatherPref,
   saveWeatherPref,
@@ -50,10 +54,12 @@ import {
   exportCatalogCsv,
   exportPersonalData,
   loadColorMode,
+  loadNoteFontStyle,
   loadStoredState,
   loadThemeStyle,
   parseImportedPersonalData,
   saveColorMode,
+  saveNoteFontStyle,
   saveStoredState,
   saveThemeStyle,
 } from './lib/storage';
@@ -62,7 +68,9 @@ import type {
   FormatCategory,
   LibraryItem,
   LocalCustomEntry,
+  NoteFontStyle,
   ReadingStatus,
+  ScratchNote,
   SortMode,
   StoredState,
   ThemeStyle,
@@ -97,6 +105,7 @@ export default function App() {
   const [stored, setStored] = useState<StoredState>(() => loadStoredState());
   const [colorMode, setColorMode] = useState<ColorMode>(() => loadColorMode());
   const [themeStyle, setThemeStyle] = useState<ThemeStyle>(() => loadThemeStyle());
+  const [noteFontStyle, setNoteFontStyle] = useState<NoteFontStyle>(() => loadNoteFontStyle());
   const [weatherPref, setWeatherPref] = useState<WeatherPref>(() => loadWeatherPref());
   const weather = useLiveWeather(weatherPref);
 
@@ -119,6 +128,7 @@ export default function App() {
 
   const [activeItem, setActiveItem] = useState<LibraryItem | null>(null);
   const [highlightedId, setHighlightedId] = useState<string | null>(null);
+  const [dictionaryOpen, setDictionaryOpen] = useState(false);
   const [modalOpen, setModalOpen] = useState(false);
   const [modalTab, setModalTab] = useState<InfoTab>('collections');
   const [toast, setToast] = useState<string | null>(null);
@@ -142,6 +152,10 @@ export default function App() {
     saveWeatherPref(weatherPref);
   }, [weatherPref]);
 
+  useEffect(() => {
+    saveNoteFontStyle(noteFontStyle);
+  }, [noteFontStyle]);
+
   function cycleWeather() {
     const order: WeatherPref[] = ['auto', 'snow', 'rain', 'sunshine', 'stars', 'off'];
     setWeatherPref((prev) => order[(order.indexOf(prev) + 1) % order.length]);
@@ -163,6 +177,7 @@ export default function App() {
       if (
         e.key === '/' &&
         !modalOpen &&
+        !dictionaryOpen &&
         !activeItem &&
         document.activeElement?.tagName !== 'INPUT' &&
         document.activeElement?.tagName !== 'TEXTAREA' &&
@@ -174,7 +189,7 @@ export default function App() {
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [modalOpen, activeItem]);
+  }, [modalOpen, dictionaryOpen, activeItem]);
 
   function notify(msg: string) {
     setToast(msg);
@@ -347,8 +362,17 @@ export default function App() {
     setPage(1);
     setViewMode('overview');
     setActiveItem(null);
+    setDictionaryOpen(false);
     setModalOpen(false);
     setHighlightedId(null);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function openNotesView() {
+    setBookmarksOnly(false);
+    setSelectedCollection('all');
+    setSelectedSubfolder('all');
+    setViewMode('notes');
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
@@ -436,12 +460,43 @@ export default function App() {
       return {
         bookmarks: prev.bookmarks.filter((bid) => bid !== id),
         notes,
+        scratchNotes: prev.scratchNotes,
         customEntries: prev.customEntries.filter((entry) => entry.id !== id),
         readingStatuses,
         recentIds: prev.recentIds.filter((rid) => rid !== id),
       };
     });
     notify('Removed local entry');
+  }
+
+  function addScratchNote(note: Omit<ScratchNote, 'id' | 'updatedAt'>) {
+    const newNote: ScratchNote = {
+      ...note,
+      id: `note-${Date.now()}-${Math.floor(Math.random() * 1000)}`,
+      updatedAt: new Date().toISOString(),
+    };
+    setStored((prev) => ({
+      ...prev,
+      scratchNotes: [newNote, ...prev.scratchNotes],
+    }));
+    notify('Pinned note to My Notes');
+  }
+
+  function updateScratchNote(id: string, patch: Partial<Omit<ScratchNote, 'id'>>) {
+    setStored((prev) => ({
+      ...prev,
+      scratchNotes: prev.scratchNotes.map((n) =>
+        n.id === id ? { ...n, ...patch, updatedAt: new Date().toISOString() } : n
+      ),
+    }));
+  }
+
+  function deleteScratchNote(id: string) {
+    setStored((prev) => ({
+      ...prev,
+      scratchNotes: prev.scratchNotes.filter((n) => n.id !== id),
+    }));
+    notify('Note removed');
   }
 
   function handleExport() {
@@ -471,16 +526,22 @@ export default function App() {
           ...imported.customEntries.filter((e) => !existingCustomIds.has(e.id)),
           ...prev.customEntries,
         ];
+        const existingScratchIds = new Set(prev.scratchNotes.map((n) => n.id));
+        const mergedScratch = [
+          ...imported.scratchNotes.filter((n) => !existingScratchIds.has(n.id)),
+          ...prev.scratchNotes,
+        ];
         return {
           ...prev,
           bookmarks: mergedBookmarks,
           readingStatuses: mergedStatuses,
           notes: mergedNotes,
+          scratchNotes: mergedScratch,
           customEntries: mergedCustom,
         };
       });
       notify(
-        `Imported ${imported.bookmarkIds.length} saved · ${Object.keys(imported.notes).length} notes`
+        `Imported ${imported.bookmarkIds.length} saved · ${Object.keys(imported.notes).length + imported.scratchNotes.length} notes`
       );
     } catch {
       notify('Could not read backup file — please select a valid JSON export');
@@ -518,7 +579,7 @@ export default function App() {
           : activeCollectionMeta.label
         : selectedCollection;
 
-  const noteCount = Object.keys(stored.notes).length;
+  const noteCount = Object.keys(stored.notes).length + stored.scratchNotes.length;
   const totalFormatPool = Object.values(searchResult.format_counts).reduce((a, b) => a + b, 0);
   const activeFilterCount =
     (selectedFormat !== 'all' ? 1 : 0) +
@@ -543,10 +604,27 @@ export default function App() {
           <div className="nav-links">
             <button
               type="button"
-              className={`nav-link-btn ${!bookmarksOnly && selectedCollection === 'all' ? 'active' : ''}`}
+              className={`nav-link-btn ${viewMode !== 'notes' && !bookmarksOnly && selectedCollection === 'all' ? 'active' : ''}`}
               onClick={selectAll}
             >
               Library
+            </button>
+            <button
+              type="button"
+              className={`nav-link-btn ${dictionaryOpen ? 'active' : ''}`}
+              onClick={() => setDictionaryOpen(true)}
+            >
+              Dictionary
+            </button>
+            <button
+              type="button"
+              className={`nav-link-btn ${viewMode === 'notes' ? 'active' : ''}`}
+              onClick={openNotesView}
+            >
+              My Notes
+              {stored.scratchNotes.length > 0 && (
+                <span className="nav-count-dot">{stored.scratchNotes.length}</span>
+              )}
             </button>
             <button
               type="button"
@@ -1078,6 +1156,18 @@ export default function App() {
                   setViewMode('bookshelf');
                 }}
               />
+              <SuggestedReadings />
+            </div>
+          ) : viewMode === 'notes' ? (
+            <div key="notes-stage" className="view-stage">
+              <MyNotesView
+                notes={stored.scratchNotes}
+                fontStyle={noteFontStyle}
+                onChangeFont={setNoteFontStyle}
+                onAddNote={addScratchNote}
+                onUpdateNote={updateScratchNote}
+                onDeleteNote={deleteScratchNote}
+              />
             </div>
           ) : filteredItems.length === 0 ? (
             <div className="empty-state">
@@ -1153,7 +1243,7 @@ export default function App() {
             </div>
           )}
 
-          {viewMode !== 'overview' && totalPages > 1 && (
+          {viewMode !== 'overview' && viewMode !== 'notes' && totalPages > 1 && (
             <nav className="pagination" aria-label="Pagination">
               <span className="pagination-info">
                 Page {safePage} / {totalPages}
@@ -1197,9 +1287,13 @@ export default function App() {
             totalVisible={visibleTotalCount}
             finishedCount={visibleProgressCounts.finished}
             readingCount={visibleProgressCounts.reading}
+            scratchNoteCount={stored.scratchNotes.length}
+            dictionaryTermCount={FORENSIC_DICTIONARY.length}
             onSelectItem={handleSelectItem}
             onShuffleSpotlight={() => setSpotlightSeed((s) => s + 1 + Math.floor(Math.random() * 17))}
             onViewAllSaved={selectBookmarks}
+            onOpenDictionary={() => setDictionaryOpen(true)}
+            onOpenNotes={openNotesView}
           />
         )}
       </div>
@@ -1286,6 +1380,11 @@ export default function App() {
         onExportData={handleExport}
         onExportCsv={handleExportCsv}
         onImportFile={handleImportFile}
+      />
+
+      <DictionaryModal
+        open={dictionaryOpen}
+        onClose={() => setDictionaryOpen(false)}
       />
 
       {toast && (

@@ -276,15 +276,61 @@ function GeneralScene() {
   );
 }
 
+function ExplosivesScene() {
+  return (
+    <svg
+      viewBox="0 0 1440 960"
+      preserveAspectRatio="xMidYMid slice"
+      className="coll-bg-svg scene-explosives"
+      fill="none"
+    >
+      <g transform="translate(1250 480)" stroke="currentColor" strokeWidth="2">
+        <circle cx="0" cy="0" r="138" opacity="0.3" strokeDasharray="8 8" />
+        <circle className="ballistics-ring r1" cx="0" cy="0" r="22" strokeWidth="2.6" />
+        <circle className="ballistics-ring r2" cx="0" cy="0" r="22" strokeWidth="2" />
+        <polygon
+          points="0,-108 18,-36 92,-62 40,0 88,68 18,40 0,108 -18,40 -88,68 -40,0 -92,-62 -18,-36"
+          fill="currentColor"
+          fillOpacity="0.16"
+          strokeWidth="2.2"
+        />
+        <circle cx="0" cy="0" r="10" fill="currentColor" opacity="0.8" />
+      </g>
+    </svg>
+  );
+}
+
+function CyberScene() {
+  return (
+    <svg
+      viewBox="0 0 1440 960"
+      preserveAspectRatio="xMidYMid slice"
+      className="coll-bg-svg scene-cyber"
+      fill="none"
+    >
+      <g stroke="currentColor" strokeWidth="1.8" opacity="0.52">
+        <rect x="1080" y="340" width="270" height="190" rx="22" fill="currentColor" fillOpacity="0.06" />
+        <line x1="1116" y1="396" x2="1310" y2="396" />
+        <line x1="1116" y1="432" x2="1272" y2="432" />
+        <line x1="1116" y1="468" x2="1296" y2="468" />
+        <circle cx="1296" cy="500" r="5" fill="currentColor" />
+        <line className="general-scan" x1="1080" y1="355" x2="1350" y2="355" strokeWidth="2.2" />
+      </g>
+    </svg>
+  );
+}
+
 export function CollectionBackdrop({ collectionId }: CollectionBackdropProps) {
   if (!collectionId || collectionId === 'all') return null;
 
   let scene = <GeneralScene />;
-  if (collectionId === 'Anthropology (1)') scene = <AnthropologyScene />;
-  else if (collectionId === 'Ballistics (1)') scene = <BallisticsScene />;
-  else if (collectionId === 'Cytogenetics Semester 3 (1)') scene = <CytogeneticsScene />;
-  else if (collectionId === 'Toxicology (1)') scene = <ToxicologyScene />;
-  else if (collectionId === 'Sem-2 (1)') scene = <Sem2Scene />;
+  if (collectionId === 'Anthropology') scene = <AnthropologyScene />;
+  else if (collectionId === 'Ballistics') scene = <BallisticsScene />;
+  else if (collectionId === 'Cytogenetics & DNA') scene = <CytogeneticsScene />;
+  else if (collectionId === 'Toxicology & Drugs') scene = <ToxicologyScene />;
+  else if (collectionId === 'Chemistry & Trace') scene = <Sem2Scene />;
+  else if (collectionId === 'Explosives & Arson') scene = <ExplosivesScene />;
+  else if (collectionId === 'Cyber & Documents') scene = <CyberScene />;
   else if (collectionId === 'Books') scene = <BooksScene />;
 
   return (
